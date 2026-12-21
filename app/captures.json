@@ -1,0 +1,365 @@
+{
+  "Gentler Streak": {
+    "Onboarding": {
+      "source": "https://www.before.click/explore?app=gentler&tab=onboarding",
+      "images": [
+        "/apps/1576857102-onboarding-1.webp",
+        "/apps/1576857102-onboarding-2.webp",
+        "/apps/1576857102-onboarding-5.webp",
+        "/apps/1576857102-onboarding-6.webp",
+        "/apps/1576857102-onboarding-7.webp",
+        "/apps/1576857102-onboarding-8.webp",
+        "/apps/1576857102-onboarding-9.webp",
+        "/apps/1576857102-onboarding-10.webp",
+        "/apps/1576857102-onboarding-11.webp",
+        "/apps/1576857102-onboarding-12.webp",
+        "/apps/1576857102-onboarding-13.webp",
+        "/apps/1576857102-onboarding-14.webp",
+        "/apps/1576857102-onboarding-15.webp",
+        "/apps/1576857102-onboarding-16.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.before.click/explore?app=gentler&tab=paywall",
+      "images": [
+        "/apps/1576857102-paywall-1.webp",
+        "/apps/1576857102-paywall-2.webp"
+      ]
+    }
+  },
+  "Amie": {
+    "Onboarding": {
+      "source": "https://www.before.click/explore?app=Amie&tab=onboarding",
+      "images": [
+        "/apps/1548277133-onboarding-1.webp",
+        "/apps/1548277133-onboarding-2.webp",
+        "/apps/1548277133-onboarding-4.webp",
+        "/apps/1548277133-onboarding-5.webp",
+        "/apps/1548277133-onboarding-6.webp",
+        "/apps/1548277133-onboarding-8.webp",
+        "/apps/1548277133-onboarding-9.webp",
+        "/apps/1548277133-onboarding-10.webp",
+        "/apps/1548277133-onboarding-11.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.before.click/explore?app=Amie&tab=paywall",
+      "images": [
+        "/apps/1548277133-paywall-1.webp"
+      ]
+    }
+  },
+  "Unwind": {
+    "Onboarding": {
+      "source": "https://www.before.click/explore?app=unwind&tab=onboarding",
+      "images": [
+        "/apps/1470613384-onboarding-1.webp",
+        "/apps/1470613384-onboarding-2.webp",
+        "/apps/1470613384-onboarding-3.webp",
+        "/apps/1470613384-onboarding-4.webp",
+        "/apps/1470613384-onboarding-5.webp",
+        "/apps/1470613384-onboarding-6.webp",
+        "/apps/1470613384-onboarding-7.webp",
+        "/apps/1470613384-onboarding-8.webp",
+        "/apps/1470613384-onboarding-9.webp",
+        "/apps/1470613384-onboarding-10.webp",
+        "/apps/1470613384-onboarding-11.webp",
+        "/apps/1470613384-onboarding-12.webp",
+        "/apps/1470613384-onboarding-13.webp",
+        "/apps/1470613384-onboarding-14.webp",
+        "/apps/1470613384-onboarding-15.webp"
+      ]
+    }
+  },
+  "Sudoku a Day": {
+    "Onboarding": {
+      "source": "https://www.before.click/explore?app=sudoku&tab=onboarding",
+      "images": [
+        "/apps/6743453284-onboarding-1.webp",
+        "/apps/6743453284-onboarding-2.webp",
+        "/apps/6743453284-onboarding-3.webp",
+        "/apps/6743453284-onboarding-4.webp",
+        "/apps/6743453284-onboarding-5.webp",
+        "/apps/6743453284-onboarding-6.webp",
+        "/apps/6743453284-onboarding-7.webp",
+        "/apps/6743453284-onboarding-8.webp",
+        "/apps/6743453284-onboarding-9.webp",
+        "/apps/6743453284-onboarding-10.webp",
+        "/apps/6743453284-onboarding-11.webp",
+        "/apps/6743453284-onboarding-12.webp",
+        "/apps/6743453284-onboarding-13.webp",
+        "/apps/6743453284-onboarding-14.webp",
+        "/apps/6743453284-onboarding-15.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.before.click/explore?app=sudoku&tab=paywall",
+      "images": [
+        "/apps/6743453284-paywall-1.webp"
+      ]
+    }
+  },
+  "What's Going On?": {
+    "Onboarding": {
+      "source": "https://www.before.click/explore?app=whatsgoinon&tab=onboarding",
+      "images": [
+        "/apps/6471529194-onboarding-1.webp",
+        "/apps/6471529194-onboarding-2.webp",
+        "/apps/6471529194-onboarding-3.webp",
+        "/apps/6471529194-onboarding-4.webp",
+        "/apps/6471529194-onboarding-7.webp",
+        "/apps/6471529194-onboarding-8.webp",
+        "/apps/6471529194-onboarding-9.webp",
+        "/apps/6471529194-onboarding-10.webp",
+        "/apps/6471529194-onboarding-11.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.before.click/explore?app=whatsgoinon&tab=paywall",
+      "images": [
+        "/apps/6471529194-paywall-1.webp",
+        "/apps/6471529194-paywall-2.webp"
+      ]
+    }
+  },
+  "TYB": {
+    "Onboarding": {
+      "source": "https://www.before.click/explore?app=tyb&tab=onboarding",
+      "images": [
+        "/apps/6449951641-onboarding-1.webp",
+        "/apps/6449951641-onboarding-2.webp",
+        "/apps/6449951641-onboarding-4.webp",
+        "/apps/6449951641-onboarding-7.webp",
+        "/apps/6449951641-onboarding-8.webp",
+        "/apps/6449951641-onboarding-10.webp",
+        "/apps/6449951641-onboarding-11.webp"
+      ]
+    }
+  },
+  "Headspace": {
+    "Onboarding": {
+      "source": "https://www.before.click/explore?app=headspace&tab=onboarding",
+      "images": [
+        "/apps/493145008-onboarding-1.webp",
+        "/apps/493145008-onboarding-2.webp",
+        "/apps/493145008-onboarding-3.webp",
+        "/apps/493145008-onboarding-4.webp",
+        "/apps/493145008-onboarding-6.webp",
+        "/apps/493145008-onboarding-7.webp",
+        "/apps/493145008-onboarding-8.webp",
+        "/apps/493145008-onboarding-9.webp",
+        "/apps/493145008-onboarding-10.webp",
+        "/apps/493145008-onboarding-11.webp",
+        "/apps/493145008-onboarding-12.webp",
+        "/apps/493145008-onboarding-13.webp",
+        "/apps/493145008-onboarding-14.webp",
+        "/apps/493145008-onboarding-15.webp",
+        "/apps/493145008-onboarding-16.webp",
+        "/apps/493145008-onboarding-17.webp",
+        "/apps/493145008-onboarding-18.webp",
+        "/apps/493145008-onboarding-19.webp",
+        "/apps/493145008-onboarding-20.webp",
+        "/apps/493145008-onboarding-21.webp",
+        "/apps/493145008-onboarding-22.webp",
+        "/apps/493145008-onboarding-23.webp",
+        "/apps/493145008-onboarding-24.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.before.click/explore?app=headspace&tab=paywall",
+      "images": [
+        "/apps/headspace-paywall-0.webp"
+      ]
+    }
+  },
+  "grug": {
+    "Onboarding": {
+      "source": "https://www.before.click/explore?app=grug&tab=onboarding",
+      "images": [
+        "/apps/6751649802-onboarding-1.webp",
+        "/apps/6751649802-onboarding-2.webp",
+        "/apps/6751649802-onboarding-3.webp",
+        "/apps/6751649802-onboarding-4.webp",
+        "/apps/6751649802-onboarding-5.webp",
+        "/apps/6751649802-onboarding-6.webp"
+      ]
+    }
+  },
+  "Joi Planner": {
+    "Paywalls": {
+      "source": "https://www.before.click/explore?app=Joi&tab=paywall",
+      "images": [
+        "/apps/6736852235-paywall-1.webp"
+      ]
+    }
+  },
+  "Locket": {
+    "Paywalls": {
+      "source": "https://www.before.click/explore?app=locket&tab=paywall",
+      "images": [
+        "/apps/1600525061-paywall-1.webp",
+        "/apps/1600525061-paywall-2.webp",
+        "/apps/1600525061-paywall-3.webp"
+      ]
+    }
+  },
+  "AgBr": {
+    "Paywalls": {
+      "source": "https://www.before.click/explore?app=agbr&tab=paywall",
+      "images": [
+        "/apps/6701996818-paywall-1.webp"
+      ]
+    }
+  },
+  "One Year": {
+    "Paywalls": {
+      "source": "https://www.before.click/explore?app=oneyear&tab=paywall",
+      "images": [
+        "/apps/6740510762-paywall-1.webp",
+        "/apps/6740510762-paywall-2.webp",
+        "/apps/6740510762-paywall-3.webp",
+        "/apps/6740510762-paywall-4.webp"
+      ]
+    }
+  },
+  "Skillsta": {
+    "Onboarding": {
+      "source": "https://www.before.click/explore?app=skillsta&tab=onboarding",
+      "images": [
+        "/apps/skillsta-onboarding-0.webp",
+        "/apps/skillsta-onboarding-1.webp",
+        "/apps/skillsta-onboarding-2.webp",
+        "/apps/skillsta-onboarding-3.webp",
+        "/apps/skillsta-onboarding-4.webp",
+        "/apps/skillsta-onboarding-5.webp",
+        "/apps/skillsta-onboarding-6.webp",
+        "/apps/skillsta-onboarding-7.webp",
+        "/apps/skillsta-onboarding-8.webp",
+        "/apps/skillsta-onboarding-9.webp",
+        "/apps/skillsta-onboarding-10.webp",
+        "/apps/skillsta-onboarding-11.webp",
+        "/apps/skillsta-onboarding-12.webp",
+        "/apps/skillsta-onboarding-13.webp",
+        "/apps/skillsta-onboarding-14.webp",
+        "/apps/skillsta-onboarding-15.webp",
+        "/apps/skillsta-onboarding-16.webp",
+        "/apps/skillsta-onboarding-17.webp",
+        "/apps/skillsta-onboarding-18.webp",
+        "/apps/skillsta-onboarding-19.webp",
+        "/apps/skillsta-onboarding-20.webp",
+        "/apps/skillsta-onboarding-21.webp",
+        "/apps/skillsta-onboarding-22.webp",
+        "/apps/skillsta-onboarding-23.webp",
+        "/apps/skillsta-onboarding-24.webp",
+        "/apps/skillsta-onboarding-25.webp",
+        "/apps/skillsta-onboarding-26.webp",
+        "/apps/skillsta-onboarding-27.webp",
+        "/apps/skillsta-onboarding-28.webp",
+        "/apps/skillsta-onboarding-29.webp",
+        "/apps/skillsta-onboarding-30.webp",
+        "/apps/skillsta-onboarding-31.webp",
+        "/apps/skillsta-onboarding-32.webp",
+        "/apps/skillsta-onboarding-33.webp",
+        "/apps/skillsta-onboarding-34.webp",
+        "/apps/skillsta-onboarding-35.webp",
+        "/apps/skillsta-onboarding-36.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.before.click/explore?app=skillsta&tab=paywall",
+      "images": [
+        "/apps/skillsta-onboarding-33.webp",
+        "/apps/skillsta-onboarding-36.webp"
+      ]
+    }
+  },
+  "ElevenLabs": {
+    "Onboarding": {
+      "source": "https://www.before.click/explore?app=elevenlabs&tab=onboarding",
+      "images": [
+        "/apps/elevenlabs-onboarding-0.webp",
+        "/apps/elevenlabs-onboarding-1.webp",
+        "/apps/elevenlabs-onboarding-2.webp",
+        "/apps/elevenlabs-onboarding-3.webp",
+        "/apps/elevenlabs-onboarding-4.webp",
+        "/apps/elevenlabs-onboarding-5.webp",
+        "/apps/elevenlabs-onboarding-6.webp",
+        "/apps/elevenlabs-onboarding-7.webp",
+        "/apps/elevenlabs-onboarding-8.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.before.click/explore?app=elevenlabs&tab=paywall",
+      "images": [
+        "/apps/elevenlabs-onboarding-7.webp",
+        "/apps/elevenlabs-onboarding-8.webp"
+      ]
+    }
+  },
+  "Art of Flora": {
+    "Onboarding": {
+      "source": "https://www.before.click/explore?app=artofflora&tab=onboarding",
+      "images": [
+        "/apps/artofflora-onboarding-0.webp",
+        "/apps/artofflora-onboarding-1.webp",
+        "/apps/artofflora-onboarding-2.webp",
+        "/apps/artofflora-onboarding-3.webp",
+        "/apps/artofflora-onboarding-4.webp",
+        "/apps/artofflora-onboarding-5.webp",
+        "/apps/artofflora-onboarding-6.webp",
+        "/apps/artofflora-onboarding-7.webp"
+      ]
+    }
+  },
+  "Speak Languages": {
+    "Onboarding": {
+      "source": "https://www.before.click/explore?app=monspeak&tab=onboarding",
+      "images": [
+        "/apps/monspeak-onboarding-0.webp",
+        "/apps/monspeak-onboarding-1.webp",
+        "/apps/monspeak-onboarding-2.webp",
+        "/apps/monspeak-onboarding-4.webp",
+        "/apps/monspeak-onboarding-5.webp",
+        "/apps/monspeak-onboarding-6.webp",
+        "/apps/monspeak-onboarding-7.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.before.click/explore?app=monspeak&tab=paywall",
+      "images": [
+        "/apps/monspeak-paywall-0.webp",
+        "/apps/monspeak-paywall-1.webp"
+      ]
+    }
+  },
+  "Aave": {
+    "Onboarding": {
+      "source": "https://www.before.click/explore?app=aave&tab=onboarding",
+      "images": [
+        "/apps/aave-onboarding-0.webp",
+        "/apps/aave-onboarding-1.webp",
+        "/apps/aave-onboarding-2.webp"
+      ]
+    }
+  },
+  "Stuff | ToDos and Lists": {
+    "Onboarding": {
+      "source": "https://www.before.click/explore?app=stuff&tab=onboarding",
+      "images": [
+        "/apps/stuff-onboarding-0.webp",
+        "/apps/stuff-onboarding-1.webp",
+        "/apps/stuff-onboarding-2.webp",
+        "/apps/stuff-onboarding-3.webp",
+        "/apps/stuff-onboarding-4.webp",
+        "/apps/stuff-onboarding-6.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.before.click/explore?app=stuff&tab=paywall",
+      "images": [
+        "/apps/stuff-paywall-0.webp",
+        "/apps/stuff-paywall-1.webp"
+      ]
+    }
+  }
+}

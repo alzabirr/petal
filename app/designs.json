@@ -1,0 +1,882 @@
+{
+  "my mind": {
+    "header": "/showcase/mymind.webp"
+  },
+  "Afterlight": {
+    "header": "/showcase/afterlight.webp"
+  },
+  "1 good thing": {
+    "header": "/showcase/1goodthing.webp",
+    "video": "/showcase/1goodthing-preview.mp4"
+  },
+  "Sofa Time": {
+    "header": "/showcase/sofatime.webp"
+  },
+  "Must Read": {
+    "header": "/showcase/mustread.webp",
+    "unfolded-landscape": [
+      "/showcase/mustread-unfolded-landscape0.jpg",
+      "/showcase/mustread-unfolded-landscape1.jpg",
+      "/showcase/mustread-unfolded-landscape2.jpg",
+      "/showcase/mustread-unfolded-landscape3.jpg",
+      "/showcase/mustread-unfolded-landscape4.jpg",
+      "/showcase/mustread-unfolded-landscape5.jpg",
+      "/showcase/mustread-unfolded-landscape6.jpg",
+      "/showcase/mustread-unfolded-landscape7.jpg",
+      "/showcase/mustread-unfolded-landscape8.jpg",
+      "/showcase/mustread-unfolded-landscape9.jpg"
+    ],
+    "video": "/showcase/mustread-preview.mp4"
+  },
+  "Finalist": {
+    "header": "/showcase/finalist.webp",
+    "folded-portrait": [
+      "/showcase/finalist-folded-portrait0.jpg",
+      "/showcase/finalist-folded-portrait1.jpg",
+      "/showcase/finalist-folded-portrait2.jpg",
+      "/showcase/finalist-folded-portrait3.jpg",
+      "/showcase/finalist-folded-portrait4.jpg",
+      "/showcase/finalist-folded-portrait5.jpg"
+    ],
+    "unfolded-landscape": [
+      "/showcase/finalist-unfolded-landscape0.jpg",
+      "/showcase/finalist-unfolded-landscape1.jpg",
+      "/showcase/finalist-unfolded-landscape2.jpg",
+      "/showcase/finalist-unfolded-landscape3.jpg"
+    ],
+    "video": "/showcase/finalist-preview.mp4"
+  },
+  "RONDO": {
+    "header": "/showcase/rondo.webp",
+    "video": "/showcase/rondo-preview.mp4"
+  },
+  "Bevel": {
+    "header": "/showcase/bevel.webp",
+    "video": "/showcase/bevel-preview.mp4"
+  },
+  "DuoDisc": {
+    "header": "/showcase/duodisc.webp"
+  },
+  "Habit Tracker": {
+    "header": "/showcase/habittracker2.webp",
+    "video": "/showcase/habittracker2-preview.mp4"
+  },
+  "Placify": {
+    "header": "/showcase/placify.webp",
+    "video": "/showcase/placify-preview.mp4"
+  },
+  "Optimal Trainer": {
+    "header": "/showcase/optimaltrainer.webp"
+  },
+  "Runmo": {
+    "header": "/showcase/runmo.webp"
+  },
+  "Armilla": {
+    "header": "/showcase/armilla.webp"
+  },
+  "BandLab": {
+    "header": "/showcase/bandlab.webp"
+  },
+  "Oscar Stories for Children": {
+    "header": "/showcase/oscarstories.webp"
+  },
+  "Raylie": {
+    "header": "/showcase/raylie.webp"
+  },
+  "MoneyCoach AI Budget Planner": {
+    "header": "/showcase/moneycoachaibudgetplanner.webp",
+    "video": "/showcase/moneycoachaibudgetplanner-preview.mp4"
+  },
+  "Penbook": {
+    "header": "/showcase/penbook.webp",
+    "unfolded-landscape": [
+      "/showcase/penbook-unfolded-landscape0.jpg",
+      "/showcase/penbook-unfolded-landscape1.jpg",
+      "/showcase/penbook-unfolded-landscape2.jpg",
+      "/showcase/penbook-unfolded-landscape3.jpg",
+      "/showcase/penbook-unfolded-landscape4.jpg"
+    ]
+  },
+  "Folklore Skies": {
+    "header": "/showcase/folkloreskies.webp"
+  },
+  "AR Game": {
+    "header": "/showcase/argame.webp"
+  },
+  "BoomBap": {
+    "header": "/showcase/boombap.webp"
+  },
+  "Memo": {
+    "header": "/showcase/memo.webp",
+    "unfolded-landscape": [
+      "/showcase/memo-unfolded-landscape0.jpg",
+      "/showcase/memo-unfolded-landscape1.jpg",
+      "/showcase/memo-unfolded-landscape2.jpg",
+      "/showcase/memo-unfolded-landscape3.jpg",
+      "/showcase/memo-unfolded-landscape4.jpg",
+      "/showcase/memo-unfolded-landscape5.jpg",
+      "/showcase/memo-unfolded-landscape6.jpg",
+      "/showcase/memo-unfolded-landscape7.jpg",
+      "/showcase/memo-unfolded-landscape8.jpg"
+    ]
+  },
+  "Olfa": {
+    "header": "/showcase/olfa.webp",
+    "video": "/showcase/olfa-preview.mp4"
+  },
+  "Superfluent": {
+    "header": "/showcase/superfluent.webp"
+  },
+  "Vernans": {
+    "header": "/showcase/vernans.webp"
+  },
+  "0xCal": {
+    "header": "/showcase/0xcal.webp"
+  },
+  "Route 25": {
+    "header": "/showcase/route25.webp"
+  },
+  "ThisDay": {
+    "header": "/showcase/thisday.webp"
+  },
+  "MindNode": {
+    "header": "/showcase/mindnode.webp",
+    "folded-portrait": [
+      "/showcase/mindnode-folded-portrait0.jpg",
+      "/showcase/mindnode-folded-portrait1.jpg",
+      "/showcase/mindnode-folded-portrait2.jpg",
+      "/showcase/mindnode-folded-portrait3.jpg",
+      "/showcase/mindnode-folded-portrait4.jpg"
+    ],
+    "unfolded-landscape": [
+      "/showcase/mindnode-unfolded-landscape0.jpg",
+      "/showcase/mindnode-unfolded-landscape1.jpg",
+      "/showcase/mindnode-unfolded-landscape2.jpg",
+      "/showcase/mindnode-unfolded-landscape3.jpg",
+      "/showcase/mindnode-unfolded-landscape4.jpg"
+    ],
+    "video": "/showcase/mindnode-preview.mp4"
+  },
+  "DayCity": {
+    "header": "/showcase/daycity.webp",
+    "unfolded-portrait": [
+      "/showcase/daycity-unfolded-portrait0.jpg",
+      "/showcase/daycity-unfolded-portrait1.jpg",
+      "/showcase/daycity-unfolded-portrait2.jpg",
+      "/showcase/daycity-unfolded-portrait3.jpg",
+      "/showcase/daycity-unfolded-portrait4.jpg",
+      "/showcase/daycity-unfolded-portrait5.jpg"
+    ],
+    "video": "/showcase/daycity-preview.mp4"
+  },
+  "Patch": {
+    "header": "/showcase/patch.webp",
+    "video": "/showcase/patch-preview.mp4"
+  },
+  "stoic. journal & mental health": {
+    "header": "/showcase/stoic.webp",
+    "unfolded-landscape": [
+      "/showcase/stoic-unfolded-landscape0.jpg",
+      "/showcase/stoic-unfolded-landscape1.jpg",
+      "/showcase/stoic-unfolded-landscape2.jpg",
+      "/showcase/stoic-unfolded-landscape3.jpg",
+      "/showcase/stoic-unfolded-landscape4.jpg",
+      "/showcase/stoic-unfolded-landscape5.jpg",
+      "/showcase/stoic-unfolded-landscape6.jpg",
+      "/showcase/stoic-unfolded-landscape7.jpg"
+    ]
+  },
+  "One Year": {
+    "header": "/showcase/oneyear.webp",
+    "video": "/showcase/oneyear-preview.mp4"
+  },
+  "Post Club": {
+    "header": "/showcase/postclub.webp"
+  },
+  "Brink": {
+    "header": "/showcase/brink.webp"
+  },
+  "REK": {
+    "header": "/showcase/rek.webp"
+  },
+  "AltoPaint": {
+    "header": "/showcase/altopaint.webp"
+  },
+  "Time Player Cassette": {
+    "header": "/showcase/timeplayercassette.webp"
+  },
+  "Screen Time": {
+    "header": "/showcase/screentime.webp"
+  },
+  "Odio": {
+    "header": "/showcase/odio.webp",
+    "video": "/showcase/odio-preview.mp4"
+  },
+  "Signal Void": {
+    "header": "/showcase/signalvoid.webp"
+  },
+  "Night Sky": {
+    "header": "/showcase/nightsky.webp",
+    "folded-portrait": [
+      "/showcase/nightsky-folded-portrait0.jpg"
+    ],
+    "unfolded-portrait": [
+      "/showcase/nightsky-unfolded-portrait0.jpg",
+      "/showcase/nightsky-unfolded-portrait1.jpg"
+    ],
+    "unfolded-landscape": [
+      "/showcase/nightsky-unfolded-landscape0.jpg"
+    ],
+    "video": "/showcase/nightsky-preview.mp4"
+  },
+  "I Have a Garden": {
+    "header": "/showcase/ihaveagarden.webp"
+  },
+  "LADDER Strength Training Plans": {
+    "header": "/showcase/ladder.webp",
+    "unfolded-portrait": [
+      "/showcase/ladder-unfolded-portrait0.jpg",
+      "/showcase/ladder-unfolded-portrait1.jpg",
+      "/showcase/ladder-unfolded-portrait2.jpg",
+      "/showcase/ladder-unfolded-portrait3.jpg",
+      "/showcase/ladder-unfolded-portrait4.jpg",
+      "/showcase/ladder-unfolded-portrait5.jpg",
+      "/showcase/ladder-unfolded-portrait6.jpg",
+      "/showcase/ladder-unfolded-portrait7.jpg"
+    ]
+  },
+  "Sticky Notes & Color Widget": {
+    "header": "/showcase/stickynotes.webp"
+  },
+  "Pour Over Coffee Timer": {
+    "header": "/showcase/pourovercoffeetimer.webp"
+  },
+  "Planta": {
+    "header": "/showcase/planta.webp",
+    "video": "/showcase/planta-preview.mp4"
+  },
+  "Anxiety Checklist": {
+    "header": "/showcase/anxietychecklist.webp"
+  },
+  "5 Minute Journal・Daily Diary": {
+    "header": "/showcase/5minute.webp"
+  },
+  "footnotes": {
+    "header": "/showcase/footnotes.webp",
+    "video": "/showcase/footnotes-preview.mp4"
+  },
+  "Wiggle Together": {
+    "header": "/showcase/wiggletogether.webp",
+    "video": "/showcase/wiggletogether-preview.mp4"
+  },
+  "CapWords AI": {
+    "header": "/showcase/capwords.webp",
+    "unfolded-portrait": [
+      "/showcase/capwords-unfolded-portrait0.jpg",
+      "/showcase/capwords-unfolded-portrait1.jpg",
+      "/showcase/capwords-unfolded-portrait2.jpg",
+      "/showcase/capwords-unfolded-portrait3.jpg",
+      "/showcase/capwords-unfolded-portrait4.jpg",
+      "/showcase/capwords-unfolded-portrait5.jpg",
+      "/showcase/capwords-unfolded-portrait6.jpg",
+      "/showcase/capwords-unfolded-portrait7.jpg",
+      "/showcase/capwords-unfolded-portrait8.jpg",
+      "/showcase/capwords-unfolded-portrait9.jpg"
+    ],
+    "video": "/showcase/capwords-preview.mp4"
+  },
+  "Sky Guide": {
+    "header": "/showcase/skyguide.webp",
+    "unfolded-landscape": [
+      "/showcase/skyguide-unfolded-landscape0.jpg",
+      "/showcase/skyguide-unfolded-landscape1.jpg",
+      "/showcase/skyguide-unfolded-landscape2.jpg",
+      "/showcase/skyguide-unfolded-landscape3.jpg",
+      "/showcase/skyguide-unfolded-landscape4.jpg",
+      "/showcase/skyguide-unfolded-landscape5.jpg",
+      "/showcase/skyguide-unfolded-landscape6.jpg"
+    ]
+  },
+  "Deck": {
+    "header": "/showcase/deck.webp",
+    "folded-portrait": [
+      "/showcase/deck-folded-portrait0.jpg",
+      "/showcase/deck-folded-portrait1.jpg",
+      "/showcase/deck-folded-portrait2.jpg",
+      "/showcase/deck-folded-portrait3.jpg",
+      "/showcase/deck-folded-portrait4.jpg",
+      "/showcase/deck-folded-portrait5.jpg"
+    ]
+  },
+  "WalkHero": {
+    "header": "/showcase/walkhero.webp"
+  },
+  "Afterparty": {
+    "header": "/showcase/afterparty.webp",
+    "video": "/showcase/afterparty-preview.mp4"
+  },
+  "Komorebi — Film Camera": {
+    "header": "/showcase/komorebifilmcamera.webp"
+  },
+  "Cats by Post": {
+    "header": "/showcase/catsbypost.webp",
+    "video": "/showcase/catsbypost-preview.mp4"
+  },
+  "Roost Social": {
+    "header": "/showcase/roostsocial.webp",
+    "video": "/showcase/roostsocial-preview.mp4"
+  },
+  "Sofa": {
+    "header": "/showcase/sofa.webp",
+    "unfolded-landscape": [
+      "/showcase/sofa-unfolded-landscape0.jpg",
+      "/showcase/sofa-unfolded-landscape1.jpg",
+      "/showcase/sofa-unfolded-landscape2.jpg",
+      "/showcase/sofa-unfolded-landscape3.jpg",
+      "/showcase/sofa-unfolded-landscape4.jpg",
+      "/showcase/sofa-unfolded-landscape5.jpg",
+      "/showcase/sofa-unfolded-landscape6.jpg",
+      "/showcase/sofa-unfolded-landscape7.jpg"
+    ]
+  },
+  "Panols": {
+    "header": "/showcase/panols.webp",
+    "video": "/showcase/panols-preview.mp4"
+  },
+  "Timepage": {
+    "header": "/showcase/timepage.webp",
+    "unfolded-landscape": [
+      "/showcase/timepage-unfolded-landscape0.jpg",
+      "/showcase/timepage-unfolded-landscape1.jpg",
+      "/showcase/timepage-unfolded-landscape2.jpg",
+      "/showcase/timepage-unfolded-landscape3.jpg",
+      "/showcase/timepage-unfolded-landscape4.jpg",
+      "/showcase/timepage-unfolded-landscape5.jpg",
+      "/showcase/timepage-unfolded-landscape6.jpg",
+      "/showcase/timepage-unfolded-landscape7.jpg",
+      "/showcase/timepage-unfolded-landscape8.jpg"
+    ]
+  },
+  "Detail": {
+    "header": "/showcase/detail.webp",
+    "unfolded-landscape": [
+      "/showcase/detail-unfolded-landscape0.jpg",
+      "/showcase/detail-unfolded-landscape1.jpg",
+      "/showcase/detail-unfolded-landscape2.jpg",
+      "/showcase/detail-unfolded-landscape3.jpg",
+      "/showcase/detail-unfolded-landscape4.jpg",
+      "/showcase/detail-unfolded-landscape5.jpg",
+      "/showcase/detail-unfolded-landscape6.jpg",
+      "/showcase/detail-unfolded-landscape7.jpg"
+    ]
+  },
+  "Pool": {
+    "header": "/showcase/pool.webp",
+    "video": "/showcase/pool-preview.mp4"
+  },
+  "openers": {
+    "header": "/showcase/openers.webp",
+    "video": "/showcase/openers-preview.mp4"
+  },
+  "Hibi Calendar": {
+    "header": "/showcase/hibicalendar.webp"
+  },
+  "Geo Genius": {
+    "header": "/showcase/geogenius.webp",
+    "video": "/showcase/geogenius-preview.mp4"
+  },
+  "Bump": {
+    "header": "/showcase/bump.webp",
+    "folded-portrait": [
+      "/showcase/bump-folded-portrait0.jpg",
+      "/showcase/bump-folded-portrait1.jpg"
+    ],
+    "video": "/showcase/bump-preview.mp4"
+  },
+  "MD Vinyl for Music App": {
+    "header": "/showcase/mdvinyl.webp",
+    "unfolded-portrait": [
+      "/showcase/mdvinyl-unfolded-portrait0.jpg",
+      "/showcase/mdvinyl-unfolded-portrait1.jpg",
+      "/showcase/mdvinyl-unfolded-portrait2.jpg",
+      "/showcase/mdvinyl-unfolded-portrait3.jpg",
+      "/showcase/mdvinyl-unfolded-portrait4.jpg",
+      "/showcase/mdvinyl-unfolded-portrait5.jpg",
+      "/showcase/mdvinyl-unfolded-portrait6.jpg",
+      "/showcase/mdvinyl-unfolded-portrait7.jpg"
+    ],
+    "unfolded-landscape": [
+      "/showcase/mdvinyl-unfolded-landscape0.jpg",
+      "/showcase/mdvinyl-unfolded-landscape1.jpg"
+    ],
+    "video": "/showcase/mdvinyl-preview.mp4"
+  },
+  "Eron": {
+    "header": "/showcase/eron.webp"
+  },
+  "Rootd": {
+    "header": "/showcase/rootd.webp"
+  },
+  "Y2K Camera": {
+    "header": "/showcase/y2kcamera.webp"
+  },
+  "ElevenLabs": {
+    "header": "/showcase/elevenlabs.webp",
+    "folded-portrait": [
+      "/showcase/elevenlabs-folded-portrait0.jpg",
+      "/showcase/elevenlabs-folded-portrait1.jpg"
+    ],
+    "unfolded-portrait": [
+      "/showcase/elevenlabs-unfolded-portrait0.jpg"
+    ],
+    "unfolded-landscape": [
+      "/showcase/elevenlabs-unfolded-landscape0.jpg",
+      "/showcase/elevenlabs-unfolded-landscape1.jpg"
+    ],
+    "folded-landscape": [
+      "/showcase/elevenlabs-folded-landscape0.jpg"
+    ]
+  },
+  "Fenn": {
+    "header": "/showcase/fenn.webp"
+  },
+  "golden": {
+    "header": "/showcase/golden.webp",
+    "video": "/showcase/golden-preview.mp4"
+  },
+  "Pressed": {
+    "header": "/showcase/pressed.webp"
+  },
+  "Terrible Focus": {
+    "header": "/showcase/terriblefocus.webp",
+    "folded-portrait": [
+      "/showcase/terriblefocus-folded-portrait0.jpg",
+      "/showcase/terriblefocus-folded-portrait1.jpg"
+    ],
+    "unfolded-landscape": [
+      "/showcase/terriblefocus-unfolded-landscape0.jpg",
+      "/showcase/terriblefocus-unfolded-landscape1.jpg",
+      "/showcase/terriblefocus-unfolded-landscape2.jpg"
+    ]
+  },
+  "NBA": {
+    "header": "/showcase/nba.webp",
+    "folded-portrait": [
+      "/showcase/nba-folded-portrait0.jpg",
+      "/showcase/nba-folded-portrait1.jpg",
+      "/showcase/nba-folded-portrait2.jpg",
+      "/showcase/nba-folded-portrait3.jpg",
+      "/showcase/nba-folded-portrait4.jpg",
+      "/showcase/nba-folded-portrait5.jpg",
+      "/showcase/nba-folded-portrait6.jpg",
+      "/showcase/nba-folded-portrait7.jpg",
+      "/showcase/nba-folded-portrait8.jpg"
+    ]
+  },
+  "Hour by Hour": {
+    "header": "/showcase/hourbyhour.webp",
+    "unfolded-landscape": [
+      "/showcase/hourbyhour-unfolded-landscape0.jpg",
+      "/showcase/hourbyhour-unfolded-landscape1.jpg",
+      "/showcase/hourbyhour-unfolded-landscape2.jpg",
+      "/showcase/hourbyhour-unfolded-landscape3.jpg"
+    ]
+  },
+  "Shiki": {
+    "header": "/showcase/shiki.webp"
+  },
+  "RAD Weather": {
+    "header": "/showcase/radweather.webp"
+  },
+  "MacroFactor": {
+    "header": "/showcase/macrofactor.webp"
+  },
+  "Super.com Cash Advance, Travel": {
+    "header": "/showcase/supercomcashadvancetravel.webp"
+  },
+  "Roll Camera": {
+    "header": "/showcase/rollcamera.webp",
+    "video": "/showcase/rollcamera-preview.mp4"
+  },
+  "Sleevy": {
+    "header": "/showcase/sleevy.webp",
+    "video": "/showcase/sleevy-preview.mp4"
+  },
+  "Lumap": {
+    "header": "/showcase/lumap.webp"
+  },
+  "Map My Day!": {
+    "header": "/showcase/mapmyday.webp"
+  },
+  "BlindPay": {
+    "header": "/showcase/blindpay.webp"
+  },
+  "Game Maps IRL": {
+    "header": "/showcase/gamemapsirl.webp"
+  },
+  "Focus Traveller": {
+    "header": "/showcase/focustraveller.webp"
+  },
+  "Habit Tracker // init.Habits": {
+    "header": "/showcase/habittrackerinithabits.webp"
+  },
+  "TextPort": {
+    "header": "/showcase/textport.webp"
+  },
+  "Kutu": {
+    "header": "/showcase/kutu.webp"
+  },
+  "Alma": {
+    "header": "/showcase/alma.webp"
+  },
+  "PlainWalk": {
+    "header": "/showcase/plainwalk.webp",
+    "video": "/showcase/plainwalk-preview.mp4"
+  },
+  "Box Box Club": {
+    "header": "/showcase/boxboxclub.webp",
+    "video": "/showcase/boxboxclub-preview.mp4"
+  },
+  "GO Club": {
+    "header": "/showcase/goclub.webp"
+  },
+  "(Not Boring) Weather": {
+    "folded-portrait": [
+      "/showcase/notboringweather-folded-portrait0.jpg",
+      "/showcase/notboringweather-folded-portrait1.jpg",
+      "/showcase/notboringweather-folded-portrait2.jpg"
+    ],
+    "unfolded-landscape": [
+      "/showcase/notboringweather-unfolded-landscape0.jpg",
+      "/showcase/notboringweather-unfolded-landscape1.jpg"
+    ]
+  },
+  "Slopes": {
+    "folded-portrait": [
+      "/showcase/slopes-folded-portrait0.jpg",
+      "/showcase/slopes-folded-portrait1.jpg",
+      "/showcase/slopes-folded-portrait2.jpg",
+      "/showcase/slopes-folded-portrait3.jpg",
+      "/showcase/slopes-folded-portrait4.jpg",
+      "/showcase/slopes-folded-portrait5.jpg",
+      "/showcase/slopes-folded-portrait6.jpg",
+      "/showcase/slopes-folded-portrait7.jpg",
+      "/showcase/slopes-folded-portrait8.jpg",
+      "/showcase/slopes-folded-portrait9.jpg"
+    ]
+  },
+  "Hearing Buddy": {
+    "folded-portrait": [
+      "/showcase/hearingbuddy-folded-portrait0.jpg",
+      "/showcase/hearingbuddy-folded-portrait1.jpg",
+      "/showcase/hearingbuddy-folded-portrait2.jpg",
+      "/showcase/hearingbuddy-folded-portrait3.jpg",
+      "/showcase/hearingbuddy-folded-portrait4.jpg"
+    ],
+    "unfolded-landscape": [
+      "/showcase/hearingbuddy-unfolded-landscape0.jpg",
+      "/showcase/hearingbuddy-unfolded-landscape1.jpg",
+      "/showcase/hearingbuddy-unfolded-landscape2.jpg",
+      "/showcase/hearingbuddy-unfolded-landscape3.jpg"
+    ]
+  },
+  "Tiimo": {
+    "folded-portrait": [
+      "/showcase/tiimo-folded-portrait0.jpg",
+      "/showcase/tiimo-folded-portrait1.jpg",
+      "/showcase/tiimo-folded-portrait2.jpg",
+      "/showcase/tiimo-folded-portrait3.jpg",
+      "/showcase/tiimo-folded-portrait4.jpg",
+      "/showcase/tiimo-folded-portrait5.jpg"
+    ]
+  },
+  "(Not Boring) Camera": {
+    "folded-portrait": [
+      "/showcase/notboringcamera-folded-portrait0.jpg",
+      "/showcase/notboringcamera-folded-portrait1.jpg",
+      "/showcase/notboringcamera-folded-portrait2.jpg",
+      "/showcase/notboringcamera-folded-portrait3.jpg",
+      "/showcase/notboringcamera-folded-portrait4.jpg"
+    ],
+    "unfolded-landscape": [
+      "/showcase/notboringcamera-unfolded-landscape0.jpg",
+      "/showcase/notboringcamera-unfolded-landscape1.jpg"
+    ]
+  },
+  "Callsheet": {
+    "folded-portrait": [
+      "/showcase/callsheet-folded-portrait0.jpg",
+      "/showcase/callsheet-folded-portrait1.jpg",
+      "/showcase/callsheet-folded-portrait2.jpg"
+    ],
+    "unfolded-portrait": [
+      "/showcase/callsheet-unfolded-portrait0.jpg"
+    ],
+    "unfolded-landscape": [
+      "/showcase/callsheet-unfolded-landscape0.jpg",
+      "/showcase/callsheet-unfolded-landscape1.jpg",
+      "/showcase/callsheet-unfolded-landscape2.jpg"
+    ]
+  },
+  "Moods Faster": {
+    "folded-portrait": [
+      "/showcase/moodsfaster-folded-portrait0.jpg",
+      "/showcase/moodsfaster-folded-portrait1.jpg",
+      "/showcase/moodsfaster-folded-portrait2.jpg",
+      "/showcase/moodsfaster-folded-portrait3.jpg"
+    ]
+  },
+  "Lumy": {
+    "folded-portrait": [
+      "/showcase/lumy-folded-portrait0.jpg",
+      "/showcase/lumy-folded-portrait1.jpg",
+      "/showcase/lumy-folded-portrait2.jpg",
+      "/showcase/lumy-folded-portrait3.jpg",
+      "/showcase/lumy-folded-portrait4.jpg",
+      "/showcase/lumy-folded-portrait5.jpg"
+    ],
+    "unfolded-landscape": [
+      "/showcase/lumy-unfolded-landscape0.jpg",
+      "/showcase/lumy-unfolded-landscape1.jpg",
+      "/showcase/lumy-unfolded-landscape2.jpg",
+      "/showcase/lumy-unfolded-landscape3.jpg"
+    ]
+  },
+  "Headspace": {
+    "folded-portrait": [
+      "/showcase/headspace-folded-portrait0.jpg",
+      "/showcase/headspace-folded-portrait1.jpg",
+      "/showcase/headspace-folded-portrait2.jpg",
+      "/showcase/headspace-folded-portrait3.jpg",
+      "/showcase/headspace-folded-portrait4.jpg",
+      "/showcase/headspace-folded-portrait5.jpg",
+      "/showcase/headspace-folded-portrait6.jpg",
+      "/showcase/headspace-folded-portrait7.jpg",
+      "/showcase/headspace-folded-portrait8.jpg",
+      "/showcase/headspace-folded-portrait9.jpg"
+    ]
+  },
+  "Noted": {
+    "folded-portrait": [
+      "/showcase/noted-folded-portrait0.jpg",
+      "/showcase/noted-folded-portrait1.jpg",
+      "/showcase/noted-folded-portrait2.jpg",
+      "/showcase/noted-folded-portrait3.jpg",
+      "/showcase/noted-folded-portrait4.jpg",
+      "/showcase/noted-folded-portrait5.jpg",
+      "/showcase/noted-folded-portrait6.jpg",
+      "/showcase/noted-folded-portrait7.jpg"
+    ]
+  },
+  "Bear Markdown Notes & Journal": {
+    "folded-portrait": [
+      "/showcase/bearmarkdownnotesandjournal-folded-portrait0.jpg",
+      "/showcase/bearmarkdownnotesandjournal-folded-portrait1.jpg",
+      "/showcase/bearmarkdownnotesandjournal-folded-portrait2.jpg",
+      "/showcase/bearmarkdownnotesandjournal-folded-portrait3.jpg"
+    ],
+    "unfolded-landscape": [
+      "/showcase/bearmarkdownnotesandjournal-unfolded-landscape0.jpg",
+      "/showcase/bearmarkdownnotesandjournal-unfolded-landscape1.jpg",
+      "/showcase/bearmarkdownnotesandjournal-unfolded-landscape2.jpg"
+    ]
+  },
+  "Wise": {
+    "folded-portrait": [
+      "/showcase/wise-folded-portrait0.jpg",
+      "/showcase/wise-folded-portrait1.jpg",
+      "/showcase/wise-folded-portrait2.jpg",
+      "/showcase/wise-folded-portrait3.jpg"
+    ],
+    "unfolded-landscape": [
+      "/showcase/wise-unfolded-landscape0.jpg",
+      "/showcase/wise-unfolded-landscape1.jpg",
+      "/showcase/wise-unfolded-landscape2.jpg"
+    ]
+  },
+  "Harvee": {
+    "folded-portrait": [
+      "/showcase/harvee-folded-portrait0.jpg",
+      "/showcase/harvee-folded-portrait1.jpg"
+    ],
+    "unfolded-portrait": [
+      "/showcase/harvee-unfolded-portrait0.jpg"
+    ],
+    "unfolded-landscape": [
+      "/showcase/harvee-unfolded-landscape0.jpg",
+      "/showcase/harvee-unfolded-landscape1.jpg"
+    ]
+  },
+  "CARROT Weather": {
+    "folded-portrait": [
+      "/showcase/carrotweather-folded-portrait0.jpg",
+      "/showcase/carrotweather-folded-portrait1.jpg",
+      "/showcase/carrotweather-folded-portrait2.jpg",
+      "/showcase/carrotweather-folded-portrait3.jpg",
+      "/showcase/carrotweather-folded-portrait4.jpg",
+      "/showcase/carrotweather-folded-portrait5.jpg",
+      "/showcase/carrotweather-folded-portrait6.jpg"
+    ],
+    "unfolded-landscape": [
+      "/showcase/carrotweather-unfolded-landscape0.jpg"
+    ]
+  },
+  "Moonlitt": {
+    "unfolded-portrait": [
+      "/showcase/moonlitt-unfolded-portrait0.jpg",
+      "/showcase/moonlitt-unfolded-portrait1.jpg",
+      "/showcase/moonlitt-unfolded-portrait2.jpg"
+    ],
+    "unfolded-landscape": [
+      "/showcase/moonlitt-unfolded-landscape0.jpg",
+      "/showcase/moonlitt-unfolded-landscape1.jpg",
+      "/showcase/moonlitt-unfolded-landscape2.jpg",
+      "/showcase/moonlitt-unfolded-landscape3.jpg",
+      "/showcase/moonlitt-unfolded-landscape4.jpg",
+      "/showcase/moonlitt-unfolded-landscape5.jpg"
+    ]
+  },
+  "Things 3": {
+    "unfolded-portrait": [
+      "/showcase/things3-unfolded-portrait0.jpg",
+      "/showcase/things3-unfolded-portrait1.jpg"
+    ],
+    "unfolded-landscape": [
+      "/showcase/things3-unfolded-landscape0.jpg",
+      "/showcase/things3-unfolded-landscape1.jpg",
+      "/showcase/things3-unfolded-landscape2.jpg",
+      "/showcase/things3-unfolded-landscape3.jpg"
+    ]
+  },
+  "Water tracker Waterllama": {
+    "unfolded-portrait": [
+      "/showcase/watertracker-unfolded-portrait0.jpg",
+      "/showcase/watertracker-unfolded-portrait1.jpg",
+      "/showcase/watertracker-unfolded-portrait2.jpg",
+      "/showcase/watertracker-unfolded-portrait3.jpg",
+      "/showcase/watertracker-unfolded-portrait4.jpg",
+      "/showcase/watertracker-unfolded-portrait5.jpg",
+      "/showcase/watertracker-unfolded-portrait6.jpg",
+      "/showcase/watertracker-unfolded-portrait7.jpg",
+      "/showcase/watertracker-unfolded-portrait8.jpg",
+      "/showcase/watertracker-unfolded-portrait9.jpg"
+    ]
+  },
+  "TIDE": {
+    "unfolded-portrait": [
+      "/showcase/tide-unfolded-portrait0.jpg",
+      "/showcase/tide-unfolded-portrait1.jpg",
+      "/showcase/tide-unfolded-portrait2.jpg",
+      "/showcase/tide-unfolded-portrait3.jpg",
+      "/showcase/tide-unfolded-portrait4.jpg",
+      "/showcase/tide-unfolded-portrait5.jpg",
+      "/showcase/tide-unfolded-portrait6.jpg",
+      "/showcase/tide-unfolded-portrait7.jpg",
+      "/showcase/tide-unfolded-portrait8.jpg"
+    ]
+  },
+  "Flighty": {
+    "unfolded-portrait": [
+      "/showcase/flighty-unfolded-portrait0.jpg",
+      "/showcase/flighty-unfolded-portrait1.jpg",
+      "/showcase/flighty-unfolded-portrait2.jpg",
+      "/showcase/flighty-unfolded-portrait3.jpg",
+      "/showcase/flighty-unfolded-portrait4.jpg",
+      "/showcase/flighty-unfolded-portrait5.jpg"
+    ],
+    "unfolded-landscape": [
+      "/showcase/flighty-unfolded-landscape0.jpg",
+      "/showcase/flighty-unfolded-landscape1.jpg",
+      "/showcase/flighty-unfolded-landscape2.jpg",
+      "/showcase/flighty-unfolded-landscape3.jpg"
+    ]
+  },
+  "Sunlitt Sun Position and Path": {
+    "unfolded-portrait": [
+      "/showcase/sunlitt-unfolded-portrait0.jpg",
+      "/showcase/sunlitt-unfolded-portrait1.jpg"
+    ],
+    "unfolded-landscape": [
+      "/showcase/sunlitt-unfolded-landscape0.jpg",
+      "/showcase/sunlitt-unfolded-landscape1.jpg",
+      "/showcase/sunlitt-unfolded-landscape2.jpg",
+      "/showcase/sunlitt-unfolded-landscape3.jpg",
+      "/showcase/sunlitt-unfolded-landscape4.jpg"
+    ]
+  },
+  "PocketShelf": {
+    "unfolded-landscape": [
+      "/showcase/pocketshelf-unfolded-landscape0.jpg",
+      "/showcase/pocketshelf-unfolded-landscape1.jpg",
+      "/showcase/pocketshelf-unfolded-landscape2.jpg",
+      "/showcase/pocketshelf-unfolded-landscape3.jpg",
+      "/showcase/pocketshelf-unfolded-landscape4.jpg"
+    ]
+  },
+  "Gigs": {
+    "unfolded-landscape": [
+      "/showcase/gigs-unfolded-landscape0.jpg",
+      "/showcase/gigs-unfolded-landscape1.jpg",
+      "/showcase/gigs-unfolded-landscape2.jpg",
+      "/showcase/gigs-unfolded-landscape3.jpg"
+    ]
+  },
+  "Art of Flora": {
+    "unfolded-landscape": [
+      "/showcase/artofflora-unfolded-landscape0.jpg",
+      "/showcase/artofflora-unfolded-landscape1.jpg",
+      "/showcase/artofflora-unfolded-landscape2.jpg",
+      "/showcase/artofflora-unfolded-landscape3.jpg",
+      "/showcase/artofflora-unfolded-landscape4.jpg",
+      "/showcase/artofflora-unfolded-landscape5.jpg",
+      "/showcase/artofflora-unfolded-landscape6.jpg",
+      "/showcase/artofflora-unfolded-landscape7.jpg"
+    ]
+  },
+  "Craft": {
+    "unfolded-landscape": [
+      "/showcase/craft-unfolded-landscape0.jpg",
+      "/showcase/craft-unfolded-landscape1.jpg",
+      "/showcase/craft-unfolded-landscape2.jpg",
+      "/showcase/craft-unfolded-landscape3.jpg",
+      "/showcase/craft-unfolded-landscape4.jpg",
+      "/showcase/craft-unfolded-landscape5.jpg",
+      "/showcase/craft-unfolded-landscape6.jpg",
+      "/showcase/craft-unfolded-landscape7.jpg",
+      "/showcase/craft-unfolded-landscape8.jpg",
+      "/showcase/craft-unfolded-landscape9.jpg"
+    ]
+  },
+  "Art of Fauna": {
+    "unfolded-landscape": [
+      "/showcase/artoffauna-unfolded-landscape0.jpg",
+      "/showcase/artoffauna-unfolded-landscape1.jpg",
+      "/showcase/artoffauna-unfolded-landscape2.jpg",
+      "/showcase/artoffauna-unfolded-landscape3.jpg",
+      "/showcase/artoffauna-unfolded-landscape4.jpg",
+      "/showcase/artoffauna-unfolded-landscape5.jpg",
+      "/showcase/artoffauna-unfolded-landscape6.jpg",
+      "/showcase/artoffauna-unfolded-landscape7.jpg",
+      "/showcase/artoffauna-unfolded-landscape8.jpg",
+      "/showcase/artoffauna-unfolded-landscape9.jpg"
+    ]
+  },
+  "Tripsy": {
+    "folded-landscape": [
+      "/showcase/tripsy-folded-landscape0.jpg",
+      "/showcase/tripsy-folded-landscape1.jpg",
+      "/showcase/tripsy-folded-landscape2.jpg",
+      "/showcase/tripsy-folded-landscape3.jpg",
+      "/showcase/tripsy-folded-landscape4.jpg"
+    ]
+  },
+  "Bulletin": {
+    "folded-landscape": [
+      "/showcase/bulletin-folded-landscape0.jpg",
+      "/showcase/bulletin-folded-landscape1.jpg",
+      "/showcase/bulletin-folded-landscape2.jpg",
+      "/showcase/bulletin-folded-landscape3.jpg",
+      "/showcase/bulletin-folded-landscape4.jpg"
+    ]
+  }
+}

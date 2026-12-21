@@ -1,0 +1,177 @@
+.adminBanner {
+  height: auto;
+  padding: 38px 5%;
+  margin-bottom: 32px;
+}
+.adminBanner h1 {
+  font-size: clamp(46px, 5vw, 66px);
+}
+.adminBanner p {
+  margin: 8px 0 0;
+  max-width: 70%;
+}
+.adminBanner .flower {
+  width: 34%;
+  right: -7%;
+  top: -56%;
+}
+.adminLayout {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  gap: 4vw;
+  font-size: 14px;
+}
+.adminLayout aside {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  top: 22px;
+  max-height: calc(100dvh - 50px);
+}
+.adminSearch,
+.urlBox {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  background: var(--surface);
+  border-radius: 30px;
+  padding: 12px 17px;
+  border: 1px solid var(--line);
+}
+.adminSearch {
+  margin: 14px 0;
+}
+.adminLayout input {
+  width: 100%;
+  min-width: 0;
+}
+.adminLayout input:focus {
+  outline: none;
+}
+.adminLayout label:focus-within,
+.urlBox:focus-within,
+.adminLayout input.field:focus {
+  outline: 2px solid #986247;
+}
+.entries {
+  overflow: auto;
+}
+.entries button,
+.welcome button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  width: 100%;
+  text-align: left;
+  border-radius: 14px;
+}
+.entries img,
+.welcome img {
+  border-radius: 10px;
+}
+.adminLayout small {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+}
+.entries button:hover,
+.entries button[aria-pressed="true"],
+.welcome button:hover,
+.appPreview,
+.feedback {
+  background: var(--color-base-200);
+}
+.urlBox {
+  flex: 1;
+  min-width: min(220px, 100%);
+}
+.adminLayout h3 {
+  font:
+    25px/1.2 "Times New Roman",
+    serif;
+  letter-spacing: -0.04em;
+}
+.adminLayout h3 small {
+  display: inline;
+  font:
+    14px "DM Sans Variable",
+    sans-serif;
+}
+.welcome,
+.uploadSection {
+  padding-top: 22px;
+  margin-top: 26px;
+  border-top: 1px solid var(--line);
+}
+.welcome h3 {
+  margin-bottom: 14px;
+}
+.feedback,
+.appPreview {
+  padding: 20px;
+  border-radius: 18px;
+  margin: 16px 0;
+}
+.film {
+  display: flex;
+  gap: 12px;
+  overflow: auto;
+  padding-bottom: 10px;
+}
+.film > div,
+.film img {
+  flex-shrink: 0;
+}
+.film img {
+  height: 214px;
+  width: auto;
+  border-radius: 10px;
+}
+.uploadSection .film {
+  margin-top: 14px;
+  border: 1px dashed var(--line);
+  padding: 12px;
+  border-radius: 16px;
+}
+.publishBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  position: sticky;
+  bottom: 0;
+  padding: 18px 0;
+  background: var(--color-base-100);
+  margin-top: 16px;
+  color: var(--muted);
+}
+@media (max-width: 767px) {
+  .adminLayout {
+    display: block;
+  }
+  .adminLayout aside {
+    position: static;
+    margin-bottom: 24px;
+  }
+  .entries {
+    display: flex;
+  }
+  .entries button {
+    min-width: 140px;
+  }
+  .adminBanner .flower {
+    width: 62%;
+    right: -28%;
+    top: 0;
+  }
+  .adminBanner h1 {
+    text-align: left;
+  }
+  .admin header {
+    height: 66px;
+  }
+  .adminBanner p {
+    font-size: 14px;
+  }
+}
