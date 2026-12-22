@@ -543,6 +543,13 @@ export function Detail({
           <div
             key={tab + active}
             ref={strip}
+            data-phone-strip={
+              (tab === "Screenshots" && app.platform === "iPhone") ||
+              tab === "Onboarding" ||
+              tab === "Paywalls"
+                ? tab
+                : undefined
+            }
             className="strip flex overflow-x-auto snap-x"
             role="region"
             aria-label={app.name + " screenshots"}

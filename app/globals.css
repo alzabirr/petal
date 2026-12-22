@@ -470,23 +470,40 @@ kbd {
 .rightFlower {
   top: -13%;
 }
-.command {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 9px 16px;
-  background: #fffaf2cc;
-  border: 1px solid #ebdfd0;
-  border-radius: 40px;
-  font-size: 12px;
+.galleryHero.heroPanel {
+  height: auto;
+  min-height: clamp(190px, 15vw, 238px);
+  padding: 32px 16px;
+  background: linear-gradient(110deg, #d3e6de, #fff7e8 30%, #fff7e8 70%, #f9d7c3);
 }
-.command > span:first-child {
-  font-weight: 600;
-  border-right: 1px solid #ddccbc;
-  padding-right: 12px;
+.galleryHero::after {
+  display: none;
 }
-.command code {
-  color: #726255;
+.galleryHero p {
+  margin: 12px 0 0;
+  text-wrap: balance;
+}
+.galleryHero .leftFlower {
+  top: auto;
+  bottom: -52%;
+  left: -14%;
+}
+.galleryHero .rightFlower {
+  top: -48%;
+  right: -14%;
+}
+@media (max-width: 900px) {
+  .galleryHero .flower {
+    width: 245px;
+  }
+  .galleryHero .leftFlower {
+    left: -148px;
+    bottom: -90px;
+  }
+  .galleryHero .rightFlower {
+    right: -148px;
+    top: -85px;
+  }
 }
 .workspace {
   display: grid;
@@ -759,16 +776,41 @@ aside {
   max-width: 78vw;
   object-fit: contain;
 }
+.detail .strip[data-phone-strip] {
+  --phone-height: 594px;
+  --strip-radius: 28px;
+  gap: 20px;
+}
+@media (min-width: 768px) {
+  .detail .strip[data-phone-strip] {
+    --phone-height: max(240px, 100vh - 304px);
+  }
+}
+.strip[data-phone-strip] .pick img {
+  height: var(--phone-height);
+  max-width: none;
+  aspect-ratio: 274 / 594;
+  object-fit: cover;
+  border: 1px solid var(--line);
+}
+/* Keep wider App Store artwork intact, including landscape game screens. */
+.strip[data-phone-strip] .pick img.wideArtwork {
+  object-fit: contain;
+}
+.strip[data-phone-strip="Screenshots"] .pick img.wideArtwork {
+  aspect-ratio: auto;
+  max-width: 78vw;
+}
 .strip .pick {
   border-radius: 0;
 }
 .strip > :first-child .pick {
-  border-start-start-radius: 24px;
-  border-end-start-radius: 24px;
+  border-start-start-radius: var(--strip-radius, 24px);
+  border-end-start-radius: var(--strip-radius, 24px);
 }
 .strip > :last-child .pick {
-  border-start-end-radius: 24px;
-  border-end-end-radius: 24px;
+  border-start-end-radius: var(--strip-radius, 24px);
+  border-end-end-radius: var(--strip-radius, 24px);
 }
 .pick {
   position: relative;
@@ -995,14 +1037,6 @@ button:disabled {
     font-size: 13px;
     margin-bottom: 16px;
   }
-  .command {
-    font-size: 11px;
-    gap: 6px;
-    padding: 8px;
-  }
-  .command > span:first-child {
-    padding-right: 6px;
-  }
   .galleryTitle {
     font-size: 29px;
   }
@@ -1037,15 +1071,6 @@ button:disabled {
   .leftFlower,
   .rightFlower {
     top: 15%;
-  }
-  .command {
-    font-size: 10px;
-  }
-  .command code {
-    max-width: 54vw;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
   }
 }
 
@@ -1188,5 +1213,30 @@ aside {
       color var(--theme-fade) cubic-bezier(0.65, 0, 0.35, 1),
       background-color var(--theme-fade) cubic-bezier(0.65, 0, 0.35, 1),
       border-color var(--theme-fade) cubic-bezier(0.65, 0, 0.35, 1);
+  }
+}
+
+.petalWordmark {
+  container-type: inline-size;
+  overflow: hidden;
+  text-align: center;
+  background: transparent;
+  user-select: none;
+}
+
+.petalWordmark span {
+  display: block;
+  margin: max(32px, 0.12em) 0 -0.13em;
+  padding-right: 0.055em;
+  font-size: clamp(1px, 30cqw, 38rem);
+  line-height: 0.9;
+  color: #fb6029;
+  opacity: 0.46;
+  mask-image: linear-gradient(black 32%, transparent 98%);
+}
+
+@media (max-width: 760px) {
+  .petalWordmark span {
+    font-size: 39cqw;
   }
 }

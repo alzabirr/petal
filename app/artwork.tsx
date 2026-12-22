@@ -94,7 +94,13 @@ export function Art({
       alt={alt}
       className={className}
       onError={() => setReady(undefined)}
-      onLoad={(e) => e.currentTarget.classList.add("loaded")}
+      onLoad={({ currentTarget: image }) => {
+        image.classList.toggle(
+          "wideArtwork",
+          image.naturalWidth > image.naturalHeight * 0.49,
+        );
+        image.classList.add("loaded");
+      }}
     />
   );
 }

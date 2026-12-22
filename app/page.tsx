@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useMemo, useRef, useState } from "react";
 import Image from "next/image";
+import WordmarkFooter from "@/components/ui/wordmark-footer";
 import { SunMoonThemeToggle } from "@/components/ui/sun-moon-theme-toggle";
 import {
   ArrowLeft,
@@ -21,7 +22,6 @@ import {
   Smartphone,
   X,
   Clock3,
-  CodeXml,
 } from "lucide-react";
 import {
   views,
@@ -31,7 +31,6 @@ import {
   storePosts,
   postKinds,
   colors,
-  command,
   media,
   capture,
   type App,
@@ -42,7 +41,7 @@ import { handleGalleryClick, playCopySound, playPop } from "./sounds";
 import { useLibrary } from "./use-library";
 import { CategoryIcon } from "./category-icon";
 import { Art } from "./artwork";
-import { Card, CopyGlyph, Detail } from "./gallery";
+import { Card, Detail } from "./gallery";
 
 const initial: Folder = { id: "saved", name: "Saved", color: 0, items: [] };
 
@@ -67,7 +66,7 @@ function viewKey(view: View) {
 }
 function readRoute() {
   const app = new URLSearchParams(location.search).get("app");
-  if (location.pathname === "/explore" && app) return ["explore", app];
+  if (location.pathname === "/explore") return ["explore", app ?? ""];
   try {
     return location.hash.slice(1).split("/").map(decodeURIComponent);
   } catch {
@@ -197,7 +196,6 @@ export default function Home() {
   const [image, setImage] = useState("");
   const [position, move] = useState(0);
   const [toast, tell] = useState("");
-  const [copied, setCopied] = useState(false);
   const [shareLink, setShare] = useState("");
   const dialog = useRef<HTMLDialogElement>(null);
   const search = useRef<HTMLInputElement>(null);
@@ -220,6 +218,13 @@ export default function Home() {
         : undefined;
   const library = page === "collections" && !folder;
   const gallery = !app && !folder && !library;
+  const showHomeFooter =
+    page === "" &&
+    view === "Screenshots" &&
+    platform === "iPhone" &&
+    sort === "Hot Picks" &&
+    category === categories[0] &&
+    !query.trim();
   const inspiration = gallery && view === "Inspiration";
   const mode = gallery ? view : "Screenshots";
   const saved = new Set(folders.flatMap((f) => f.items));
@@ -286,7 +291,6 @@ export default function Home() {
     clearTimeout(timer.current);
     timer.current = window.setTimeout(() => {
       tell("");
-      setCopied(false);
     }, 2300);
   }
   function close() {
@@ -414,16 +418,6 @@ export default function Home() {
       window.removeEventListener("offline", network);
     };
   }, []);
-  async function copyCommand() {
-    try {
-      await navigator.clipboard.writeText(command);
-      playCopySound();
-      setCopied(true);
-      notify("Command copied");
-    } catch {
-      notify("Select the command to copy it");
-    }
-  }
   function filters(next: View, cat: string, device = platform) {
     const params = new URLSearchParams();
     if (next !== "Screenshots") params.set("view", viewKey(next));
@@ -761,7 +755,7 @@ export default function Home() {
   return (
     <main
       onClickCapture={handleGalleryClick}
-      className="galleryShell pb-16"
+      className={showHomeFooter ? "galleryShell" : "galleryShell pb-16"}
     >
       <header className="flex items-center justify-between sticky top-0 z-20">
         <button className="brand flex items-center gap-2" onClick={reset}>
@@ -826,18 +820,20 @@ export default function Home() {
               {news}
               {request}
             </div>
-            <button data-sound="copy" onClick={copyCommand}>
-              <CopyGlyph done={copied} size={16} />
-              {copied ? "Copied" : "Copy ASO skill"}
-            </button>
-            <a
-              href="https://github.com/alexszczurek/before-skills"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <CodeXml size={16} />
-              ASO skill on GitHub
-            </a>
+            {showHomeFooter && (
+              <button
+                onClick={(event) => {
+                  event.currentTarget
+                    .closest("details")
+                    ?.removeAttribute("open");
+                  const footer = document.getElementById("petal-footer");
+                  footer?.focus({ preventScroll: true });
+                  footer?.scrollIntoView();
+                }}
+              >
+                Jump to footer
+              </button>
+            )}
             {coffee && (
               <a href={coffee} target="_blank" rel="noreferrer">
                 <Coffee size={16} />
@@ -872,7 +868,7 @@ export default function Home() {
         </p>
       )}
       {gallery && !query && (
-        <section className="heroPanel relative isolate overflow-hidden flex flex-col justify-center items-center text-center">
+        <section className="galleryHero heroPanel relative isolate overflow-hidden flex flex-col justify-center items-center text-center">
           <div className="flower leftFlower" />
           <div className="flower rightFlower" />
           <h1>
@@ -882,13 +878,6 @@ export default function Home() {
             Explore screenshots, onboarding, paywalls and icons for iPhone and
             Mac.
           </p>
-          <button className="command" data-sound="copy" onClick={copyCommand}>
-            <span>ASO skill</span>
-            <code className="copyLabel" data-label={command}>
-              {copied ? "Copied!" : command}
-            </code>
-            <CopyGlyph done={copied} size={14} />
-          </button>
         </section>
       )}
       <div className="workspace">
@@ -1208,6 +1197,7 @@ export default function Home() {
           )}
         </div>
       </div>
+      {showHomeFooter && <WordmarkFooter />}
       <dialog
         className={"modal " + (panel === "Filters" ? "modal-start" : "")}
         ref={dialog}
@@ -1408,7 +1398,11 @@ function AppGrid({
     if (!next.current) return;
     const observer = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting) more();
+        if (
+          entry.isIntersecting &&
+          !document.querySelector("#petal-footer:focus-within")
+        )
+          more();
       },
       { rootMargin: "450px" },
     );

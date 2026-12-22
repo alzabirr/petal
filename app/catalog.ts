@@ -109,7 +109,6 @@ export const colors = [
   "#ba9ddb",
   "#db94b4",
 ];
-export const command = "npx skills add alexszczurek/before-skills";
 
 export function keyFor(app: App) {
   if (app.platform === "Mac") return "mac-" + app.name.toLowerCase();
