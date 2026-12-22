@@ -25,12 +25,21 @@ function allowed(req: Request) {
 const fail = (error: string, status = 400) =>
   Response.json({ error }, { status });
 async function download(src: string, index: number) {
-  const r = await fetch(src, {
+  const hd =
+    index === 0
+      ? src
+      : src.replace(/\/\d+x\d+bb\.(jpg|png|webp)$/i, "/2560x2868bb-95.webp");
+  const r = await fetch(hd, {
     signal: AbortSignal.timeout(25000),
     redirect: "error",
-  }).catch(() =>
-    fetch(src, { signal: AbortSignal.timeout(25000), redirect: "error" }),
-  );
+  })
+    .then((res) => {
+      if (!res.ok) throw Error();
+      return res;
+    })
+    .catch(() =>
+      fetch(src, { signal: AbortSignal.timeout(25000), redirect: "error" }),
+    );
   if (!r.ok)
     throw Error("An Apple image could not be downloaded. Retry the import.");
   return image(Buffer.from(await r.arrayBuffer()), index === 0);

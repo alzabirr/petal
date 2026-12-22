@@ -1,3 +1,4 @@
+import { Art, fetchArtwork } from "./artwork";
 import { playCopySound } from "./sounds";
 import { useEffect, useState, useRef, type ReactNode } from "react";
 import Image from "next/image";
@@ -24,26 +25,23 @@ async function renderStrip(paths: string[]) {
   const bitmaps: ImageBitmap[] = [];
   try {
     for (const path of paths) {
-      const response = await fetch(path);
+      const response = await fetchArtwork(path);
       if (!response.ok) throw Error();
       const blob = await response.blob();
       const bitmap = await createImageBitmap(blob);
-      if (paths.length > 1 && bitmap.height > 1000) {
-        const small = await createImageBitmap(bitmap, {
-          resizeHeight: 1000,
-          resizeWidth: Math.round((bitmap.width * 1000) / bitmap.height),
-        });
-        bitmap.close();
-        bitmaps.push(small);
-      } else bitmaps.push(bitmap);
+      bitmaps.push(bitmap);
     }
     const canvas = document.createElement("canvas");
     const width = bitmaps.reduce((w, b) => w + b.width + 8, 0) - 8;
-    const scale = Math.min(1, 15000 / width);
-    canvas.width = Math.ceil(width * scale);
-    canvas.height = Math.ceil(
-      Math.max(...bitmaps.map((b) => b.height)) * scale,
+    const height = Math.max(...bitmaps.map((b) => b.height));
+    // Limit large composites to a safe canvas area without shrinking every shot.
+    const scale = Math.min(
+      1,
+      15000 / width,
+      Math.sqrt(16_000_000 / (width * height)),
     );
+    canvas.width = Math.ceil(width * scale);
+    canvas.height = Math.ceil(height * scale);
     const ctx = canvas.getContext("2d")!;
     ctx.scale(scale, scale);
     let x = 0;
@@ -223,18 +221,6 @@ export function Preview({ src, poster }: { src: string; poster: string }) {
     />
   );
 }
-export function Art({ src, alt = "" }: { src: string; alt?: string }) {
-  return (
-    <Image
-      unoptimized
-      src={src}
-      width={390}
-      height={844}
-      alt={alt}
-      onLoad={(e) => e.currentTarget.classList.add("loaded")}
-    />
-  );
-}
 function headerVideo(app: App) {
   const url = design(app)?.video;
   return typeof url === "string" ? url : "";
@@ -298,7 +284,7 @@ export function Card({
                     ? 2
                     : 3,
                 )
-            ).map((src) => <Art key={src} src={src} />)
+            ).map((src) => <Art preview key={src} src={src} />)
           )}
           {paywall && images.length > 1 && (
             <small className="tag">{images.length} screens</small>
@@ -401,7 +387,7 @@ export function Detail({
         <ArrowLeft size={17} />
         Back to gallery
       </button>
-      <div className="flex items-center gap-4">
+      <div className="flex items-center gap-4 max-w-2xl">
         <Image
           unoptimized
           className="size-16 md:size-20 shrink-0 rounded-2xl"
@@ -410,7 +396,7 @@ export function Detail({
           height={80}
           alt=""
         />
-        <div>
+        <div className="min-w-0 wrap-anywhere">
           <h1 className="galleryTitle">{app.name}</h1>
           <p>{app.category}</p>
         </div>

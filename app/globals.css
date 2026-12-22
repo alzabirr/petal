@@ -373,12 +373,24 @@ header {
   font-size: 13px;
 }
 
-header:before {
+.galleryShell {
+  --gutter: clamp(16px, 1.4vw, 32px);
+  padding-inline: var(--gutter);
+}
+.galleryShell > header:before {
   content: "";
   position: absolute;
-  inset: 0 calc(50% - 49.5vw);
+  inset: 0 calc(-1 * var(--gutter));
   background: inherit;
   z-index: -1;
+}
+@media (min-width: 1280px) {
+  .galleryShell > header {
+    justify-content: flex-start;
+  }
+  .galleryShell > header .input {
+    margin-right: auto;
+  }
 }
 header .input {
   background: var(--surface);
@@ -478,8 +490,8 @@ kbd {
 }
 .workspace {
   display: grid;
-  grid-template-columns: 212px minmax(0, 1fr);
-  gap: clamp(24px, 3vw, 48px);
+  grid-template-columns: clamp(212px, 13.5vw, 292px) minmax(0, 1fr);
+  gap: clamp(24px, 2vw, 48px);
   margin-top: 32px;
 }
 aside {
@@ -583,7 +595,14 @@ aside {
 .cards {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 30px 20px;
+  gap: clamp(30px, 3vw, 60px) clamp(20px, 2vw, 44px);
+}
+.cards > article {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.cards .previews:not(.iconTile) {
+  gap: clamp(4px, 0.4vw, 8px);
 }
 .cards h3 {
   font-size: 15px;
@@ -720,6 +739,8 @@ aside {
 }
 .detail .strip {
   gap: clamp(12px, 1.3vw, 22px);
+  margin-inline-end: calc(-1 * var(--gutter));
+  padding-inline-end: var(--gutter);
   margin-bottom: 16px;
   scrollbar-width: none;
   overscroll-behavior-x: contain;
@@ -729,7 +750,7 @@ aside {
 }
 @media (min-width: 1101px) {
   .workspace:has(.detail) {
-    grid-template-columns: clamp(240px, 19vw, 292px) minmax(0, 1fr);
+    grid-template-columns: clamp(240px, 19.5vw, 390px) minmax(0, 1fr);
   }
 }
 .pick img {

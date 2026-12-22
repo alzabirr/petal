@@ -1,7 +1,7 @@
 import { playPop } from "./sounds";
 import { useState } from "react";
 import { media, type App, type View } from "./catalog";
-import Image from "next/image";
+import { Art } from "./artwork";
 
 export function Compare({
   apps,
@@ -58,10 +58,7 @@ export function Compare({
             {rows.map((r, j) =>
               r[i] ? (
                 <button key={j} onClick={() => zoom(r[i])}>
-                  <Image
-                    unoptimized
-                    width={390}
-                    height={844}
+                  <Art
                     src={r[i]}
                     alt={pair[j].name + " screen " + (i + 1)}
                   />

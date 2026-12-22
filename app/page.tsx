@@ -41,7 +41,8 @@ import {
 import { handleGalleryClick, playCopySound, playPop } from "./sounds";
 import { useLibrary } from "./use-library";
 import { CategoryIcon } from "./category-icon";
-import { Art, Card, CopyGlyph, Detail } from "./gallery";
+import { Art } from "./artwork";
+import { Card, CopyGlyph, Detail } from "./gallery";
 
 const initial: Folder = { id: "saved", name: "Saved", color: 0, items: [] };
 
@@ -760,7 +761,7 @@ export default function Home() {
   return (
     <main
       onClickCapture={handleGalleryClick}
-      className="mx-auto w-[92%] max-w-[1320px] pb-16"
+      className="galleryShell pb-16"
     >
       <header className="flex items-center justify-between sticky top-0 z-20">
         <button className="brand flex items-center gap-2" onClick={reset}>
@@ -1242,12 +1243,9 @@ export default function Home() {
             ) : panel === "Request app" || panel === "Submit yours" ? (
               <Inbox type={panel} close={close} />
             ) : panel === "Image" ? (
-              <Image
+              <Art
                 src={image}
-                width={800}
-                height={1200}
                 alt="Enlarged screenshot"
-                unoptimized
                 className="w-auto max-h-[80vh] object-contain mx-auto"
               />
             ) : panel === "Post" && post ? (

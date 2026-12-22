@@ -45,8 +45,8 @@ export async function image(bytes: Buffer, icon = false) {
     throw Error("Choose a JPEG, PNG or WebP image.");
   const data = await input
     .rotate()
-    .resize({ width: icon ? 256 : 1440, withoutEnlargement: true })
-    .webp({ quality: 90 })
+    .resize({ width: icon ? 512 : 2560, withoutEnlargement: true })
+    .webp({ quality: 95, smartSubsample: true })
     .toBuffer();
   const file = digest(data) + ".webp";
   await mkdir(mediaDir, { recursive: true });
