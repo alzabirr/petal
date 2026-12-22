@@ -297,7 +297,7 @@ export default function Admin() {
               <p className="mt-2 text-sm">
                 {original && !importLink
                   ? draft?.archive
-                    ? "Archived listing from before.click. Paste its matching Apple link to refresh."
+                    ? "Paste the matching App Store link to refresh this listing."
                     : "Keep the current listing or paste its App Store link to refresh."
                   : "Import the name, icon, category and screenshots from Apple."}
               </p>

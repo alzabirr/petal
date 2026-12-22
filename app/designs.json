@@ -85,7 +85,15 @@
   },
   "MoneyCoach AI Budget Planner": {
     "header": "/showcase/moneycoachaibudgetplanner.webp",
-    "video": "/showcase/moneycoachaibudgetplanner-preview.mp4"
+    "video": "/showcase/moneycoachaibudgetplanner-preview.mp4",
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/989642198-unfolded-landscape-0.webp",
+      "/duo/989642198-unfolded-landscape-1.webp",
+      "/duo/989642198-unfolded-landscape-2.webp",
+      "/duo/989642198-unfolded-landscape-3.webp",
+      "/duo/989642198-unfolded-landscape-4.webp"
+    ]
   },
   "Penbook": {
     "header": "/showcase/penbook.webp",
@@ -191,7 +199,13 @@
     "video": "/showcase/oneyear-preview.mp4"
   },
   "Post Club": {
-    "header": "/showcase/postclub.webp"
+    "header": "/showcase/postclub.webp",
+    "duoSource": "App Store",
+    "unfolded-portrait": [
+      "/duo/6820756745-unfolded-portrait-0.webp",
+      "/duo/6820756745-unfolded-portrait-1.webp",
+      "/duo/6820756745-unfolded-portrait-2.webp"
+    ]
   },
   "Brink": {
     "header": "/showcase/brink.webp"
@@ -200,7 +214,13 @@
     "header": "/showcase/rek.webp"
   },
   "AltoPaint": {
-    "header": "/showcase/altopaint.webp"
+    "header": "/showcase/altopaint.webp",
+    "duoSource": "App Store",
+    "unfolded-portrait": [
+      "/duo/6825181273-unfolded-portrait-0.webp",
+      "/duo/6825181273-unfolded-portrait-1.webp",
+      "/duo/6825181273-unfolded-portrait-2.webp"
+    ]
   },
   "Time Player Cassette": {
     "header": "/showcase/timeplayercassette.webp"
@@ -506,13 +526,24 @@
     "header": "/showcase/lumap.webp"
   },
   "Map My Day!": {
-    "header": "/showcase/mapmyday.webp"
+    "header": "/showcase/mapmyday.webp",
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/1449075057-unfolded-landscape-0.webp",
+      "/duo/1449075057-unfolded-landscape-1.webp"
+    ]
   },
   "BlindPay": {
     "header": "/showcase/blindpay.webp"
   },
   "Game Maps IRL": {
-    "header": "/showcase/gamemapsirl.webp"
+    "header": "/showcase/gamemapsirl.webp",
+    "duoSource": "App Store",
+    "unfolded-portrait": [
+      "/duo/6742728012-unfolded-portrait-0.webp",
+      "/duo/6742728012-unfolded-portrait-1.webp",
+      "/duo/6742728012-unfolded-portrait-2.webp"
+    ]
   },
   "Focus Traveller": {
     "header": "/showcase/focustraveller.webp"
@@ -563,7 +594,9 @@
       "/showcase/slopes-folded-portrait7.jpg",
       "/showcase/slopes-folded-portrait8.jpg",
       "/showcase/slopes-folded-portrait9.jpg"
-    ]
+    ],
+    "header": "/headers/643351983.webp",
+    "headerSource": "App Store"
   },
   "Hearing Buddy": {
     "folded-portrait": [
@@ -588,7 +621,9 @@
       "/showcase/tiimo-folded-portrait3.jpg",
       "/showcase/tiimo-folded-portrait4.jpg",
       "/showcase/tiimo-folded-portrait5.jpg"
-    ]
+    ],
+    "header": "/headers/1480220328.webp",
+    "headerSource": "App Store"
   },
   "(Not Boring) Camera": {
     "folded-portrait": [
@@ -666,7 +701,9 @@
       "/showcase/noted-folded-portrait5.jpg",
       "/showcase/noted-folded-portrait6.jpg",
       "/showcase/noted-folded-portrait7.jpg"
-    ]
+    ],
+    "header": "/headers/1149425482.webp",
+    "headerSource": "App Store"
   },
   "Bear Markdown Notes & Journal": {
     "folded-portrait": [
@@ -719,7 +756,9 @@
     ],
     "unfolded-landscape": [
       "/showcase/carrotweather-unfolded-landscape0.jpg"
-    ]
+    ],
+    "header": "/headers/961390574.webp",
+    "headerSource": "App Store"
   },
   "Moonlitt": {
     "unfolded-portrait": [
@@ -789,7 +828,9 @@
       "/showcase/flighty-unfolded-landscape1.jpg",
       "/showcase/flighty-unfolded-landscape2.jpg",
       "/showcase/flighty-unfolded-landscape3.jpg"
-    ]
+    ],
+    "header": "/headers/1358823008.webp",
+    "headerSource": "App Store"
   },
   "Sunlitt Sun Position and Path": {
     "unfolded-portrait": [
@@ -877,6 +918,1561 @@
       "/showcase/bulletin-folded-landscape2.jpg",
       "/showcase/bulletin-folded-landscape3.jpg",
       "/showcase/bulletin-folded-landscape4.jpg"
+    ]
+  },
+  "LinkedIn": {
+    "header": "/headers/288429040.webp",
+    "headerSource": "App Store"
+  },
+  "Target: Shop. Style. Save.": {
+    "header": "/headers/297430070.webp",
+    "headerSource": "App Store"
+  },
+  "Amazon Shopping": {
+    "header": "/headers/297606951.webp",
+    "headerSource": "App Store"
+  },
+  "WhatsApp": {
+    "header": "/headers/310633997.webp",
+    "headerSource": "App Store"
+  },
+  "Zillow Real Estate & Rentals": {
+    "header": "/headers/310738695.webp",
+    "headerSource": "App Store"
+  },
+  "Chess.com - Play and Learn": {
+    "header": "/headers/329218549.webp",
+    "headerSource": "App Store"
+  },
+  "Starbucks": {
+    "header": "/headers/331177714.webp",
+    "headerSource": "App Store"
+  },
+  "CNN: Live & Breaking News": {
+    "header": "/headers/331786748.webp",
+    "headerSource": "App Store"
+  },
+  "Walmart: Shopping & Savings": {
+    "header": "/headers/338137227.webp",
+    "headerSource": "App Store",
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/338137227-unfolded-landscape-0.webp",
+      "/duo/338137227-unfolded-landscape-1.webp"
+    ],
+    "folded-portrait": [
+      "/duo/338137227-folded-portrait-0.webp",
+      "/duo/338137227-folded-portrait-1.webp"
+    ]
+  },
+  "Southwest Airlines: Travel App": {
+    "header": "/headers/344542975.webp",
+    "headerSource": "App Store"
+  },
+  "Netflix": {
+    "header": "/headers/363590051.webp",
+    "headerSource": "App Store",
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/363590051-unfolded-landscape-0.webp",
+      "/duo/363590051-unfolded-landscape-1.webp",
+      "/duo/363590051-unfolded-landscape-2.webp"
+    ]
+  },
+  "The Wall Street Journal": {
+    "header": "/headers/364387007.webp",
+    "headerSource": "App Store"
+  },
+  "American Airlines": {
+    "header": "/headers/382698565.webp",
+    "headerSource": "App Store",
+    "duoSource": "App Store",
+    "folded-portrait": [
+      "/duo/382698565-folded-portrait-0.webp",
+      "/duo/382698565-folded-portrait-1.webp"
+    ]
+  },
+  "Fly Delta": {
+    "header": "/headers/388491656.webp",
+    "headerSource": "App Store"
+  },
+  "NFL": {
+    "header": "/headers/389781154.webp",
+    "headerSource": "App Store"
+  },
+  "Instagram": {
+    "header": "/headers/389801252.webp",
+    "headerSource": "App Store",
+    "duoSource": "App Store",
+    "folded-landscape": [
+      "/duo/389801252-folded-landscape-0.webp",
+      "/duo/389801252-folded-landscape-1.webp"
+    ]
+  },
+  "Capital One Mobile": {
+    "header": "/headers/407558537.webp",
+    "headerSource": "App Store"
+  },
+  "Expedia: Hotels, Flights, Cars": {
+    "header": "/headers/427916203.webp",
+    "headerSource": "App Store"
+  },
+  "Roblox": {
+    "header": "/headers/431946152.webp",
+    "headerSource": "App Store"
+  },
+  "United Airlines": {
+    "header": "/headers/449945214.webp",
+    "headerSource": "App Store"
+  },
+  "Marriott Bonvoy: Book Hotels": {
+    "header": "/headers/455004730.webp",
+    "headerSource": "App Store"
+  },
+  "Citymapper: All Live Transit": {
+    "header": "/headers/469463298.webp",
+    "headerSource": "App Store"
+  },
+  "Etsy": {
+    "header": "/headers/477128284.webp",
+    "headerSource": "App Store",
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/477128284-unfolded-landscape-0.webp",
+      "/duo/477128284-unfolded-landscape-1.webp",
+      "/duo/477128284-unfolded-landscape-2.webp"
+    ]
+  },
+  "Fishbrain": {
+    "header": "/headers/477967747.webp",
+    "headerSource": "App Store"
+  },
+  "Edjing Mix: DJ Music Mixer App": {
+    "header": "/headers/493226494.webp",
+    "headerSource": "App Store",
+    "duoSource": "App Store",
+    "unfolded-portrait": [
+      "/duo/493226494-unfolded-portrait-0.webp",
+      "/duo/493226494-unfolded-portrait-1.webp",
+      "/duo/493226494-unfolded-portrait-2.webp",
+      "/duo/493226494-unfolded-portrait-3.webp",
+      "/duo/493226494-unfolded-portrait-4.webp"
+    ]
+  },
+  "Transit": {
+    "header": "/headers/498151501.webp",
+    "headerSource": "App Store"
+  },
+  "SpotHero: #1 Rated Parking App": {
+    "header": "/headers/499097243.webp",
+    "headerSource": "App Store",
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/499097243-unfolded-landscape-0.webp",
+      "/duo/499097243-unfolded-landscape-1.webp",
+      "/duo/499097243-unfolded-landscape-2.webp"
+    ]
+  },
+  "Depop - Buy & Sell Clothes": {
+    "header": "/headers/518684914.webp",
+    "headerSource": "App Store",
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/518684914-unfolded-landscape-0.webp",
+      "/duo/518684914-unfolded-landscape-1.webp",
+      "/duo/518684914-unfolded-landscape-2.webp"
+    ]
+  },
+  "ZipRecruiter Job Search": {
+    "header": "/headers/541933937.webp",
+    "headerSource": "App Store"
+  },
+  "Amazon Prime Video": {
+    "header": "/headers/545519333.webp",
+    "headerSource": "App Store",
+    "duoSource": "App Store",
+    "folded-portrait": [
+      "/duo/545519333-folded-portrait-0.webp",
+      "/duo/545519333-folded-portrait-1.webp"
+    ]
+  },
+  "Tinder Dating App: Date & Chat": {
+    "header": "/headers/547702041.webp",
+    "headerSource": "App Store"
+  },
+  "Turo — Better car rental": {
+    "header": "/headers/555063314.webp",
+    "headerSource": "App Store"
+  },
+  "Duolingo": {
+    "header": "/headers/570060128.webp",
+    "headerSource": "App Store"
+  },
+  "Township": {
+    "header": "/headers/638689075.webp",
+    "headerSource": "App Store"
+  },
+  "Apple Developer": {
+    "header": "/headers/640199958.webp",
+    "headerSource": "App Store",
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/640199958-unfolded-landscape-0.webp"
+    ],
+    "folded-portrait": [
+      "/duo/640199958-folded-portrait-0.webp",
+      "/duo/640199958-folded-portrait-1.webp"
+    ]
+  },
+  "TikTok - Videos, Shop & LIVE": {
+    "header": "/headers/835599320.webp",
+    "headerSource": "App Store"
+  },
+  "Lightroom Photo Editor & Video": {
+    "header": "/headers/878783582.webp",
+    "headerSource": "App Store"
+  },
+  "Hopper": {
+    "header": "/headers/904052407.webp",
+    "headerSource": "App Store"
+  },
+  "Revolut": {
+    "header": "/headers/932493382.webp",
+    "headerSource": "App Store"
+  },
+  "Microsoft Outlook": {
+    "header": "/headers/951937596.webp",
+    "headerSource": "App Store",
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/951937596-unfolded-landscape-0.webp",
+      "/duo/951937596-unfolded-landscape-1.webp",
+      "/duo/951937596-unfolded-landscape-2.webp"
+    ]
+  },
+  "Paste": {
+    "header": "/headers/967805235.webp",
+    "headerSource": "App Store"
+  },
+  "Flo Cycle & Period Tracker": {
+    "header": "/headers/1038369065.webp",
+    "headerSource": "App Store"
+  },
+  "NimbleRx": {
+    "header": "/headers/1047798731.webp",
+    "headerSource": "App Store"
+  },
+  "Adobe Express: Create Anything": {
+    "header": "/headers/1051937863.webp",
+    "headerSource": "App Store"
+  },
+  "Monzo": {
+    "header": "/headers/1052238659.webp",
+    "headerSource": "App Store"
+  },
+  "Too Good To Go: End Food Waste": {
+    "header": "/headers/1060683933.webp",
+    "headerSource": "App Store"
+  },
+  "Reddit": {
+    "header": "/headers/1064216828.webp",
+    "headerSource": "App Store",
+    "duoSource": "App Store",
+    "folded-portrait": [
+      "/duo/1064216828-folded-portrait-0.webp",
+      "/duo/1064216828-folded-portrait-1.webp"
+    ]
+  },
+  "The New Yorker": {
+    "header": "/headers/1081530898.webp",
+    "headerSource": "App Store"
+  },
+  "Nike": {
+    "header": "/headers/1095459556.webp",
+    "headerSource": "App Store"
+  },
+  "Klarna: Smarter everyday money": {
+    "header": "/headers/1115120118.webp",
+    "headerSource": "App Store"
+  },
+  "Apple Support": {
+    "header": "/headers/1130498044.webp",
+    "headerSource": "App Store"
+  },
+  "Filtru": {
+    "header": "/headers/1150921819.webp",
+    "headerSource": "App Store"
+  },
+  "Dogo": {
+    "header": "/headers/1153294767.webp",
+    "headerSource": "App Store"
+  },
+  "AMBOSS Medical Knowledge": {
+    "header": "/headers/1169487026.webp",
+    "headerSource": "App Store"
+  },
+  "Microsoft Edge": {
+    "header": "/headers/1288723196.webp",
+    "headerSource": "App Store"
+  },
+  "Complete Anatomy for iPhone": {
+    "header": "/headers/1309253074.webp",
+    "headerSource": "App Store"
+  },
+  "Endel": {
+    "header": "/headers/1346247457.webp",
+    "headerSource": "App Store"
+  },
+  "Translate Now - AI Translator": {
+    "header": "/headers/1348028646.webp",
+    "headerSource": "App Store",
+    "duoSource": "App Store",
+    "folded-portrait": [
+      "/duo/1348028646-folded-portrait-0.webp",
+      "/duo/1348028646-folded-portrait-1.webp"
+    ]
+  },
+  "UnitedHealthcare": {
+    "header": "/headers/1348316600.webp",
+    "headerSource": "App Store"
+  },
+  "Savee — Inspiration for you": {
+    "header": "/headers/1375238218.webp",
+    "headerSource": "App Store"
+  },
+  "Galatea: Audio Stories & Books": {
+    "header": "/headers/1380362212.webp",
+    "headerSource": "App Store"
+  },
+  "Hallow: Prayer & Meditation": {
+    "header": "/headers/1405323394.webp",
+    "headerSource": "App Store"
+  },
+  "Scriptable": {
+    "header": "/headers/1405459188.webp",
+    "headerSource": "App Store",
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/1405459188-unfolded-landscape-0.webp",
+      "/duo/1405459188-unfolded-landscape-1.webp",
+      "/duo/1405459188-unfolded-landscape-2.webp"
+    ],
+    "folded-portrait": [
+      "/duo/1405459188-folded-portrait-0.webp",
+      "/duo/1405459188-folded-portrait-1.webp"
+    ]
+  },
+  "Dazz Cam - Vintage Camera": {
+    "header": "/headers/1422471180.webp",
+    "headerSource": "App Store"
+  },
+  "Drive Weather": {
+    "header": "/headers/1424517685.webp",
+    "headerSource": "App Store"
+  },
+  "Commons": {
+    "header": "/headers/1438446236.webp",
+    "headerSource": "App Store"
+  },
+  "Goodnotes": {
+    "header": "/headers/1444383602.webp",
+    "headerSource": "App Store"
+  },
+  "Disney+": {
+    "header": "/headers/1446075923.webp",
+    "headerSource": "App Store"
+  },
+  "Polestar": {
+    "header": "/headers/1451196635.webp",
+    "headerSource": "App Store"
+  },
+  "Weather on the Way": {
+    "header": "/headers/1471394318.webp",
+    "headerSource": "App Store",
+    "duoSource": "App Store",
+    "unfolded-portrait": [
+      "/duo/1471394318-unfolded-portrait-0.webp"
+    ],
+    "unfolded-landscape": [
+      "/duo/1471394318-unfolded-landscape-0.webp",
+      "/duo/1471394318-unfolded-landscape-1.webp"
+    ],
+    "folded-portrait": [
+      "/duo/1471394318-folded-portrait-0.webp",
+      "/duo/1471394318-folded-portrait-1.webp"
+    ]
+  },
+  "onX Offroad: Trail Maps & GPS": {
+    "header": "/headers/1475112177.webp",
+    "headerSource": "App Store"
+  },
+  "Book Tracker: Bookshelf & TBR": {
+    "header": "/headers/1491660771.webp",
+    "headerSource": "App Store"
+  },
+  "CapCut": {
+    "header": "/headers/1500855883.webp",
+    "headerSource": "App Store"
+  },
+  "GoodNovel - Booktok, Stories": {
+    "header": "/headers/1503128132.webp",
+    "headerSource": "App Store"
+  },
+  "Themify - Widget & Icon Themes": {
+    "header": "/headers/1534126062.webp",
+    "headerSource": "App Store"
+  },
+  "FOX Weather: Daily Forecasts": {
+    "header": "/headers/1559236118.webp",
+    "headerSource": "App Store"
+  },
+  "3D modeling: Design my model": {
+    "header": "/headers/1583923782.webp",
+    "headerSource": "App Store"
+  },
+  "Anatomy Learning - 3D Atlas": {
+    "header": "/headers/1593953398.webp",
+    "headerSource": "App Store"
+  },
+  "Locket": {
+    "header": "/headers/1600525061.webp",
+    "headerSource": "App Store"
+  },
+  "Collectr - TCG Collector App": {
+    "header": "/headers/1603892248.webp",
+    "headerSource": "App Store"
+  },
+  "LaunchBuddy: App Planner": {
+    "header": "/headers/1615169630.webp",
+    "headerSource": "App Store"
+  },
+  "Mico - Widget & Live Wallpaper": {
+    "header": "/headers/1640653011.webp",
+    "headerSource": "App Store"
+  },
+  "Temu: Shop Like a Billionaire": {
+    "header": "/headers/1641486558.webp",
+    "headerSource": "App Store",
+    "duoSource": "App Store",
+    "unfolded-portrait": [
+      "/duo/1641486558-unfolded-portrait-0.webp",
+      "/duo/1641486558-unfolded-portrait-1.webp"
+    ],
+    "unfolded-landscape": [
+      "/duo/1641486558-unfolded-landscape-0.webp"
+    ],
+    "folded-portrait": [
+      "/duo/1641486558-folded-portrait-0.webp",
+      "/duo/1641486558-folded-portrait-1.webp"
+    ]
+  },
+  "chilli": {
+    "header": "/headers/1645549437.webp",
+    "headerSource": "App Store"
+  },
+  "CoinIn: Coin Scan Identifier": {
+    "header": "/headers/1672111368.webp",
+    "headerSource": "App Store"
+  },
+  "GlobalComix": {
+    "header": "/headers/6444957733.webp",
+    "headerSource": "App Store"
+  },
+  "Daily Relics": {
+    "header": "/headers/6451397295.webp",
+    "headerSource": "App Store",
+    "duoSource": "App Store",
+    "folded-portrait": [
+      "/duo/6451397295-folded-portrait-0.webp",
+      "/duo/6451397295-folded-portrait-1.webp"
+    ]
+  },
+  "Claude by Anthropic": {
+    "header": "/headers/6473753684.webp",
+    "headerSource": "App Store",
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6473753684-unfolded-landscape-0.webp",
+      "/duo/6473753684-unfolded-landscape-1.webp",
+      "/duo/6473753684-unfolded-landscape-2.webp"
+    ]
+  },
+  "Edits: Video Editor": {
+    "header": "/headers/6738967378.webp",
+    "headerSource": "App Store"
+  },
+  "Giggles: Collect a Trend": {
+    "header": "/headers/6740692268.webp",
+    "headerSource": "App Store"
+  },
+  "Comet": {
+    "header": "/headers/6748622471.webp",
+    "headerSource": "App Store"
+  },
+  "frenzy - friends only": {
+    "header": "/headers/6753807741.webp",
+    "headerSource": "App Store",
+    "duoSource": "App Store",
+    "folded-portrait": [
+      "/duo/6753807741-folded-portrait-0.webp",
+      "/duo/6753807741-folded-portrait-1.webp"
+    ]
+  },
+  "Muse from Meta": {
+    "header": "/headers/6760173601.webp",
+    "headerSource": "App Store",
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6760173601-unfolded-landscape-0.webp",
+      "/duo/6760173601-unfolded-landscape-1.webp",
+      "/duo/6760173601-unfolded-landscape-2.webp"
+    ],
+    "folded-portrait": [
+      "/duo/6760173601-folded-portrait-0.webp",
+      "/duo/6760173601-folded-portrait-1.webp"
+    ]
+  },
+  "Health100": {
+    "header": "/headers/6760536822.webp",
+    "headerSource": "App Store",
+    "duoSource": "App Store",
+    "unfolded-portrait": [
+      "/duo/6760536822-unfolded-portrait-0.webp",
+      "/duo/6760536822-unfolded-portrait-1.webp",
+      "/duo/6760536822-unfolded-portrait-2.webp"
+    ]
+  },
+  "Meowdoku!": {
+    "header": "/headers/6761760135.webp",
+    "headerSource": "App Store"
+  },
+  "FreeAudiobooks: Listen Now": {
+    "header": "/headers/6773306508.webp",
+    "headerSource": "App Store"
+  },
+  "OpenCode": {
+    "header": "/headers/6788226734.webp",
+    "headerSource": "App Store",
+    "duoSource": "App Store",
+    "unfolded-portrait": [
+      "/duo/6788226734-unfolded-portrait-0.webp",
+      "/duo/6788226734-unfolded-portrait-1.webp",
+      "/duo/6788226734-unfolded-portrait-2.webp"
+    ]
+  },
+  "Inc42: Startup News & Data": {
+    "header": "/headers/6789025146.webp",
+    "headerSource": "App Store"
+  },
+  "Antigravity: Mobile Editor": {
+    "header": "/headers/6821066394.webp",
+    "headerSource": "App Store"
+  },
+  "GeoShare : GPS Tracker": {
+    "header": "/headers/6822730153.webp",
+    "headerSource": "App Store"
+  },
+  "Google Antigravity": {
+    "header": "/headers/6825611661.webp",
+    "headerSource": "App Store"
+  },
+  "PodTunes": {
+    "header": "/headers/6840256769.webp",
+    "headerSource": "App Store",
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6840256769-unfolded-landscape-0.webp",
+      "/duo/6840256769-unfolded-landscape-1.webp",
+      "/duo/6840256769-unfolded-landscape-2.webp"
+    ],
+    "folded-portrait": [
+      "/duo/6840256769-folded-portrait-0.webp",
+      "/duo/6840256769-folded-portrait-1.webp"
+    ]
+  },
+  "Juma Weather": {
+    "header": "/headers/6847846352.webp",
+    "headerSource": "App Store"
+  },
+  "Google": {
+    "duoSource": "App Store",
+    "folded-landscape": [
+      "/duo/284815942-folded-landscape-0.webp"
+    ],
+    "folded-portrait": [
+      "/duo/284815942-folded-portrait-0.webp"
+    ]
+  },
+  "Yelp": {
+    "duoSource": "App Store",
+    "unfolded-portrait": [
+      "/duo/284910350-unfolded-portrait-0.webp",
+      "/duo/284910350-unfolded-portrait-1.webp",
+      "/duo/284910350-unfolded-portrait-2.webp"
+    ]
+  },
+  "Universalis": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/284942719-unfolded-landscape-0.webp",
+      "/duo/284942719-unfolded-landscape-1.webp"
+    ],
+    "unfolded-portrait": [
+      "/duo/284942719-unfolded-portrait-0.webp"
+    ],
+    "folded-portrait": [
+      "/duo/284942719-folded-portrait-0.webp",
+      "/duo/284942719-folded-portrait-1.webp"
+    ]
+  },
+  "Amazon Kindle: Reading App": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/302584613-unfolded-landscape-0.webp",
+      "/duo/302584613-unfolded-landscape-1.webp",
+      "/duo/302584613-unfolded-landscape-2.webp"
+    ]
+  },
+  "MyRadar Accurate Weather Radar": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/322439990-unfolded-landscape-0.webp",
+      "/duo/322439990-unfolded-landscape-1.webp"
+    ],
+    "unfolded-portrait": [
+      "/duo/322439990-unfolded-portrait-0.webp"
+    ],
+    "folded-portrait": [
+      "/duo/322439990-folded-portrait-0.webp"
+    ]
+  },
+  "Spotify": {
+    "duoSource": "App Store",
+    "folded-portrait": [
+      "/duo/324684580-folded-portrait-0.webp",
+      "/duo/324684580-folded-portrait-1.webp"
+    ]
+  },
+  "Crunchyroll": {
+    "duoSource": "App Store",
+    "unfolded-portrait": [
+      "/duo/329913454-unfolded-portrait-0.webp",
+      "/duo/329913454-unfolded-portrait-1.webp"
+    ],
+    "unfolded-landscape": [
+      "/duo/329913454-unfolded-landscape-0.webp",
+      "/duo/329913454-unfolded-landscape-1.webp"
+    ]
+  },
+  "Sun Seeker - Sunlight Tracker": {
+    "duoSource": "App Store",
+    "unfolded-portrait": [
+      "/duo/330247123-unfolded-portrait-0.webp",
+      "/duo/330247123-unfolded-portrait-1.webp",
+      "/duo/330247123-unfolded-portrait-2.webp"
+    ],
+    "folded-portrait": [
+      "/duo/330247123-folded-portrait-0.webp"
+    ]
+  },
+  "微博": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/350962117-unfolded-landscape-0.webp",
+      "/duo/350962117-unfolded-landscape-1.webp",
+      "/duo/350962117-unfolded-landscape-2.webp",
+      "/duo/350962117-unfolded-landscape-3.webp",
+      "/duo/350962117-unfolded-landscape-4.webp"
+    ]
+  },
+  "Flipboard: The Social Magazine": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/358801284-unfolded-landscape-0.webp",
+      "/duo/358801284-unfolded-landscape-1.webp",
+      "/duo/358801284-unfolded-landscape-2.webp"
+    ]
+  },
+  "Living Earth - Clock & Weather": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/379869627-unfolded-landscape-0.webp",
+      "/duo/379869627-unfolded-landscape-1.webp",
+      "/duo/379869627-unfolded-landscape-2.webp"
+    ]
+  },
+  "Airbnb": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/401626263-unfolded-landscape-0.webp"
+    ],
+    "folded-portrait": [
+      "/duo/401626263-folded-portrait-0.webp"
+    ]
+  },
+  "AllTrails": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/405075943-unfolded-landscape-0.webp",
+      "/duo/405075943-unfolded-landscape-1.webp"
+    ],
+    "folded-portrait": [
+      "/duo/405075943-folded-portrait-0.webp",
+      "/duo/405075943-folded-portrait-1.webp"
+    ]
+  },
+  "Google Translate": {
+    "duoSource": "App Store",
+    "unfolded-portrait": [
+      "/duo/414706506-unfolded-portrait-0.webp"
+    ],
+    "unfolded-landscape": [
+      "/duo/414706506-unfolded-landscape-0.webp",
+      "/duo/414706506-unfolded-landscape-1.webp"
+    ],
+    "folded-portrait": [
+      "/duo/414706506-folded-portrait-0.webp",
+      "/duo/414706506-folded-portrait-1.webp"
+    ]
+  },
+  "Strava": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/426826309-unfolded-landscape-0.webp",
+      "/duo/426826309-unfolded-landscape-1.webp"
+    ],
+    "folded-portrait": [
+      "/duo/426826309-folded-portrait-0.webp"
+    ]
+  },
+  "KaraFun: Karaoke, Battle, Quiz": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/431050674-unfolded-landscape-0.webp",
+      "/duo/431050674-unfolded-landscape-1.webp",
+      "/duo/431050674-unfolded-landscape-2.webp",
+      "/duo/431050674-unfolded-landscape-3.webp",
+      "/duo/431050674-unfolded-landscape-4.webp"
+    ]
+  },
+  "QQ": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/444934666-unfolded-landscape-0.webp",
+      "/duo/444934666-unfolded-landscape-1.webp",
+      "/duo/444934666-unfolded-landscape-2.webp",
+      "/duo/444934666-unfolded-landscape-3.webp"
+    ]
+  },
+  "Taco Bell Fast Food & Delivery": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/497387361-unfolded-landscape-0.webp",
+      "/duo/497387361-unfolded-landscape-1.webp",
+      "/duo/497387361-unfolded-landscape-2.webp"
+    ]
+  },
+  "HP 12c Financial Calculator": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/503641946-unfolded-landscape-0.webp"
+    ],
+    "folded-portrait": [
+      "/duo/503641946-folded-portrait-0.webp"
+    ]
+  },
+  "FTPManager Pro": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/522627917-unfolded-landscape-0.webp",
+      "/duo/522627917-unfolded-landscape-1.webp",
+      "/duo/522627917-unfolded-landscape-2.webp"
+    ],
+    "folded-portrait": [
+      "/duo/522627917-folded-portrait-0.webp"
+    ]
+  },
+  "Fieldrunners 2": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/527358348-unfolded-landscape-0.webp",
+      "/duo/527358348-unfolded-landscape-1.webp",
+      "/duo/527358348-unfolded-landscape-2.webp",
+      "/duo/527358348-unfolded-landscape-3.webp",
+      "/duo/527358348-unfolded-landscape-4.webp"
+    ],
+    "unfolded-portrait": [
+      "/duo/527358348-unfolded-portrait-0.webp",
+      "/duo/527358348-unfolded-portrait-1.webp",
+      "/duo/527358348-unfolded-portrait-2.webp",
+      "/duo/527358348-unfolded-portrait-3.webp",
+      "/duo/527358348-unfolded-portrait-4.webp"
+    ]
+  },
+  "Lyft": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/529379082-unfolded-landscape-0.webp",
+      "/duo/529379082-unfolded-landscape-1.webp"
+    ],
+    "folded-portrait": [
+      "/duo/529379082-folded-portrait-0.webp",
+      "/duo/529379082-folded-portrait-1.webp"
+    ]
+  },
+  "YouTube": {
+    "duoSource": "App Store",
+    "folded-portrait": [
+      "/duo/544007664-folded-portrait-0.webp",
+      "/duo/544007664-folded-portrait-1.webp"
+    ]
+  },
+  "Zoom": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/546505307-unfolded-landscape-0.webp",
+      "/duo/546505307-unfolded-landscape-1.webp",
+      "/duo/546505307-unfolded-landscape-2.webp"
+    ]
+  },
+  "Military Retirement": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/563082328-unfolded-landscape-0.webp",
+      "/duo/563082328-unfolded-landscape-1.webp",
+      "/duo/563082328-unfolded-landscape-2.webp"
+    ],
+    "folded-portrait": [
+      "/duo/563082328-folded-portrait-0.webp"
+    ]
+  },
+  "minne": {
+    "duoSource": "App Store",
+    "unfolded-portrait": [
+      "/duo/563764220-unfolded-portrait-0.webp",
+      "/duo/563764220-unfolded-portrait-1.webp"
+    ],
+    "unfolded-landscape": [
+      "/duo/563764220-unfolded-landscape-0.webp",
+      "/duo/563764220-unfolded-landscape-1.webp"
+    ]
+  },
+  "IT之家 - 快速全面客观的科技新闻头条快讯": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/570610859-unfolded-landscape-0.webp",
+      "/duo/570610859-unfolded-landscape-1.webp"
+    ]
+  },
+  "Monash FODMAP Diet": {
+    "duoSource": "App Store",
+    "folded-portrait": [
+      "/duo/586149216-folded-portrait-0.webp",
+      "/duo/586149216-folded-portrait-1.webp"
+    ]
+  },
+  "Telegram Messenger": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/686449807-unfolded-landscape-0.webp"
+    ],
+    "folded-portrait": [
+      "/duo/686449807-folded-portrait-0.webp",
+      "/duo/686449807-folded-portrait-1.webp"
+    ]
+  },
+  "ARki: Room Planner & 3D Design": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/700695106-unfolded-landscape-0.webp",
+      "/duo/700695106-unfolded-landscape-1.webp",
+      "/duo/700695106-unfolded-landscape-2.webp",
+      "/duo/700695106-unfolded-landscape-3.webp",
+      "/duo/700695106-unfolded-landscape-4.webp"
+    ]
+  },
+  "Cash App": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/711923939-unfolded-landscape-0.webp",
+      "/duo/711923939-unfolded-landscape-1.webp",
+      "/duo/711923939-unfolded-landscape-2.webp"
+    ],
+    "folded-portrait": [
+      "/duo/711923939-folded-portrait-0.webp"
+    ]
+  },
+  "Pedometer++": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/712286167-unfolded-landscape-0.webp",
+      "/duo/712286167-unfolded-landscape-1.webp",
+      "/duo/712286167-unfolded-landscape-2.webp",
+      "/duo/712286167-unfolded-landscape-3.webp",
+      "/duo/712286167-unfolded-landscape-4.webp"
+    ]
+  },
+  "rednote": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/741292507-unfolded-landscape-0.webp",
+      "/duo/741292507-unfolded-landscape-1.webp",
+      "/duo/741292507-unfolded-landscape-2.webp",
+      "/duo/741292507-unfolded-landscape-3.webp",
+      "/duo/741292507-unfolded-landscape-4.webp"
+    ]
+  },
+  "Layout Photo Collage - Mixgram": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/785638228-unfolded-landscape-0.webp",
+      "/duo/785638228-unfolded-landscape-1.webp",
+      "/duo/785638228-unfolded-landscape-2.webp",
+      "/duo/785638228-unfolded-landscape-3.webp",
+      "/duo/785638228-unfolded-landscape-4.webp"
+    ]
+  },
+  "FileBrowser Professional": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/854618029-unfolded-landscape-0.webp",
+      "/duo/854618029-unfolded-landscape-1.webp",
+      "/duo/854618029-unfolded-landscape-2.webp"
+    ],
+    "folded-portrait": [
+      "/duo/854618029-folded-portrait-0.webp"
+    ]
+  },
+  "Board Game Stats": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/892542000-unfolded-landscape-0.webp",
+      "/duo/892542000-unfolded-landscape-1.webp",
+      "/duo/892542000-unfolded-landscape-2.webp"
+    ],
+    "folded-portrait": [
+      "/duo/892542000-folded-portrait-0.webp",
+      "/duo/892542000-folded-portrait-1.webp"
+    ]
+  },
+  "Canva": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/897446215-unfolded-landscape-0.webp",
+      "/duo/897446215-unfolded-landscape-1.webp",
+      "/duo/897446215-unfolded-landscape-2.webp"
+    ]
+  },
+  "World Clock Time Zone Widget": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/912698955-unfolded-landscape-0.webp",
+      "/duo/912698955-unfolded-landscape-1.webp",
+      "/duo/912698955-unfolded-landscape-2.webp",
+      "/duo/912698955-unfolded-landscape-3.webp",
+      "/duo/912698955-unfolded-landscape-4.webp"
+    ]
+  },
+  "Hello Weather": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/978393692-unfolded-landscape-0.webp",
+      "/duo/978393692-unfolded-landscape-1.webp"
+    ]
+  },
+  "EP Calipers": {
+    "duoSource": "App Store",
+    "unfolded-portrait": [
+      "/duo/982313078-unfolded-portrait-0.webp"
+    ],
+    "unfolded-landscape": [
+      "/duo/982313078-unfolded-landscape-0.webp"
+    ],
+    "folded-portrait": [
+      "/duo/982313078-folded-portrait-0.webp",
+      "/duo/982313078-folded-portrait-1.webp"
+    ]
+  },
+  "Sneaky Sasquatch": {
+    "duoSource": "App Store",
+    "unfolded-portrait": [
+      "/duo/1098342019-unfolded-portrait-0.webp"
+    ],
+    "unfolded-landscape": [
+      "/duo/1098342019-unfolded-landscape-0.webp",
+      "/duo/1098342019-unfolded-landscape-1.webp",
+      "/duo/1098342019-unfolded-landscape-2.webp",
+      "/duo/1098342019-unfolded-landscape-3.webp",
+      "/duo/1098342019-unfolded-landscape-4.webp"
+    ]
+  },
+  "Microsoft Teams": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/1113153706-unfolded-landscape-0.webp",
+      "/duo/1113153706-unfolded-landscape-1.webp",
+      "/duo/1113153706-unfolded-landscape-2.webp"
+    ]
+  },
+  "RaceChrono Pro": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/1129429340-unfolded-landscape-0.webp",
+      "/duo/1129429340-unfolded-landscape-1.webp",
+      "/duo/1129429340-unfolded-landscape-2.webp"
+    ]
+  },
+  "NobodySurf - Surfing Videos": {
+    "duoSource": "App Store",
+    "unfolded-portrait": [
+      "/duo/1146730002-unfolded-portrait-0.webp",
+      "/duo/1146730002-unfolded-portrait-1.webp",
+      "/duo/1146730002-unfolded-portrait-2.webp",
+      "/duo/1146730002-unfolded-portrait-3.webp"
+    ]
+  },
+  "Flow: Note Taking & Sketchbook": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/1271361459-unfolded-landscape-0.webp",
+      "/duo/1271361459-unfolded-landscape-1.webp",
+      "/duo/1271361459-unfolded-landscape-2.webp",
+      "/duo/1271361459-unfolded-landscape-3.webp",
+      "/duo/1271361459-unfolded-landscape-4.webp"
+    ]
+  },
+  "Archery Success - Score & Plot": {
+    "duoSource": "App Store",
+    "unfolded-portrait": [
+      "/duo/1289128334-unfolded-portrait-0.webp",
+      "/duo/1289128334-unfolded-portrait-1.webp",
+      "/duo/1289128334-unfolded-portrait-2.webp"
+    ],
+    "folded-portrait": [
+      "/duo/1289128334-folded-portrait-0.webp",
+      "/duo/1289128334-folded-portrait-1.webp"
+    ]
+  },
+  "Code Runner Pro: CPR Timer": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/1318832552-unfolded-landscape-0.webp",
+      "/duo/1318832552-unfolded-landscape-1.webp"
+    ],
+    "folded-portrait": [
+      "/duo/1318832552-folded-portrait-0.webp",
+      "/duo/1318832552-folded-portrait-1.webp"
+    ]
+  },
+  "Portal - Escape Into Nature": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/1436994560-unfolded-landscape-0.webp",
+      "/duo/1436994560-unfolded-landscape-1.webp",
+      "/duo/1436994560-unfolded-landscape-2.webp",
+      "/duo/1436994560-unfolded-landscape-3.webp",
+      "/duo/1436994560-unfolded-landscape-4.webp"
+    ]
+  },
+  "Scanner+ Scan PDF Documents": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/1439227535-unfolded-landscape-0.webp",
+      "/duo/1439227535-unfolded-landscape-1.webp"
+    ],
+    "unfolded-portrait": [
+      "/duo/1439227535-unfolded-portrait-0.webp",
+      "/duo/1439227535-unfolded-portrait-1.webp"
+    ]
+  },
+  "Liftin' - Gym Workout Tracker": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/1445041669-unfolded-landscape-0.webp",
+      "/duo/1445041669-unfolded-landscape-1.webp"
+    ],
+    "unfolded-portrait": [
+      "/duo/1445041669-unfolded-portrait-0.webp",
+      "/duo/1445041669-unfolded-portrait-1.webp",
+      "/duo/1445041669-unfolded-portrait-2.webp",
+      "/duo/1445041669-unfolded-portrait-3.webp",
+      "/duo/1445041669-unfolded-portrait-4.webp"
+    ]
+  },
+  "GoodLinks: Read Later": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/1474335294-unfolded-landscape-0.webp",
+      "/duo/1474335294-unfolded-landscape-1.webp",
+      "/duo/1474335294-unfolded-landscape-2.webp"
+    ],
+    "folded-portrait": [
+      "/duo/1474335294-folded-portrait-0.webp",
+      "/duo/1474335294-folded-portrait-1.webp"
+    ]
+  },
+  "To Do List - Reminders & Tasks": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/1476066606-unfolded-landscape-0.webp",
+      "/duo/1476066606-unfolded-landscape-1.webp",
+      "/duo/1476066606-unfolded-landscape-2.webp",
+      "/duo/1476066606-unfolded-landscape-3.webp",
+      "/duo/1476066606-unfolded-landscape-4.webp"
+    ],
+    "unfolded-portrait": [
+      "/duo/1476066606-unfolded-portrait-0.webp"
+    ]
+  },
+  "Everlog: Daily Journal & Diary": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/1519935634-unfolded-landscape-0.webp",
+      "/duo/1519935634-unfolded-landscape-1.webp",
+      "/duo/1519935634-unfolded-landscape-2.webp",
+      "/duo/1519935634-unfolded-landscape-3.webp",
+      "/duo/1519935634-unfolded-landscape-4.webp"
+    ]
+  },
+  "Mockup - UI/UX Design": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/1527554407-unfolded-landscape-0.webp",
+      "/duo/1527554407-unfolded-landscape-1.webp",
+      "/duo/1527554407-unfolded-landscape-2.webp",
+      "/duo/1527554407-unfolded-landscape-3.webp"
+    ]
+  },
+  "Pedi QuikCalc 5": {
+    "duoSource": "App Store",
+    "unfolded-portrait": [
+      "/duo/1539994807-unfolded-portrait-0.webp",
+      "/duo/1539994807-unfolded-portrait-1.webp",
+      "/duo/1539994807-unfolded-portrait-2.webp"
+    ],
+    "folded-portrait": [
+      "/duo/1539994807-folded-portrait-0.webp",
+      "/duo/1539994807-folded-portrait-1.webp"
+    ]
+  },
+  "Resolutioner": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/1563852783-unfolded-landscape-0.webp",
+      "/duo/1563852783-unfolded-landscape-1.webp",
+      "/duo/1563852783-unfolded-landscape-2.webp"
+    ],
+    "folded-portrait": [
+      "/duo/1563852783-folded-portrait-0.webp",
+      "/duo/1563852783-folded-portrait-1.webp"
+    ]
+  },
+  "Obscura — Pro Camera": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/1579306989-unfolded-landscape-0.webp",
+      "/duo/1579306989-unfolded-landscape-1.webp",
+      "/duo/1579306989-unfolded-landscape-2.webp",
+      "/duo/1579306989-unfolded-landscape-3.webp",
+      "/duo/1579306989-unfolded-landscape-4.webp"
+    ]
+  },
+  "Praktika – AI Language Tutor": {
+    "duoSource": "App Store",
+    "unfolded-portrait": [
+      "/duo/1624701477-unfolded-portrait-0.webp",
+      "/duo/1624701477-unfolded-portrait-1.webp",
+      "/duo/1624701477-unfolded-portrait-2.webp",
+      "/duo/1624701477-unfolded-portrait-3.webp",
+      "/duo/1624701477-unfolded-portrait-4.webp"
+    ]
+  },
+  "CellWalk": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/1627776848-unfolded-landscape-0.webp",
+      "/duo/1627776848-unfolded-landscape-1.webp"
+    ]
+  },
+  "BestNovel: Read Romance Novels": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/1628300409-unfolded-landscape-0.webp",
+      "/duo/1628300409-unfolded-landscape-1.webp",
+      "/duo/1628300409-unfolded-landscape-2.webp"
+    ]
+  },
+  "Kalshi: Trade Sports & Events": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/1632713844-unfolded-landscape-0.webp",
+      "/duo/1632713844-unfolded-landscape-1.webp"
+    ],
+    "folded-portrait": [
+      "/duo/1632713844-folded-portrait-0.webp"
+    ]
+  },
+  "GalacticAR: Space Sim & Quiz": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/1666796447-unfolded-landscape-0.webp",
+      "/duo/1666796447-unfolded-landscape-1.webp",
+      "/duo/1666796447-unfolded-landscape-2.webp",
+      "/duo/1666796447-unfolded-landscape-3.webp",
+      "/duo/1666796447-unfolded-landscape-4.webp"
+    ]
+  },
+  "Scroll The Bible": {
+    "duoSource": "App Store",
+    "folded-landscape": [
+      "/duo/6756558351-folded-landscape-0.webp",
+      "/duo/6756558351-folded-landscape-1.webp"
+    ]
+  },
+  "Little Authors Club": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6753896965-unfolded-landscape-0.webp",
+      "/duo/6753896965-unfolded-landscape-1.webp",
+      "/duo/6753896965-unfolded-landscape-2.webp",
+      "/duo/6753896965-unfolded-landscape-3.webp",
+      "/duo/6753896965-unfolded-landscape-4.webp"
+    ]
+  },
+  "Quire: EPUB & Ebook Reader": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6811309776-unfolded-landscape-0.webp",
+      "/duo/6811309776-unfolded-landscape-1.webp",
+      "/duo/6811309776-unfolded-landscape-2.webp",
+      "/duo/6811309776-unfolded-landscape-3.webp",
+      "/duo/6811309776-unfolded-landscape-4.webp"
+    ]
+  },
+  "Cold Call X: Sales Dialer": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6751245004-unfolded-landscape-0.webp"
+    ],
+    "unfolded-portrait": [
+      "/duo/6751245004-unfolded-portrait-0.webp"
+    ],
+    "folded-portrait": [
+      "/duo/6751245004-folded-portrait-0.webp",
+      "/duo/6751245004-folded-portrait-1.webp"
+    ]
+  },
+  "HTML to App": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6796812125-unfolded-landscape-0.webp",
+      "/duo/6796812125-unfolded-landscape-1.webp",
+      "/duo/6796812125-unfolded-landscape-2.webp"
+    ],
+    "folded-portrait": [
+      "/duo/6796812125-folded-portrait-0.webp",
+      "/duo/6796812125-folded-portrait-1.webp"
+    ]
+  },
+  "GenK: Daily Learning & Quiz": {
+    "duoSource": "App Store",
+    "unfolded-portrait": [
+      "/duo/6612027371-unfolded-portrait-0.webp",
+      "/duo/6612027371-unfolded-portrait-1.webp",
+      "/duo/6612027371-unfolded-portrait-2.webp",
+      "/duo/6612027371-unfolded-portrait-3.webp",
+      "/duo/6612027371-unfolded-portrait-4.webp"
+    ],
+    "unfolded-landscape": [
+      "/duo/6612027371-unfolded-landscape-0.webp"
+    ]
+  },
+  "Seismic tracker": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6740165946-unfolded-landscape-0.webp",
+      "/duo/6740165946-unfolded-landscape-1.webp",
+      "/duo/6740165946-unfolded-landscape-2.webp"
+    ],
+    "unfolded-portrait": [
+      "/duo/6740165946-unfolded-portrait-0.webp"
+    ]
+  },
+  "Tiny Computers": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6816896250-unfolded-landscape-0.webp",
+      "/duo/6816896250-unfolded-landscape-1.webp",
+      "/duo/6816896250-unfolded-landscape-2.webp",
+      "/duo/6816896250-unfolded-landscape-3.webp",
+      "/duo/6816896250-unfolded-landscape-4.webp"
+    ]
+  },
+  "Fold & Squish: Butterfly Paint": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6822789179-unfolded-landscape-0.webp",
+      "/duo/6822789179-unfolded-landscape-1.webp",
+      "/duo/6822789179-unfolded-landscape-2.webp",
+      "/duo/6822789179-unfolded-landscape-3.webp",
+      "/duo/6822789179-unfolded-landscape-4.webp"
+    ]
+  },
+  "Bevnap: Cocktail Recipes": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6744274650-unfolded-landscape-0.webp",
+      "/duo/6744274650-unfolded-landscape-1.webp",
+      "/duo/6744274650-unfolded-landscape-2.webp"
+    ],
+    "folded-portrait": [
+      "/duo/6744274650-folded-portrait-0.webp",
+      "/duo/6744274650-folded-portrait-1.webp"
+    ]
+  },
+  "Mealie - Recipe & Meal Planner": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6762080217-unfolded-landscape-0.webp",
+      "/duo/6762080217-unfolded-landscape-1.webp",
+      "/duo/6762080217-unfolded-landscape-2.webp"
+    ]
+  },
+  "Recipes: Markdown Cookbook": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6809130052-unfolded-landscape-0.webp",
+      "/duo/6809130052-unfolded-landscape-1.webp",
+      "/duo/6809130052-unfolded-landscape-2.webp"
+    ]
+  },
+  "ClickClack - Typing Trainer": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6740695697-unfolded-landscape-0.webp",
+      "/duo/6740695697-unfolded-landscape-1.webp"
+    ],
+    "unfolded-portrait": [
+      "/duo/6740695697-unfolded-portrait-0.webp",
+      "/duo/6740695697-unfolded-portrait-1.webp",
+      "/duo/6740695697-unfolded-portrait-2.webp",
+      "/duo/6740695697-unfolded-portrait-3.webp",
+      "/duo/6740695697-unfolded-portrait-4.webp"
+    ]
+  },
+  "A Slight Chance of Sawblades": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6444032878-unfolded-landscape-0.webp",
+      "/duo/6444032878-unfolded-landscape-1.webp",
+      "/duo/6444032878-unfolded-landscape-2.webp"
+    ],
+    "unfolded-portrait": [
+      "/duo/6444032878-unfolded-portrait-0.webp",
+      "/duo/6444032878-unfolded-portrait-1.webp",
+      "/duo/6444032878-unfolded-portrait-2.webp"
+    ]
+  },
+  "Papelle": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6816144743-unfolded-landscape-0.webp",
+      "/duo/6816144743-unfolded-landscape-1.webp",
+      "/duo/6816144743-unfolded-landscape-2.webp",
+      "/duo/6816144743-unfolded-landscape-3.webp",
+      "/duo/6816144743-unfolded-landscape-4.webp"
+    ]
+  },
+  "Penjo: Pencil Journal, Planner": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6446053076-unfolded-landscape-0.webp",
+      "/duo/6446053076-unfolded-landscape-1.webp",
+      "/duo/6446053076-unfolded-landscape-2.webp",
+      "/duo/6446053076-unfolded-landscape-3.webp",
+      "/duo/6446053076-unfolded-landscape-4.webp"
+    ],
+    "unfolded-portrait": [
+      "/duo/6446053076-unfolded-portrait-0.webp",
+      "/duo/6446053076-unfolded-portrait-1.webp",
+      "/duo/6446053076-unfolded-portrait-2.webp",
+      "/duo/6446053076-unfolded-portrait-3.webp"
+    ]
+  },
+  "Chardon Now": {
+    "duoSource": "App Store",
+    "unfolded-portrait": [
+      "/duo/6761315468-unfolded-portrait-0.webp",
+      "/duo/6761315468-unfolded-portrait-1.webp",
+      "/duo/6761315468-unfolded-portrait-2.webp"
+    ],
+    "folded-landscape": [
+      "/duo/6761315468-folded-landscape-0.webp",
+      "/duo/6761315468-folded-landscape-1.webp"
+    ]
+  },
+  "Local News - weather & alerts": {
+    "duoSource": "App Store",
+    "folded-landscape": [
+      "/duo/6812715247-folded-landscape-0.webp",
+      "/duo/6812715247-folded-landscape-1.webp"
+    ]
+  },
+  "Suno": {
+    "duoSource": "App Store",
+    "unfolded-portrait": [
+      "/duo/6480136315-unfolded-portrait-0.webp"
+    ],
+    "unfolded-landscape": [
+      "/duo/6480136315-unfolded-landscape-0.webp",
+      "/duo/6480136315-unfolded-landscape-1.webp"
+    ],
+    "folded-portrait": [
+      "/duo/6480136315-folded-portrait-0.webp",
+      "/duo/6480136315-folded-portrait-1.webp"
+    ]
+  },
+  "Alpin Quest PRO – Outdoor GPS": {
+    "duoSource": "App Store",
+    "folded-landscape": [
+      "/duo/6760764479-folded-landscape-0.webp"
+    ]
+  },
+  "CamsAhead: Speed Camera Alerts": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6834954376-unfolded-landscape-0.webp",
+      "/duo/6834954376-unfolded-landscape-1.webp",
+      "/duo/6834954376-unfolded-landscape-2.webp"
+    ],
+    "folded-portrait": [
+      "/duo/6834954376-folded-portrait-0.webp",
+      "/duo/6834954376-folded-portrait-1.webp"
+    ]
+  },
+  "Pollster Pass": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6744908209-unfolded-landscape-0.webp",
+      "/duo/6744908209-unfolded-landscape-1.webp",
+      "/duo/6744908209-unfolded-landscape-2.webp",
+      "/duo/6744908209-unfolded-landscape-3.webp",
+      "/duo/6744908209-unfolded-landscape-4.webp"
+    ]
+  },
+  "Reeder.": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6475002485-unfolded-landscape-0.webp",
+      "/duo/6475002485-unfolded-landscape-1.webp",
+      "/duo/6475002485-unfolded-landscape-2.webp"
+    ]
+  },
+  "Franzbrötchen - Hamburg Guide": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6753984831-unfolded-landscape-0.webp",
+      "/duo/6753984831-unfolded-landscape-1.webp",
+      "/duo/6753984831-unfolded-landscape-2.webp",
+      "/duo/6753984831-unfolded-landscape-3.webp",
+      "/duo/6753984831-unfolded-landscape-4.webp"
+    ],
+    "unfolded-portrait": [
+      "/duo/6753984831-unfolded-portrait-0.webp",
+      "/duo/6753984831-unfolded-portrait-1.webp",
+      "/duo/6753984831-unfolded-portrait-2.webp"
+    ]
+  },
+  "Live Translator - AI Translate": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6740606431-unfolded-landscape-0.webp",
+      "/duo/6740606431-unfolded-landscape-1.webp",
+      "/duo/6740606431-unfolded-landscape-2.webp"
+    ],
+    "folded-portrait": [
+      "/duo/6740606431-folded-portrait-0.webp",
+      "/duo/6740606431-folded-portrait-1.webp"
+    ]
+  },
+  "KRSUOR": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6443946717-unfolded-landscape-0.webp",
+      "/duo/6443946717-unfolded-landscape-1.webp",
+      "/duo/6443946717-unfolded-landscape-2.webp"
+    ]
+  },
+  "Threads": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6446901002-unfolded-landscape-0.webp",
+      "/duo/6446901002-unfolded-landscape-1.webp",
+      "/duo/6446901002-unfolded-landscape-2.webp"
+    ],
+    "folded-portrait": [
+      "/duo/6446901002-folded-portrait-0.webp",
+      "/duo/6446901002-folded-portrait-1.webp"
+    ]
+  },
+  "PickleJar - Pickleball": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6821230924-unfolded-landscape-0.webp",
+      "/duo/6821230924-unfolded-landscape-1.webp",
+      "/duo/6821230924-unfolded-landscape-2.webp"
+    ],
+    "folded-portrait": [
+      "/duo/6821230924-folded-portrait-0.webp",
+      "/duo/6821230924-folded-portrait-1.webp"
+    ]
+  },
+  "SwingDraw: Golf Swing Analyzer": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6746954769-unfolded-landscape-0.webp",
+      "/duo/6746954769-unfolded-landscape-1.webp",
+      "/duo/6746954769-unfolded-landscape-2.webp"
+    ]
+  },
+  "Overhead: Plane Tracker & ISS": {
+    "duoSource": "App Store",
+    "unfolded-portrait": [
+      "/duo/6782262384-unfolded-portrait-0.webp",
+      "/duo/6782262384-unfolded-portrait-1.webp",
+      "/duo/6782262384-unfolded-portrait-2.webp"
+    ],
+    "unfolded-landscape": [
+      "/duo/6782262384-unfolded-landscape-0.webp",
+      "/duo/6782262384-unfolded-landscape-1.webp"
+    ]
+  },
+  "Tesla Robotaxi": {
+    "duoSource": "App Store",
+    "unfolded-portrait": [
+      "/duo/6744257048-unfolded-portrait-0.webp",
+      "/duo/6744257048-unfolded-portrait-1.webp",
+      "/duo/6744257048-unfolded-portrait-2.webp"
+    ]
+  },
+  "Split Flap: Display Board": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6748541838-unfolded-landscape-0.webp",
+      "/duo/6748541838-unfolded-landscape-1.webp"
+    ],
+    "unfolded-portrait": [
+      "/duo/6748541838-unfolded-portrait-0.webp"
+    ]
+  },
+  "Weather360 - Forecast": {
+    "duoSource": "App Store",
+    "unfolded-landscape": [
+      "/duo/6761504115-unfolded-landscape-0.webp",
+      "/duo/6761504115-unfolded-landscape-1.webp",
+      "/duo/6761504115-unfolded-landscape-2.webp",
+      "/duo/6761504115-unfolded-landscape-3.webp",
+      "/duo/6761504115-unfolded-landscape-4.webp"
     ]
   }
 }

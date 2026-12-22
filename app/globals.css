@@ -646,8 +646,9 @@ aside {
   grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 .bannerTile,
-.bannerTile img:only-child {
-  aspect-ratio: 2;
+.bannerTile img:only-child,
+.bannerTile video {
+  aspect-ratio: 7 / 3;
 }
 .bannerTile img {
   object-position: center;
@@ -1013,7 +1014,6 @@ aside {
 }
 .bannerTile video {
   width: 100%;
-  aspect-ratio: 2;
   object-fit: cover;
 }
 .pick {

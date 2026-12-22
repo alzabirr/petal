@@ -323,7 +323,16 @@ export function Card({
           />
           <div>
             <h3 className="font-semibold">{app.name}</h3>
-            <p className="text-xs">{app.category}</p>
+            <p className="text-xs">
+              {app.category}
+              {view === "Onboarding" && (
+                <>
+                  {" "}
+                  · {images.length} screens
+                  {capture(app, view)?.feature && " · App Store preview"}
+                </>
+              )}
+            </p>
           </div>
         </div>
       </button>
@@ -380,15 +389,7 @@ export function Detail({
     : (variants.find((k) => media(app, "iPhone Duo", k).length) ?? variant);
   const images = media(app, tab, active);
   const flow = capture(app, tab);
-  const source = flow
-    ? flow.source
-    : tab === "Headers"
-      ? design(app)?.header
-        ? "https://www.before.click/?view=headers"
-        : undefined
-      : tab === "iPhone Duo"
-        ? "https://www.before.click/?view=duo"
-        : app.archive;
+  const source = flow ? flow.source : app.store;
   const strip = useRef<HTMLDivElement>(null);
   function jump(i: number) {
     setIndex(i);
@@ -450,6 +451,7 @@ export function Detail({
       </div>
       <div className="flex flex-wrap gap-2 text-xs">
         {app.developer && <span className="credit">App · {app.developer}</span>}
+        {flow?.feature && <span className="credit">{flow.feature}</span>}
         {source ? (
           <a
             className="credit underline"
@@ -457,15 +459,12 @@ export function Detail({
             target="_blank"
             rel="noreferrer"
           >
-            Screens · before.click <ArrowUpRight size={14} />
+            {tab === "Headers" ? "Header" : "Screens"} · App Store{" "}
+            <ArrowUpRight size={14} />
           </a>
         ) : (
           <span className="credit">
-            {flow
-              ? "Screens · Uploaded"
-              : tab === "Headers"
-                ? "Header · Petal Studio"
-                : "Screens · App Store"}
+            Screens · Uploaded
           </span>
         )}
       </div>

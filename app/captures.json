@@ -201,6 +201,33 @@
         "/apps/1600525061-paywall-2.webp",
         "/apps/1600525061-paywall-3.webp"
       ]
+    },
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/locket/onboarding",
+      "images": [
+        "/onboarding/locket-step-0.webp",
+        "/onboarding/locket-step-1.webp",
+        "/onboarding/locket-step-2.webp",
+        "/onboarding/locket-step-3.webp",
+        "/onboarding/locket-step-4.webp",
+        "/onboarding/locket-step-5.webp",
+        "/onboarding/locket-step-6.webp",
+        "/onboarding/locket-step-7.webp",
+        "/onboarding/locket-step-8.webp",
+        "/onboarding/locket-step-9.webp",
+        "/onboarding/locket-step-10.webp",
+        "/onboarding/locket-step-11.webp",
+        "/onboarding/locket-step-12.webp",
+        "/onboarding/locket-step-13.webp",
+        "/onboarding/locket-step-14.webp",
+        "/onboarding/locket-step-15.webp",
+        "/onboarding/locket-step-16.webp",
+        "/onboarding/locket-step-17.webp",
+        "/onboarding/locket-step-18.webp",
+        "/onboarding/locket-step-19.webp",
+        "/onboarding/locket-step-20.webp",
+        "/onboarding/locket-step-21.webp"
+      ]
     }
   },
   "AgBr": {
@@ -359,6 +386,3679 @@
       "images": [
         "/apps/stuff-paywall-0.webp",
         "/apps/stuff-paywall-1.webp"
+      ]
+    }
+  },
+  "Spotify": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/spotify/onboarding",
+      "images": [
+        "/onboarding/spotify-step-0.webp",
+        "/onboarding/spotify-step-1.webp",
+        "/onboarding/spotify-step-2.webp",
+        "/onboarding/spotify-step-3.webp",
+        "/onboarding/spotify-step-4.webp",
+        "/onboarding/spotify-step-5.webp",
+        "/onboarding/spotify-step-6.webp",
+        "/onboarding/spotify-step-7.webp",
+        "/onboarding/spotify-step-8.webp",
+        "/onboarding/spotify-step-9.webp",
+        "/onboarding/spotify-step-10.webp",
+        "/onboarding/spotify-step-11.webp",
+        "/onboarding/spotify-step-12.webp",
+        "/onboarding/spotify-step-13.webp",
+        "/onboarding/spotify-step-14.webp",
+        "/onboarding/spotify-step-15.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/spotify/paywall",
+      "images": [
+        "/paywalls/spotify-0.webp",
+        "/paywalls/spotify-1.webp"
+      ]
+    }
+  },
+  "Craft": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/craft/onboarding",
+      "images": [
+        "/onboarding/craft-step-0.webp",
+        "/onboarding/craft-step-1.webp",
+        "/onboarding/craft-step-2.webp",
+        "/onboarding/craft-step-3.webp",
+        "/onboarding/craft-step-4.webp",
+        "/onboarding/craft-step-5.webp",
+        "/onboarding/craft-step-6.webp",
+        "/onboarding/craft-step-7.webp",
+        "/onboarding/craft-step-8.webp"
+      ]
+    }
+  },
+  "Goodnotes": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/goodnotes/onboarding",
+      "images": [
+        "/onboarding/goodnotes-step-0.webp",
+        "/onboarding/goodnotes-step-1.webp",
+        "/onboarding/goodnotes-step-2.webp",
+        "/onboarding/goodnotes-step-3.webp",
+        "/onboarding/goodnotes-step-4.webp",
+        "/onboarding/goodnotes-step-5.webp",
+        "/onboarding/goodnotes-step-6.webp",
+        "/onboarding/goodnotes-step-7.webp",
+        "/onboarding/goodnotes-step-8.webp",
+        "/onboarding/goodnotes-step-9.webp",
+        "/onboarding/goodnotes-step-10.webp",
+        "/onboarding/goodnotes-step-11.webp",
+        "/onboarding/goodnotes-step-12.webp",
+        "/onboarding/goodnotes-step-13.webp",
+        "/onboarding/goodnotes-step-14.webp"
+      ]
+    }
+  },
+  "Things 3": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/things-3/onboarding",
+      "images": [
+        "/onboarding/things-3-step-0.webp",
+        "/onboarding/things-3-step-1.webp",
+        "/onboarding/things-3-step-2.webp",
+        "/onboarding/things-3-step-3.webp",
+        "/onboarding/things-3-step-4.webp",
+        "/onboarding/things-3-step-5.webp"
+      ]
+    }
+  },
+  "Hopper": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/hopper/onboarding",
+      "images": [
+        "/onboarding/hopper-step-0.webp",
+        "/onboarding/hopper-step-1.webp",
+        "/onboarding/hopper-step-2.webp",
+        "/onboarding/hopper-step-3.webp",
+        "/onboarding/hopper-step-4.webp",
+        "/onboarding/hopper-step-5.webp",
+        "/onboarding/hopper-step-6.webp",
+        "/onboarding/hopper-step-7.webp",
+        "/onboarding/hopper-step-8.webp",
+        "/onboarding/hopper-step-9.webp"
+      ]
+    }
+  },
+  "Notion": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/notion/onboarding",
+      "images": [
+        "/onboarding/notion-step-0.webp",
+        "/onboarding/notion-step-1.webp",
+        "/onboarding/notion-step-2.webp",
+        "/onboarding/notion-step-3.webp",
+        "/onboarding/notion-step-4.webp",
+        "/onboarding/notion-step-5.webp",
+        "/onboarding/notion-step-6.webp",
+        "/onboarding/notion-step-7.webp",
+        "/onboarding/notion-step-8.webp",
+        "/onboarding/notion-step-9.webp",
+        "/onboarding/notion-step-10.webp",
+        "/onboarding/notion-step-11.webp",
+        "/onboarding/notion-step-12.webp",
+        "/onboarding/notion-step-13.webp",
+        "/onboarding/notion-step-14.webp"
+      ]
+    }
+  },
+  "ChatGPT": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/chatgpt/onboarding",
+      "images": [
+        "/onboarding/chatgpt-step-0.webp",
+        "/onboarding/chatgpt-step-1.webp",
+        "/onboarding/chatgpt-step-2.webp",
+        "/onboarding/chatgpt-step-3.webp",
+        "/onboarding/chatgpt-step-4.webp",
+        "/onboarding/chatgpt-step-5.webp",
+        "/onboarding/chatgpt-step-6.webp",
+        "/onboarding/chatgpt-step-7.webp",
+        "/onboarding/chatgpt-step-8.webp",
+        "/onboarding/chatgpt-step-9.webp",
+        "/onboarding/chatgpt-step-10.webp",
+        "/onboarding/chatgpt-step-11.webp",
+        "/onboarding/chatgpt-step-12.webp",
+        "/onboarding/chatgpt-step-13.webp"
+      ]
+    }
+  },
+  "GitHub": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/github/onboarding",
+      "images": [
+        "/onboarding/github-step-0.webp",
+        "/onboarding/github-step-1.webp",
+        "/onboarding/github-step-2.webp",
+        "/onboarding/github-step-3.webp",
+        "/onboarding/github-step-4.webp",
+        "/onboarding/github-step-5.webp",
+        "/onboarding/github-step-6.webp",
+        "/onboarding/github-step-7.webp",
+        "/onboarding/github-step-8.webp",
+        "/onboarding/github-step-9.webp",
+        "/onboarding/github-step-10.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/github/paywall",
+      "images": [
+        "/paywalls/github-0.webp",
+        "/paywalls/github-1.webp"
+      ]
+    }
+  },
+  "Duolingo": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/duolingo/onboarding",
+      "images": [
+        "/onboarding/duolingo-step-0.webp",
+        "/onboarding/duolingo-step-1.webp",
+        "/onboarding/duolingo-step-2.webp",
+        "/onboarding/duolingo-step-3.webp",
+        "/onboarding/duolingo-step-4.webp",
+        "/onboarding/duolingo-step-5.webp",
+        "/onboarding/duolingo-step-6.webp",
+        "/onboarding/duolingo-step-7.webp",
+        "/onboarding/duolingo-step-8.webp",
+        "/onboarding/duolingo-step-9.webp",
+        "/onboarding/duolingo-step-10.webp",
+        "/onboarding/duolingo-step-11.webp",
+        "/onboarding/duolingo-step-12.webp",
+        "/onboarding/duolingo-step-13.webp",
+        "/onboarding/duolingo-step-14.webp",
+        "/onboarding/duolingo-step-15.webp",
+        "/onboarding/duolingo-step-16.webp",
+        "/onboarding/duolingo-step-17.webp",
+        "/onboarding/duolingo-step-18.webp",
+        "/onboarding/duolingo-step-19.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/duolingo/paywall",
+      "images": [
+        "/paywalls/duolingo-0.webp",
+        "/paywalls/duolingo-1.webp",
+        "/paywalls/duolingo-2.webp"
+      ]
+    }
+  },
+  "Instagram": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/instagram/onboarding",
+      "images": [
+        "/onboarding/instagram-step-0.webp",
+        "/onboarding/instagram-step-1.webp",
+        "/onboarding/instagram-step-2.webp",
+        "/onboarding/instagram-step-3.webp",
+        "/onboarding/instagram-step-4.webp",
+        "/onboarding/instagram-step-5.webp",
+        "/onboarding/instagram-step-6.webp",
+        "/onboarding/instagram-step-7.webp",
+        "/onboarding/instagram-step-8.webp",
+        "/onboarding/instagram-step-9.webp",
+        "/onboarding/instagram-step-10.webp",
+        "/onboarding/instagram-step-11.webp",
+        "/onboarding/instagram-step-12.webp",
+        "/onboarding/instagram-step-13.webp",
+        "/onboarding/instagram-step-14.webp",
+        "/onboarding/instagram-step-15.webp",
+        "/onboarding/instagram-step-16.webp",
+        "/onboarding/instagram-step-17.webp",
+        "/onboarding/instagram-step-18.webp",
+        "/onboarding/instagram-step-19.webp"
+      ]
+    }
+  },
+  "YouTube": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/youtube/onboarding",
+      "images": [
+        "/onboarding/youtube-step-0.webp",
+        "/onboarding/youtube-step-1.webp",
+        "/onboarding/youtube-step-2.webp",
+        "/onboarding/youtube-step-3.webp",
+        "/onboarding/youtube-step-4.webp",
+        "/onboarding/youtube-step-5.webp",
+        "/onboarding/youtube-step-6.webp",
+        "/onboarding/youtube-step-7.webp",
+        "/onboarding/youtube-step-8.webp",
+        "/onboarding/youtube-step-9.webp",
+        "/onboarding/youtube-step-10.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/youtube/",
+      "images": [
+        "/paywalls/youtube-0.webp"
+      ]
+    }
+  },
+  "WhatsApp": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/whatsapp/onboarding",
+      "images": [
+        "/onboarding/whatsapp-step-0.webp",
+        "/onboarding/whatsapp-step-1.webp",
+        "/onboarding/whatsapp-step-2.webp",
+        "/onboarding/whatsapp-step-3.webp",
+        "/onboarding/whatsapp-step-4.webp",
+        "/onboarding/whatsapp-step-5.webp",
+        "/onboarding/whatsapp-step-6.webp",
+        "/onboarding/whatsapp-step-7.webp",
+        "/onboarding/whatsapp-step-8.webp",
+        "/onboarding/whatsapp-step-9.webp",
+        "/onboarding/whatsapp-step-10.webp",
+        "/onboarding/whatsapp-step-11.webp",
+        "/onboarding/whatsapp-step-12.webp",
+        "/onboarding/whatsapp-step-13.webp",
+        "/onboarding/whatsapp-step-14.webp",
+        "/onboarding/whatsapp-step-15.webp",
+        "/onboarding/whatsapp-step-16.webp",
+        "/onboarding/whatsapp-step-17.webp",
+        "/onboarding/whatsapp-step-18.webp"
+      ]
+    }
+  },
+  "X": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/x/onboarding",
+      "images": [
+        "/onboarding/x-step-0.webp",
+        "/onboarding/x-step-1.webp",
+        "/onboarding/x-step-2.webp",
+        "/onboarding/x-step-3.webp",
+        "/onboarding/x-step-4.webp",
+        "/onboarding/x-step-5.webp",
+        "/onboarding/x-step-6.webp",
+        "/onboarding/x-step-7.webp",
+        "/onboarding/x-step-8.webp",
+        "/onboarding/x-step-9.webp",
+        "/onboarding/x-step-10.webp",
+        "/onboarding/x-step-11.webp",
+        "/onboarding/x-step-12.webp",
+        "/onboarding/x-step-13.webp",
+        "/onboarding/x-step-14.webp",
+        "/onboarding/x-step-15.webp",
+        "/onboarding/x-step-16.webp",
+        "/onboarding/x-step-17.webp",
+        "/onboarding/x-step-18.webp",
+        "/onboarding/x-step-19.webp",
+        "/onboarding/x-step-20.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/x/paywall",
+      "images": [
+        "/paywalls/x-0.webp",
+        "/paywalls/x-1.webp"
+      ]
+    }
+  },
+  "Uber Eats": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/uber-eats/onboarding",
+      "images": [
+        "/onboarding/uber-eats-step-0.webp",
+        "/onboarding/uber-eats-step-1.webp",
+        "/onboarding/uber-eats-step-2.webp",
+        "/onboarding/uber-eats-step-3.webp",
+        "/onboarding/uber-eats-step-4.webp",
+        "/onboarding/uber-eats-step-5.webp",
+        "/onboarding/uber-eats-step-6.webp",
+        "/onboarding/uber-eats-step-7.webp",
+        "/onboarding/uber-eats-step-8.webp",
+        "/onboarding/uber-eats-step-9.webp",
+        "/onboarding/uber-eats-step-10.webp",
+        "/onboarding/uber-eats-step-11.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/uber-eats/paywall",
+      "images": [
+        "/paywalls/uber-eats-0.webp",
+        "/paywalls/uber-eats-1.webp"
+      ]
+    }
+  },
+  "(Not Boring) Weather": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/not-boring-weather/onboarding",
+      "images": [
+        "/onboarding/not-boring-weather-step-0.webp",
+        "/onboarding/not-boring-weather-step-1.webp",
+        "/onboarding/not-boring-weather-step-2.webp",
+        "/onboarding/not-boring-weather-step-3.webp",
+        "/onboarding/not-boring-weather-step-4.webp",
+        "/onboarding/not-boring-weather-step-5.webp",
+        "/onboarding/not-boring-weather-step-6.webp"
+      ]
+    }
+  },
+  "VSCO": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/vsco/onboarding",
+      "images": [
+        "/onboarding/vsco-step-0.webp",
+        "/onboarding/vsco-step-1.webp",
+        "/onboarding/vsco-step-2.webp",
+        "/onboarding/vsco-step-3.webp",
+        "/onboarding/vsco-step-4.webp",
+        "/onboarding/vsco-step-5.webp",
+        "/onboarding/vsco-step-6.webp",
+        "/onboarding/vsco-step-7.webp",
+        "/onboarding/vsco-step-8.webp",
+        "/onboarding/vsco-step-9.webp",
+        "/onboarding/vsco-step-10.webp",
+        "/onboarding/vsco-step-11.webp",
+        "/onboarding/vsco-step-12.webp",
+        "/onboarding/vsco-step-13.webp",
+        "/onboarding/vsco-step-14.webp",
+        "/onboarding/vsco-step-15.webp",
+        "/onboarding/vsco-step-16.webp",
+        "/onboarding/vsco-step-17.webp",
+        "/onboarding/vsco-step-18.webp",
+        "/onboarding/vsco-step-19.webp",
+        "/onboarding/vsco-step-20.webp",
+        "/onboarding/vsco-step-21.webp",
+        "/onboarding/vsco-step-22.webp"
+      ]
+    }
+  },
+  "Suno": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/suno/onboarding",
+      "images": [
+        "/onboarding/suno-step-0.webp",
+        "/onboarding/suno-step-1.webp",
+        "/onboarding/suno-step-2.webp",
+        "/onboarding/suno-step-3.webp",
+        "/onboarding/suno-step-4.webp",
+        "/onboarding/suno-step-5.webp",
+        "/onboarding/suno-step-6.webp",
+        "/onboarding/suno-step-7.webp",
+        "/onboarding/suno-step-8.webp",
+        "/onboarding/suno-step-9.webp",
+        "/onboarding/suno-step-10.webp",
+        "/onboarding/suno-step-11.webp"
+      ]
+    }
+  },
+  "ClickUp": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/clickup/onboarding",
+      "images": [
+        "/onboarding/clickup-step-0.webp",
+        "/onboarding/clickup-step-1.webp",
+        "/onboarding/clickup-step-2.webp",
+        "/onboarding/clickup-step-3.webp",
+        "/onboarding/clickup-step-4.webp",
+        "/onboarding/clickup-step-5.webp",
+        "/onboarding/clickup-step-6.webp",
+        "/onboarding/clickup-step-7.webp",
+        "/onboarding/clickup-step-8.webp",
+        "/onboarding/clickup-step-9.webp",
+        "/onboarding/clickup-step-10.webp",
+        "/onboarding/clickup-step-11.webp",
+        "/onboarding/clickup-step-12.webp",
+        "/onboarding/clickup-step-13.webp",
+        "/onboarding/clickup-step-14.webp",
+        "/onboarding/clickup-step-15.webp",
+        "/onboarding/clickup-step-16.webp"
+      ]
+    }
+  },
+  "CRED": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/cred/onboarding",
+      "images": [
+        "/onboarding/cred-step-0.webp",
+        "/onboarding/cred-step-1.webp",
+        "/onboarding/cred-step-2.webp",
+        "/onboarding/cred-step-3.webp",
+        "/onboarding/cred-step-4.webp",
+        "/onboarding/cred-step-5.webp",
+        "/onboarding/cred-step-6.webp",
+        "/onboarding/cred-step-7.webp",
+        "/onboarding/cred-step-8.webp",
+        "/onboarding/cred-step-9.webp",
+        "/onboarding/cred-step-10.webp",
+        "/onboarding/cred-step-11.webp",
+        "/onboarding/cred-step-12.webp",
+        "/onboarding/cred-step-13.webp"
+      ]
+    }
+  },
+  "Polarsteps": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/polarsteps/onboarding",
+      "images": [
+        "/onboarding/polarsteps-step-0.webp",
+        "/onboarding/polarsteps-step-1.webp",
+        "/onboarding/polarsteps-step-2.webp",
+        "/onboarding/polarsteps-step-3.webp",
+        "/onboarding/polarsteps-step-4.webp",
+        "/onboarding/polarsteps-step-5.webp",
+        "/onboarding/polarsteps-step-6.webp",
+        "/onboarding/polarsteps-step-7.webp",
+        "/onboarding/polarsteps-step-8.webp"
+      ]
+    }
+  },
+  "Slopes": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/slopes/onboarding",
+      "images": [
+        "/onboarding/slopes-step-0.webp",
+        "/onboarding/slopes-step-1.webp",
+        "/onboarding/slopes-step-2.webp",
+        "/onboarding/slopes-step-3.webp",
+        "/onboarding/slopes-step-4.webp",
+        "/onboarding/slopes-step-5.webp",
+        "/onboarding/slopes-step-6.webp",
+        "/onboarding/slopes-step-7.webp",
+        "/onboarding/slopes-step-8.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/slopes/paywall",
+      "images": [
+        "/paywalls/slopes-0.webp",
+        "/paywalls/slopes-1.webp"
+      ]
+    }
+  },
+  "Endel": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/endel/onboarding",
+      "images": [
+        "/onboarding/endel-step-0.webp",
+        "/onboarding/endel-step-1.webp",
+        "/onboarding/endel-step-2.webp",
+        "/onboarding/endel-step-3.webp",
+        "/onboarding/endel-step-4.webp",
+        "/onboarding/endel-step-5.webp",
+        "/onboarding/endel-step-6.webp",
+        "/onboarding/endel-step-7.webp",
+        "/onboarding/endel-step-8.webp",
+        "/onboarding/endel-step-9.webp",
+        "/onboarding/endel-step-10.webp",
+        "/onboarding/endel-step-11.webp",
+        "/onboarding/endel-step-12.webp",
+        "/onboarding/endel-step-13.webp",
+        "/onboarding/endel-step-14.webp",
+        "/onboarding/endel-step-15.webp",
+        "/onboarding/endel-step-16.webp",
+        "/onboarding/endel-step-17.webp",
+        "/onboarding/endel-step-18.webp",
+        "/onboarding/endel-step-19.webp",
+        "/onboarding/endel-step-20.webp",
+        "/onboarding/endel-step-21.webp",
+        "/onboarding/endel-step-22.webp",
+        "/onboarding/endel-step-23.webp",
+        "/onboarding/endel-step-24.webp",
+        "/onboarding/endel-step-25.webp",
+        "/onboarding/endel-step-26.webp",
+        "/onboarding/endel-step-27.webp",
+        "/onboarding/endel-step-28.webp",
+        "/onboarding/endel-step-29.webp",
+        "/onboarding/endel-step-30.webp",
+        "/onboarding/endel-step-31.webp",
+        "/onboarding/endel-step-32.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/endel/paywall",
+      "images": [
+        "/paywalls/endel-0.webp",
+        "/paywalls/endel-1.webp"
+      ]
+    }
+  },
+  "Evernote": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/evernote/onboarding",
+      "images": [
+        "/onboarding/evernote-step-0.webp",
+        "/onboarding/evernote-step-1.webp",
+        "/onboarding/evernote-step-2.webp",
+        "/onboarding/evernote-step-3.webp",
+        "/onboarding/evernote-step-4.webp",
+        "/onboarding/evernote-step-5.webp",
+        "/onboarding/evernote-step-6.webp",
+        "/onboarding/evernote-step-7.webp",
+        "/onboarding/evernote-step-8.webp",
+        "/onboarding/evernote-step-9.webp",
+        "/onboarding/evernote-step-10.webp",
+        "/onboarding/evernote-step-11.webp",
+        "/onboarding/evernote-step-12.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/evernote/",
+      "images": [
+        "/paywalls/evernote-0.webp"
+      ]
+    }
+  },
+  "Lapse": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/lapse/onboarding",
+      "images": [
+        "/onboarding/lapse-step-0.webp",
+        "/onboarding/lapse-step-1.webp",
+        "/onboarding/lapse-step-2.webp",
+        "/onboarding/lapse-step-3.webp",
+        "/onboarding/lapse-step-4.webp",
+        "/onboarding/lapse-step-5.webp",
+        "/onboarding/lapse-step-6.webp",
+        "/onboarding/lapse-step-7.webp",
+        "/onboarding/lapse-step-8.webp",
+        "/onboarding/lapse-step-9.webp",
+        "/onboarding/lapse-step-10.webp"
+      ]
+    }
+  },
+  "Starling": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/starling/onboarding",
+      "images": [
+        "/onboarding/starling-step-0.webp",
+        "/onboarding/starling-step-1.webp",
+        "/onboarding/starling-step-2.webp",
+        "/onboarding/starling-step-3.webp",
+        "/onboarding/starling-step-4.webp",
+        "/onboarding/starling-step-5.webp",
+        "/onboarding/starling-step-6.webp",
+        "/onboarding/starling-step-7.webp",
+        "/onboarding/starling-step-8.webp",
+        "/onboarding/starling-step-9.webp",
+        "/onboarding/starling-step-10.webp",
+        "/onboarding/starling-step-11.webp",
+        "/onboarding/starling-step-12.webp"
+      ]
+    }
+  },
+  "Hers": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/hers/onboarding",
+      "images": [
+        "/onboarding/hers-step-0.webp",
+        "/onboarding/hers-step-1.webp",
+        "/onboarding/hers-step-2.webp",
+        "/onboarding/hers-step-3.webp",
+        "/onboarding/hers-step-4.webp",
+        "/onboarding/hers-step-5.webp",
+        "/onboarding/hers-step-6.webp",
+        "/onboarding/hers-step-7.webp",
+        "/onboarding/hers-step-8.webp",
+        "/onboarding/hers-step-9.webp",
+        "/onboarding/hers-step-10.webp",
+        "/onboarding/hers-step-11.webp",
+        "/onboarding/hers-step-12.webp",
+        "/onboarding/hers-step-13.webp",
+        "/onboarding/hers-step-14.webp",
+        "/onboarding/hers-step-15.webp",
+        "/onboarding/hers-step-16.webp"
+      ]
+    }
+  },
+  "Truecaller": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/truecaller/onboarding",
+      "images": [
+        "/onboarding/truecaller-step-0.webp",
+        "/onboarding/truecaller-step-1.webp",
+        "/onboarding/truecaller-step-2.webp",
+        "/onboarding/truecaller-step-3.webp",
+        "/onboarding/truecaller-step-4.webp",
+        "/onboarding/truecaller-step-5.webp",
+        "/onboarding/truecaller-step-6.webp",
+        "/onboarding/truecaller-step-7.webp",
+        "/onboarding/truecaller-step-8.webp",
+        "/onboarding/truecaller-step-9.webp",
+        "/onboarding/truecaller-step-10.webp",
+        "/onboarding/truecaller-step-11.webp",
+        "/onboarding/truecaller-step-12.webp",
+        "/onboarding/truecaller-step-13.webp",
+        "/onboarding/truecaller-step-14.webp",
+        "/onboarding/truecaller-step-15.webp",
+        "/onboarding/truecaller-step-16.webp",
+        "/onboarding/truecaller-step-17.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/truecaller/",
+      "images": [
+        "/paywalls/truecaller-0.webp"
+      ]
+    }
+  },
+  "(Not Boring) Camera": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/not-boring-camera/onboarding",
+      "images": [
+        "/onboarding/not-boring-camera-step-0.webp",
+        "/onboarding/not-boring-camera-step-1.webp",
+        "/onboarding/not-boring-camera-step-2.webp",
+        "/onboarding/not-boring-camera-step-3.webp",
+        "/onboarding/not-boring-camera-step-4.webp",
+        "/onboarding/not-boring-camera-step-5.webp",
+        "/onboarding/not-boring-camera-step-6.webp",
+        "/onboarding/not-boring-camera-step-7.webp",
+        "/onboarding/not-boring-camera-step-8.webp",
+        "/onboarding/not-boring-camera-step-9.webp",
+        "/onboarding/not-boring-camera-step-10.webp",
+        "/onboarding/not-boring-camera-step-11.webp",
+        "/onboarding/not-boring-camera-step-12.webp",
+        "/onboarding/not-boring-camera-step-13.webp"
+      ]
+    }
+  },
+  "Castro": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/castro/onboarding",
+      "images": [
+        "/onboarding/castro-step-0.webp",
+        "/onboarding/castro-step-1.webp",
+        "/onboarding/castro-step-2.webp",
+        "/onboarding/castro-step-3.webp",
+        "/onboarding/castro-step-4.webp",
+        "/onboarding/castro-step-5.webp",
+        "/onboarding/castro-step-6.webp",
+        "/onboarding/castro-step-7.webp",
+        "/onboarding/castro-step-8.webp",
+        "/onboarding/castro-step-9.webp",
+        "/onboarding/castro-step-10.webp",
+        "/onboarding/castro-step-11.webp",
+        "/onboarding/castro-step-12.webp",
+        "/onboarding/castro-step-13.webp",
+        "/onboarding/castro-step-14.webp",
+        "/onboarding/castro-step-15.webp",
+        "/onboarding/castro-step-16.webp",
+        "/onboarding/castro-step-17.webp",
+        "/onboarding/castro-step-18.webp",
+        "/onboarding/castro-step-19.webp",
+        "/onboarding/castro-step-20.webp",
+        "/onboarding/castro-step-21.webp",
+        "/onboarding/castro-step-22.webp",
+        "/onboarding/castro-step-23.webp",
+        "/onboarding/castro-step-24.webp",
+        "/onboarding/castro-step-25.webp",
+        "/onboarding/castro-step-26.webp",
+        "/onboarding/castro-step-27.webp",
+        "/onboarding/castro-step-28.webp",
+        "/onboarding/castro-step-29.webp",
+        "/onboarding/castro-step-30.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/castro/paywall",
+      "images": [
+        "/paywalls/castro-0.webp",
+        "/paywalls/castro-1.webp",
+        "/paywalls/castro-2.webp"
+      ]
+    }
+  },
+  "Wanderlog": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/wanderlog/onboarding",
+      "images": [
+        "/onboarding/wanderlog-step-0.webp",
+        "/onboarding/wanderlog-step-1.webp",
+        "/onboarding/wanderlog-step-2.webp",
+        "/onboarding/wanderlog-step-3.webp",
+        "/onboarding/wanderlog-step-4.webp",
+        "/onboarding/wanderlog-step-5.webp",
+        "/onboarding/wanderlog-step-6.webp",
+        "/onboarding/wanderlog-step-7.webp",
+        "/onboarding/wanderlog-step-8.webp",
+        "/onboarding/wanderlog-step-9.webp",
+        "/onboarding/wanderlog-step-10.webp",
+        "/onboarding/wanderlog-step-11.webp",
+        "/onboarding/wanderlog-step-12.webp",
+        "/onboarding/wanderlog-step-13.webp",
+        "/onboarding/wanderlog-step-14.webp",
+        "/onboarding/wanderlog-step-15.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/wanderlog/",
+      "images": [
+        "/paywalls/wanderlog-0.webp"
+      ]
+    }
+  },
+  "Tide Guide": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/tide-guide/onboarding",
+      "images": [
+        "/onboarding/tide-guide-step-0.webp",
+        "/onboarding/tide-guide-step-1.webp",
+        "/onboarding/tide-guide-step-2.webp",
+        "/onboarding/tide-guide-step-3.webp",
+        "/onboarding/tide-guide-step-4.webp",
+        "/onboarding/tide-guide-step-5.webp",
+        "/onboarding/tide-guide-step-6.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/tide-guide/",
+      "images": [
+        "/paywalls/tide-guide-0.webp"
+      ]
+    }
+  },
+  "Linktree": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/linktree/onboarding",
+      "images": [
+        "/onboarding/linktree-step-0.webp",
+        "/onboarding/linktree-step-1.webp",
+        "/onboarding/linktree-step-2.webp",
+        "/onboarding/linktree-step-3.webp",
+        "/onboarding/linktree-step-4.webp",
+        "/onboarding/linktree-step-5.webp",
+        "/onboarding/linktree-step-6.webp",
+        "/onboarding/linktree-step-7.webp",
+        "/onboarding/linktree-step-8.webp",
+        "/onboarding/linktree-step-9.webp",
+        "/onboarding/linktree-step-10.webp",
+        "/onboarding/linktree-step-11.webp",
+        "/onboarding/linktree-step-12.webp",
+        "/onboarding/linktree-step-13.webp",
+        "/onboarding/linktree-step-14.webp",
+        "/onboarding/linktree-step-15.webp",
+        "/onboarding/linktree-step-16.webp",
+        "/onboarding/linktree-step-17.webp",
+        "/onboarding/linktree-step-18.webp",
+        "/onboarding/linktree-step-19.webp",
+        "/onboarding/linktree-step-20.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/linktree/paywall",
+      "images": [
+        "/paywalls/linktree-0.webp",
+        "/paywalls/linktree-1.webp",
+        "/paywalls/linktree-2.webp"
+      ]
+    }
+  },
+  "Tripsy": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/tripsy/onboarding",
+      "images": [
+        "/onboarding/tripsy-step-0.webp",
+        "/onboarding/tripsy-step-1.webp",
+        "/onboarding/tripsy-step-2.webp",
+        "/onboarding/tripsy-step-3.webp",
+        "/onboarding/tripsy-step-4.webp",
+        "/onboarding/tripsy-step-5.webp",
+        "/onboarding/tripsy-step-6.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/tripsy/",
+      "images": [
+        "/paywalls/tripsy-0.webp"
+      ]
+    }
+  },
+  "Twitch": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/twitch/onboarding",
+      "images": [
+        "/onboarding/twitch-step-0.webp",
+        "/onboarding/twitch-step-1.webp",
+        "/onboarding/twitch-step-2.webp",
+        "/onboarding/twitch-step-3.webp",
+        "/onboarding/twitch-step-4.webp",
+        "/onboarding/twitch-step-5.webp",
+        "/onboarding/twitch-step-6.webp",
+        "/onboarding/twitch-step-7.webp",
+        "/onboarding/twitch-step-8.webp",
+        "/onboarding/twitch-step-9.webp",
+        "/onboarding/twitch-step-10.webp",
+        "/onboarding/twitch-step-11.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/twitch/paywall",
+      "images": [
+        "/paywalls/twitch-0.webp",
+        "/paywalls/twitch-1.webp"
+      ]
+    }
+  },
+  "Tripadvisor": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/tripadvisor/onboarding",
+      "images": [
+        "/onboarding/tripadvisor-step-0.webp",
+        "/onboarding/tripadvisor-step-1.webp",
+        "/onboarding/tripadvisor-step-2.webp",
+        "/onboarding/tripadvisor-step-3.webp",
+        "/onboarding/tripadvisor-step-4.webp",
+        "/onboarding/tripadvisor-step-5.webp",
+        "/onboarding/tripadvisor-step-6.webp",
+        "/onboarding/tripadvisor-step-7.webp",
+        "/onboarding/tripadvisor-step-8.webp",
+        "/onboarding/tripadvisor-step-9.webp",
+        "/onboarding/tripadvisor-step-10.webp",
+        "/onboarding/tripadvisor-step-11.webp",
+        "/onboarding/tripadvisor-step-12.webp",
+        "/onboarding/tripadvisor-step-13.webp",
+        "/onboarding/tripadvisor-step-14.webp",
+        "/onboarding/tripadvisor-step-15.webp"
+      ]
+    }
+  },
+  "Finch": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/finch/onboarding",
+      "images": [
+        "/onboarding/finch-step-0.webp",
+        "/onboarding/finch-step-1.webp",
+        "/onboarding/finch-step-2.webp",
+        "/onboarding/finch-step-3.webp",
+        "/onboarding/finch-step-4.webp",
+        "/onboarding/finch-step-5.webp",
+        "/onboarding/finch-step-6.webp",
+        "/onboarding/finch-step-7.webp",
+        "/onboarding/finch-step-8.webp",
+        "/onboarding/finch-step-9.webp",
+        "/onboarding/finch-step-10.webp",
+        "/onboarding/finch-step-11.webp",
+        "/onboarding/finch-step-12.webp",
+        "/onboarding/finch-step-13.webp",
+        "/onboarding/finch-step-14.webp",
+        "/onboarding/finch-step-15.webp",
+        "/onboarding/finch-step-16.webp",
+        "/onboarding/finch-step-17.webp",
+        "/onboarding/finch-step-18.webp",
+        "/onboarding/finch-step-19.webp",
+        "/onboarding/finch-step-20.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/finch/",
+      "images": [
+        "/paywalls/finch-0.webp"
+      ]
+    }
+  },
+  "Character AI": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/character-ai/onboarding",
+      "images": [
+        "/onboarding/character-ai-step-0.webp",
+        "/onboarding/character-ai-step-1.webp",
+        "/onboarding/character-ai-step-2.webp",
+        "/onboarding/character-ai-step-3.webp",
+        "/onboarding/character-ai-step-4.webp",
+        "/onboarding/character-ai-step-5.webp",
+        "/onboarding/character-ai-step-6.webp",
+        "/onboarding/character-ai-step-7.webp",
+        "/onboarding/character-ai-step-8.webp",
+        "/onboarding/character-ai-step-9.webp",
+        "/onboarding/character-ai-step-10.webp",
+        "/onboarding/character-ai-step-11.webp",
+        "/onboarding/character-ai-step-12.webp",
+        "/onboarding/character-ai-step-13.webp"
+      ]
+    }
+  },
+  "Doji": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/doji/onboarding",
+      "images": [
+        "/onboarding/doji-step-0.webp",
+        "/onboarding/doji-step-1.webp",
+        "/onboarding/doji-step-2.webp",
+        "/onboarding/doji-step-3.webp",
+        "/onboarding/doji-step-4.webp",
+        "/onboarding/doji-step-5.webp",
+        "/onboarding/doji-step-6.webp",
+        "/onboarding/doji-step-7.webp",
+        "/onboarding/doji-step-8.webp",
+        "/onboarding/doji-step-9.webp",
+        "/onboarding/doji-step-10.webp",
+        "/onboarding/doji-step-11.webp",
+        "/onboarding/doji-step-12.webp"
+      ]
+    }
+  },
+  "Chime": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/chime/onboarding",
+      "images": [
+        "/onboarding/chime-step-0.webp",
+        "/onboarding/chime-step-1.webp",
+        "/onboarding/chime-step-2.webp",
+        "/onboarding/chime-step-3.webp",
+        "/onboarding/chime-step-4.webp",
+        "/onboarding/chime-step-5.webp",
+        "/onboarding/chime-step-6.webp",
+        "/onboarding/chime-step-7.webp",
+        "/onboarding/chime-step-8.webp",
+        "/onboarding/chime-step-9.webp",
+        "/onboarding/chime-step-10.webp",
+        "/onboarding/chime-step-11.webp",
+        "/onboarding/chime-step-12.webp",
+        "/onboarding/chime-step-13.webp",
+        "/onboarding/chime-step-14.webp",
+        "/onboarding/chime-step-15.webp",
+        "/onboarding/chime-step-16.webp",
+        "/onboarding/chime-step-17.webp",
+        "/onboarding/chime-step-18.webp",
+        "/onboarding/chime-step-19.webp",
+        "/onboarding/chime-step-20.webp",
+        "/onboarding/chime-step-21.webp",
+        "/onboarding/chime-step-22.webp",
+        "/onboarding/chime-step-23.webp",
+        "/onboarding/chime-step-24.webp",
+        "/onboarding/chime-step-25.webp",
+        "/onboarding/chime-step-26.webp",
+        "/onboarding/chime-step-27.webp",
+        "/onboarding/chime-step-28.webp",
+        "/onboarding/chime-step-29.webp",
+        "/onboarding/chime-step-30.webp",
+        "/onboarding/chime-step-31.webp",
+        "/onboarding/chime-step-32.webp",
+        "/onboarding/chime-step-33.webp"
+      ]
+    }
+  },
+  "Wise": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/wise/onboarding",
+      "images": [
+        "/onboarding/wise-step-0.webp",
+        "/onboarding/wise-step-1.webp",
+        "/onboarding/wise-step-2.webp",
+        "/onboarding/wise-step-3.webp",
+        "/onboarding/wise-step-4.webp",
+        "/onboarding/wise-step-5.webp",
+        "/onboarding/wise-step-6.webp"
+      ]
+    }
+  },
+  "NBA": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/nba/onboarding",
+      "images": [
+        "/onboarding/nba-step-0.webp",
+        "/onboarding/nba-step-1.webp",
+        "/onboarding/nba-step-2.webp",
+        "/onboarding/nba-step-3.webp",
+        "/onboarding/nba-step-4.webp",
+        "/onboarding/nba-step-5.webp",
+        "/onboarding/nba-step-6.webp",
+        "/onboarding/nba-step-7.webp",
+        "/onboarding/nba-step-8.webp",
+        "/onboarding/nba-step-9.webp",
+        "/onboarding/nba-step-10.webp",
+        "/onboarding/nba-step-11.webp",
+        "/onboarding/nba-step-12.webp",
+        "/onboarding/nba-step-13.webp",
+        "/onboarding/nba-step-14.webp",
+        "/onboarding/nba-step-15.webp",
+        "/onboarding/nba-step-16.webp",
+        "/onboarding/nba-step-17.webp",
+        "/onboarding/nba-step-18.webp",
+        "/onboarding/nba-step-19.webp"
+      ]
+    }
+  },
+  "StockX": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/stockx/onboarding",
+      "images": [
+        "/onboarding/stockx-step-0.webp",
+        "/onboarding/stockx-step-1.webp",
+        "/onboarding/stockx-step-2.webp",
+        "/onboarding/stockx-step-3.webp",
+        "/onboarding/stockx-step-4.webp",
+        "/onboarding/stockx-step-5.webp",
+        "/onboarding/stockx-step-6.webp",
+        "/onboarding/stockx-step-7.webp",
+        "/onboarding/stockx-step-8.webp",
+        "/onboarding/stockx-step-9.webp",
+        "/onboarding/stockx-step-10.webp",
+        "/onboarding/stockx-step-11.webp",
+        "/onboarding/stockx-step-12.webp"
+      ]
+    }
+  },
+  "CARROT Weather": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/carrot-weather/onboarding",
+      "images": [
+        "/onboarding/carrot-weather-step-0.webp",
+        "/onboarding/carrot-weather-step-1.webp",
+        "/onboarding/carrot-weather-step-2.webp",
+        "/onboarding/carrot-weather-step-3.webp",
+        "/onboarding/carrot-weather-step-4.webp",
+        "/onboarding/carrot-weather-step-5.webp",
+        "/onboarding/carrot-weather-step-6.webp",
+        "/onboarding/carrot-weather-step-7.webp",
+        "/onboarding/carrot-weather-step-8.webp",
+        "/onboarding/carrot-weather-step-9.webp",
+        "/onboarding/carrot-weather-step-10.webp",
+        "/onboarding/carrot-weather-step-11.webp",
+        "/onboarding/carrot-weather-step-12.webp",
+        "/onboarding/carrot-weather-step-13.webp",
+        "/onboarding/carrot-weather-step-14.webp"
+      ]
+    }
+  },
+  "Deezer": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/deezer/onboarding",
+      "images": [
+        "/onboarding/deezer-step-0.webp",
+        "/onboarding/deezer-step-1.webp",
+        "/onboarding/deezer-step-2.webp",
+        "/onboarding/deezer-step-3.webp",
+        "/onboarding/deezer-step-4.webp",
+        "/onboarding/deezer-step-5.webp",
+        "/onboarding/deezer-step-6.webp",
+        "/onboarding/deezer-step-7.webp",
+        "/onboarding/deezer-step-8.webp",
+        "/onboarding/deezer-step-9.webp",
+        "/onboarding/deezer-step-10.webp",
+        "/onboarding/deezer-step-11.webp",
+        "/onboarding/deezer-step-12.webp",
+        "/onboarding/deezer-step-13.webp",
+        "/onboarding/deezer-step-14.webp",
+        "/onboarding/deezer-step-15.webp",
+        "/onboarding/deezer-step-16.webp",
+        "/onboarding/deezer-step-17.webp",
+        "/onboarding/deezer-step-18.webp",
+        "/onboarding/deezer-step-19.webp",
+        "/onboarding/deezer-step-20.webp",
+        "/onboarding/deezer-step-21.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/deezer/",
+      "images": [
+        "/paywalls/deezer-0.webp"
+      ]
+    }
+  },
+  "Arc Search": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/arc-search/onboarding",
+      "images": [
+        "/onboarding/arc-search-step-0.webp",
+        "/onboarding/arc-search-step-1.webp",
+        "/onboarding/arc-search-step-2.webp",
+        "/onboarding/arc-search-step-3.webp",
+        "/onboarding/arc-search-step-4.webp",
+        "/onboarding/arc-search-step-5.webp",
+        "/onboarding/arc-search-step-6.webp",
+        "/onboarding/arc-search-step-7.webp",
+        "/onboarding/arc-search-step-8.webp",
+        "/onboarding/arc-search-step-9.webp",
+        "/onboarding/arc-search-step-10.webp",
+        "/onboarding/arc-search-step-11.webp",
+        "/onboarding/arc-search-step-12.webp"
+      ]
+    }
+  },
+  "Ground News": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/ground-news/onboarding",
+      "images": [
+        "/onboarding/ground-news-step-0.webp",
+        "/onboarding/ground-news-step-1.webp",
+        "/onboarding/ground-news-step-2.webp",
+        "/onboarding/ground-news-step-3.webp",
+        "/onboarding/ground-news-step-4.webp",
+        "/onboarding/ground-news-step-5.webp",
+        "/onboarding/ground-news-step-6.webp",
+        "/onboarding/ground-news-step-7.webp",
+        "/onboarding/ground-news-step-8.webp",
+        "/onboarding/ground-news-step-9.webp",
+        "/onboarding/ground-news-step-10.webp",
+        "/onboarding/ground-news-step-11.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/ground-news/",
+      "images": [
+        "/paywalls/ground-news-0.webp"
+      ]
+    }
+  },
+  "Particle": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/particle-news/onboarding",
+      "images": [
+        "/onboarding/particle-news-step-0.webp",
+        "/onboarding/particle-news-step-1.webp",
+        "/onboarding/particle-news-step-2.webp",
+        "/onboarding/particle-news-step-3.webp",
+        "/onboarding/particle-news-step-4.webp",
+        "/onboarding/particle-news-step-5.webp",
+        "/onboarding/particle-news-step-6.webp",
+        "/onboarding/particle-news-step-7.webp",
+        "/onboarding/particle-news-step-8.webp",
+        "/onboarding/particle-news-step-9.webp",
+        "/onboarding/particle-news-step-10.webp",
+        "/onboarding/particle-news-step-11.webp",
+        "/onboarding/particle-news-step-12.webp",
+        "/onboarding/particle-news-step-13.webp",
+        "/onboarding/particle-news-step-14.webp",
+        "/onboarding/particle-news-step-15.webp"
+      ]
+    }
+  },
+  "CapCut": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/capcut/onboarding",
+      "images": [
+        "/onboarding/capcut-step-0.webp",
+        "/onboarding/capcut-step-1.webp",
+        "/onboarding/capcut-step-2.webp",
+        "/onboarding/capcut-step-3.webp",
+        "/onboarding/capcut-step-4.webp",
+        "/onboarding/capcut-step-5.webp"
+      ]
+    }
+  },
+  "Zero": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/zero/onboarding",
+      "images": [
+        "/onboarding/zero-step-0.webp",
+        "/onboarding/zero-step-1.webp",
+        "/onboarding/zero-step-2.webp",
+        "/onboarding/zero-step-3.webp",
+        "/onboarding/zero-step-4.webp",
+        "/onboarding/zero-step-5.webp",
+        "/onboarding/zero-step-6.webp",
+        "/onboarding/zero-step-7.webp",
+        "/onboarding/zero-step-8.webp",
+        "/onboarding/zero-step-9.webp",
+        "/onboarding/zero-step-10.webp",
+        "/onboarding/zero-step-11.webp",
+        "/onboarding/zero-step-12.webp",
+        "/onboarding/zero-step-13.webp",
+        "/onboarding/zero-step-14.webp",
+        "/onboarding/zero-step-15.webp",
+        "/onboarding/zero-step-16.webp",
+        "/onboarding/zero-step-17.webp",
+        "/onboarding/zero-step-18.webp",
+        "/onboarding/zero-step-19.webp",
+        "/onboarding/zero-step-20.webp",
+        "/onboarding/zero-step-21.webp",
+        "/onboarding/zero-step-22.webp",
+        "/onboarding/zero-step-23.webp",
+        "/onboarding/zero-step-24.webp",
+        "/onboarding/zero-step-25.webp",
+        "/onboarding/zero-step-26.webp",
+        "/onboarding/zero-step-27.webp",
+        "/onboarding/zero-step-28.webp",
+        "/onboarding/zero-step-29.webp",
+        "/onboarding/zero-step-30.webp",
+        "/onboarding/zero-step-31.webp",
+        "/onboarding/zero-step-32.webp",
+        "/onboarding/zero-step-33.webp",
+        "/onboarding/zero-step-34.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/zero/paywall",
+      "images": [
+        "/paywalls/zero-0.webp",
+        "/paywalls/zero-1.webp",
+        "/paywalls/zero-2.webp"
+      ]
+    }
+  },
+  "Opal": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/opal/onboarding",
+      "images": [
+        "/onboarding/opal-step-0.webp",
+        "/onboarding/opal-step-1.webp",
+        "/onboarding/opal-step-2.webp",
+        "/onboarding/opal-step-3.webp",
+        "/onboarding/opal-step-4.webp",
+        "/onboarding/opal-step-5.webp",
+        "/onboarding/opal-step-6.webp",
+        "/onboarding/opal-step-7.webp",
+        "/onboarding/opal-step-8.webp"
+      ]
+    }
+  },
+  "Bevel": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/bevel/onboarding",
+      "images": [
+        "/onboarding/bevel-step-0.webp",
+        "/onboarding/bevel-step-1.webp",
+        "/onboarding/bevel-step-2.webp",
+        "/onboarding/bevel-step-3.webp",
+        "/onboarding/bevel-step-4.webp",
+        "/onboarding/bevel-step-5.webp",
+        "/onboarding/bevel-step-6.webp",
+        "/onboarding/bevel-step-7.webp",
+        "/onboarding/bevel-step-8.webp",
+        "/onboarding/bevel-step-9.webp",
+        "/onboarding/bevel-step-10.webp",
+        "/onboarding/bevel-step-11.webp",
+        "/onboarding/bevel-step-12.webp",
+        "/onboarding/bevel-step-13.webp",
+        "/onboarding/bevel-step-14.webp",
+        "/onboarding/bevel-step-15.webp",
+        "/onboarding/bevel-step-16.webp",
+        "/onboarding/bevel-step-17.webp",
+        "/onboarding/bevel-step-18.webp",
+        "/onboarding/bevel-step-19.webp",
+        "/onboarding/bevel-step-20.webp",
+        "/onboarding/bevel-step-21.webp",
+        "/onboarding/bevel-step-22.webp",
+        "/onboarding/bevel-step-23.webp",
+        "/onboarding/bevel-step-24.webp",
+        "/onboarding/bevel-step-25.webp",
+        "/onboarding/bevel-step-26.webp",
+        "/onboarding/bevel-step-27.webp",
+        "/onboarding/bevel-step-28.webp",
+        "/onboarding/bevel-step-29.webp",
+        "/onboarding/bevel-step-30.webp",
+        "/onboarding/bevel-step-31.webp",
+        "/onboarding/bevel-step-32.webp",
+        "/onboarding/bevel-step-33.webp",
+        "/onboarding/bevel-step-34.webp",
+        "/onboarding/bevel-step-35.webp",
+        "/onboarding/bevel-step-36.webp",
+        "/onboarding/bevel-step-37.webp",
+        "/onboarding/bevel-step-38.webp",
+        "/onboarding/bevel-step-39.webp",
+        "/onboarding/bevel-step-40.webp",
+        "/onboarding/bevel-step-41.webp",
+        "/onboarding/bevel-step-42.webp",
+        "/onboarding/bevel-step-43.webp",
+        "/onboarding/bevel-step-44.webp",
+        "/onboarding/bevel-step-45.webp",
+        "/onboarding/bevel-step-46.webp",
+        "/onboarding/bevel-step-47.webp"
+      ]
+    }
+  },
+  "Moonlitt": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/moonlitt/onboarding",
+      "images": [
+        "/onboarding/moonlitt-step-0.webp",
+        "/onboarding/moonlitt-step-1.webp",
+        "/onboarding/moonlitt-step-2.webp",
+        "/onboarding/moonlitt-step-3.webp",
+        "/onboarding/moonlitt-step-4.webp",
+        "/onboarding/moonlitt-step-5.webp",
+        "/onboarding/moonlitt-step-6.webp",
+        "/onboarding/moonlitt-step-7.webp",
+        "/onboarding/moonlitt-step-8.webp"
+      ]
+    }
+  },
+  "Superlist": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/superlist/onboarding",
+      "images": [
+        "/onboarding/superlist-step-0.webp",
+        "/onboarding/superlist-step-1.webp",
+        "/onboarding/superlist-step-2.webp",
+        "/onboarding/superlist-step-3.webp",
+        "/onboarding/superlist-step-4.webp",
+        "/onboarding/superlist-step-5.webp",
+        "/onboarding/superlist-step-6.webp"
+      ]
+    }
+  },
+  "Tiimo": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/tiimo/onboarding",
+      "images": [
+        "/onboarding/tiimo-step-0.webp",
+        "/onboarding/tiimo-step-1.webp",
+        "/onboarding/tiimo-step-2.webp",
+        "/onboarding/tiimo-step-3.webp",
+        "/onboarding/tiimo-step-4.webp",
+        "/onboarding/tiimo-step-5.webp",
+        "/onboarding/tiimo-step-6.webp",
+        "/onboarding/tiimo-step-7.webp",
+        "/onboarding/tiimo-step-8.webp",
+        "/onboarding/tiimo-step-9.webp",
+        "/onboarding/tiimo-step-10.webp",
+        "/onboarding/tiimo-step-11.webp",
+        "/onboarding/tiimo-step-12.webp",
+        "/onboarding/tiimo-step-13.webp",
+        "/onboarding/tiimo-step-14.webp",
+        "/onboarding/tiimo-step-15.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/tiimo/",
+      "images": [
+        "/paywalls/tiimo-0.webp"
+      ]
+    }
+  },
+  "Box Box Club": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/box-box-club/onboarding",
+      "images": [
+        "/onboarding/box-box-club-step-0.webp",
+        "/onboarding/box-box-club-step-1.webp",
+        "/onboarding/box-box-club-step-2.webp",
+        "/onboarding/box-box-club-step-3.webp",
+        "/onboarding/box-box-club-step-4.webp",
+        "/onboarding/box-box-club-step-5.webp",
+        "/onboarding/box-box-club-step-6.webp",
+        "/onboarding/box-box-club-step-7.webp",
+        "/onboarding/box-box-club-step-8.webp",
+        "/onboarding/box-box-club-step-9.webp",
+        "/onboarding/box-box-club-step-10.webp",
+        "/onboarding/box-box-club-step-11.webp",
+        "/onboarding/box-box-club-step-12.webp",
+        "/onboarding/box-box-club-step-13.webp"
+      ]
+    }
+  },
+  "Eight Sleep": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/eight-sleep/onboarding",
+      "images": [
+        "/onboarding/eight-sleep-step-0.webp",
+        "/onboarding/eight-sleep-step-1.webp",
+        "/onboarding/eight-sleep-step-2.webp",
+        "/onboarding/eight-sleep-step-3.webp",
+        "/onboarding/eight-sleep-step-4.webp",
+        "/onboarding/eight-sleep-step-5.webp",
+        "/onboarding/eight-sleep-step-6.webp",
+        "/onboarding/eight-sleep-step-7.webp",
+        "/onboarding/eight-sleep-step-8.webp",
+        "/onboarding/eight-sleep-step-9.webp",
+        "/onboarding/eight-sleep-step-10.webp"
+      ]
+    }
+  },
+  "BitePal": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/bitepal/onboarding",
+      "images": [
+        "/onboarding/bitepal-step-0.webp",
+        "/onboarding/bitepal-step-1.webp",
+        "/onboarding/bitepal-step-2.webp",
+        "/onboarding/bitepal-step-3.webp",
+        "/onboarding/bitepal-step-4.webp",
+        "/onboarding/bitepal-step-5.webp",
+        "/onboarding/bitepal-step-6.webp",
+        "/onboarding/bitepal-step-7.webp",
+        "/onboarding/bitepal-step-8.webp",
+        "/onboarding/bitepal-step-9.webp",
+        "/onboarding/bitepal-step-10.webp",
+        "/onboarding/bitepal-step-11.webp",
+        "/onboarding/bitepal-step-12.webp",
+        "/onboarding/bitepal-step-13.webp",
+        "/onboarding/bitepal-step-14.webp",
+        "/onboarding/bitepal-step-15.webp",
+        "/onboarding/bitepal-step-16.webp",
+        "/onboarding/bitepal-step-17.webp"
+      ]
+    }
+  },
+  "How We Feel": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/how-we-feel/onboarding",
+      "images": [
+        "/onboarding/how-we-feel-step-0.webp",
+        "/onboarding/how-we-feel-step-1.webp",
+        "/onboarding/how-we-feel-step-2.webp",
+        "/onboarding/how-we-feel-step-3.webp",
+        "/onboarding/how-we-feel-step-4.webp",
+        "/onboarding/how-we-feel-step-5.webp",
+        "/onboarding/how-we-feel-step-6.webp",
+        "/onboarding/how-we-feel-step-7.webp",
+        "/onboarding/how-we-feel-step-8.webp",
+        "/onboarding/how-we-feel-step-9.webp",
+        "/onboarding/how-we-feel-step-10.webp",
+        "/onboarding/how-we-feel-step-11.webp",
+        "/onboarding/how-we-feel-step-12.webp",
+        "/onboarding/how-we-feel-step-13.webp",
+        "/onboarding/how-we-feel-step-14.webp"
+      ]
+    }
+  },
+  "Wispr Flow": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/wispr-flow/onboarding",
+      "images": [
+        "/onboarding/wispr-flow-step-0.webp",
+        "/onboarding/wispr-flow-step-1.webp",
+        "/onboarding/wispr-flow-step-2.webp",
+        "/onboarding/wispr-flow-step-3.webp",
+        "/onboarding/wispr-flow-step-4.webp",
+        "/onboarding/wispr-flow-step-5.webp",
+        "/onboarding/wispr-flow-step-6.webp",
+        "/onboarding/wispr-flow-step-7.webp",
+        "/onboarding/wispr-flow-step-8.webp",
+        "/onboarding/wispr-flow-step-9.webp",
+        "/onboarding/wispr-flow-step-10.webp",
+        "/onboarding/wispr-flow-step-11.webp",
+        "/onboarding/wispr-flow-step-12.webp",
+        "/onboarding/wispr-flow-step-13.webp",
+        "/onboarding/wispr-flow-step-14.webp",
+        "/onboarding/wispr-flow-step-15.webp",
+        "/onboarding/wispr-flow-step-16.webp",
+        "/onboarding/wispr-flow-step-17.webp",
+        "/onboarding/wispr-flow-step-18.webp",
+        "/onboarding/wispr-flow-step-19.webp",
+        "/onboarding/wispr-flow-step-20.webp"
+      ]
+    }
+  },
+  "Any Distance": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/any-distance/onboarding",
+      "images": [
+        "/onboarding/any-distance-step-0.webp",
+        "/onboarding/any-distance-step-1.webp",
+        "/onboarding/any-distance-step-2.webp",
+        "/onboarding/any-distance-step-3.webp",
+        "/onboarding/any-distance-step-4.webp",
+        "/onboarding/any-distance-step-5.webp"
+      ]
+    }
+  },
+  "MacroFactor": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/macrofactor/onboarding",
+      "images": [
+        "/onboarding/macrofactor-step-0.webp",
+        "/onboarding/macrofactor-step-1.webp",
+        "/onboarding/macrofactor-step-2.webp",
+        "/onboarding/macrofactor-step-3.webp",
+        "/onboarding/macrofactor-step-4.webp",
+        "/onboarding/macrofactor-step-5.webp",
+        "/onboarding/macrofactor-step-6.webp",
+        "/onboarding/macrofactor-step-7.webp",
+        "/onboarding/macrofactor-step-8.webp",
+        "/onboarding/macrofactor-step-9.webp",
+        "/onboarding/macrofactor-step-10.webp",
+        "/onboarding/macrofactor-step-11.webp",
+        "/onboarding/macrofactor-step-12.webp",
+        "/onboarding/macrofactor-step-13.webp",
+        "/onboarding/macrofactor-step-14.webp",
+        "/onboarding/macrofactor-step-15.webp",
+        "/onboarding/macrofactor-step-16.webp",
+        "/onboarding/macrofactor-step-17.webp",
+        "/onboarding/macrofactor-step-18.webp",
+        "/onboarding/macrofactor-step-19.webp",
+        "/onboarding/macrofactor-step-20.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/macrofactor/",
+      "images": [
+        "/paywalls/macrofactor-0.webp"
+      ]
+    }
+  },
+  "Nibble": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/nibble/onboarding",
+      "images": [
+        "/onboarding/nibble-step-0.webp",
+        "/onboarding/nibble-step-1.webp",
+        "/onboarding/nibble-step-2.webp",
+        "/onboarding/nibble-step-3.webp",
+        "/onboarding/nibble-step-4.webp",
+        "/onboarding/nibble-step-5.webp",
+        "/onboarding/nibble-step-6.webp",
+        "/onboarding/nibble-step-7.webp",
+        "/onboarding/nibble-step-8.webp",
+        "/onboarding/nibble-step-9.webp",
+        "/onboarding/nibble-step-10.webp",
+        "/onboarding/nibble-step-11.webp",
+        "/onboarding/nibble-step-12.webp"
+      ]
+    }
+  },
+  "Deepstash": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/deepstash/onboarding",
+      "images": [
+        "/onboarding/deepstash-step-0.webp",
+        "/onboarding/deepstash-step-1.webp",
+        "/onboarding/deepstash-step-2.webp",
+        "/onboarding/deepstash-step-3.webp",
+        "/onboarding/deepstash-step-4.webp",
+        "/onboarding/deepstash-step-5.webp",
+        "/onboarding/deepstash-step-6.webp",
+        "/onboarding/deepstash-step-7.webp",
+        "/onboarding/deepstash-step-8.webp",
+        "/onboarding/deepstash-step-9.webp",
+        "/onboarding/deepstash-step-10.webp",
+        "/onboarding/deepstash-step-11.webp",
+        "/onboarding/deepstash-step-12.webp",
+        "/onboarding/deepstash-step-13.webp",
+        "/onboarding/deepstash-step-14.webp"
+      ]
+    }
+  },
+  "Replika": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/replika/onboarding",
+      "images": [
+        "/onboarding/replika-step-0.webp",
+        "/onboarding/replika-step-1.webp",
+        "/onboarding/replika-step-2.webp",
+        "/onboarding/replika-step-3.webp",
+        "/onboarding/replika-step-4.webp",
+        "/onboarding/replika-step-5.webp",
+        "/onboarding/replika-step-6.webp",
+        "/onboarding/replika-step-7.webp",
+        "/onboarding/replika-step-8.webp",
+        "/onboarding/replika-step-9.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/replika/",
+      "images": [
+        "/paywalls/replika-0.webp"
+      ]
+    }
+  },
+  "Jomo": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/jomo/onboarding",
+      "images": [
+        "/onboarding/jomo-step-0.webp",
+        "/onboarding/jomo-step-1.webp",
+        "/onboarding/jomo-step-2.webp",
+        "/onboarding/jomo-step-3.webp",
+        "/onboarding/jomo-step-4.webp",
+        "/onboarding/jomo-step-5.webp",
+        "/onboarding/jomo-step-6.webp",
+        "/onboarding/jomo-step-7.webp",
+        "/onboarding/jomo-step-8.webp",
+        "/onboarding/jomo-step-9.webp",
+        "/onboarding/jomo-step-10.webp",
+        "/onboarding/jomo-step-11.webp",
+        "/onboarding/jomo-step-12.webp",
+        "/onboarding/jomo-step-13.webp",
+        "/onboarding/jomo-step-14.webp"
+      ]
+    }
+  },
+  "Airbnb": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/airbnb/onboarding",
+      "images": [
+        "/onboarding/airbnb-step-0.webp",
+        "/onboarding/airbnb-step-1.webp",
+        "/onboarding/airbnb-step-2.webp",
+        "/onboarding/airbnb-step-3.webp",
+        "/onboarding/airbnb-step-4.webp",
+        "/onboarding/airbnb-step-5.webp",
+        "/onboarding/airbnb-step-6.webp",
+        "/onboarding/airbnb-step-7.webp",
+        "/onboarding/airbnb-step-8.webp",
+        "/onboarding/airbnb-step-9.webp",
+        "/onboarding/airbnb-step-10.webp",
+        "/onboarding/airbnb-step-11.webp",
+        "/onboarding/airbnb-step-12.webp",
+        "/onboarding/airbnb-step-13.webp",
+        "/onboarding/airbnb-step-14.webp",
+        "/onboarding/airbnb-step-15.webp"
+      ]
+    }
+  },
+  "Booking.com": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/bookingcom/onboarding",
+      "images": [
+        "/onboarding/bookingcom-step-0.webp",
+        "/onboarding/bookingcom-step-1.webp",
+        "/onboarding/bookingcom-step-2.webp",
+        "/onboarding/bookingcom-step-3.webp",
+        "/onboarding/bookingcom-step-4.webp",
+        "/onboarding/bookingcom-step-5.webp",
+        "/onboarding/bookingcom-step-6.webp",
+        "/onboarding/bookingcom-step-7.webp",
+        "/onboarding/bookingcom-step-8.webp",
+        "/onboarding/bookingcom-step-9.webp",
+        "/onboarding/bookingcom-step-10.webp",
+        "/onboarding/bookingcom-step-11.webp",
+        "/onboarding/bookingcom-step-12.webp",
+        "/onboarding/bookingcom-step-13.webp"
+      ]
+    }
+  },
+  "Uber": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/uber/onboarding",
+      "images": [
+        "/onboarding/uber-step-0.webp",
+        "/onboarding/uber-step-1.webp",
+        "/onboarding/uber-step-2.webp",
+        "/onboarding/uber-step-3.webp",
+        "/onboarding/uber-step-4.webp",
+        "/onboarding/uber-step-5.webp",
+        "/onboarding/uber-step-6.webp",
+        "/onboarding/uber-step-7.webp",
+        "/onboarding/uber-step-8.webp",
+        "/onboarding/uber-step-9.webp",
+        "/onboarding/uber-step-10.webp",
+        "/onboarding/uber-step-11.webp"
+      ]
+    }
+  },
+  "Lyft": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/lyft/onboarding",
+      "images": [
+        "/onboarding/lyft-step-0.webp",
+        "/onboarding/lyft-step-1.webp",
+        "/onboarding/lyft-step-2.webp",
+        "/onboarding/lyft-step-3.webp",
+        "/onboarding/lyft-step-4.webp",
+        "/onboarding/lyft-step-5.webp",
+        "/onboarding/lyft-step-6.webp",
+        "/onboarding/lyft-step-7.webp",
+        "/onboarding/lyft-step-8.webp",
+        "/onboarding/lyft-step-9.webp",
+        "/onboarding/lyft-step-10.webp",
+        "/onboarding/lyft-step-11.webp",
+        "/onboarding/lyft-step-12.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/lyft/paywall",
+      "images": [
+        "/paywalls/lyft-0.webp"
+      ]
+    }
+  },
+  "KAYAK": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/kayak/onboarding",
+      "images": [
+        "/onboarding/kayak-step-0.webp",
+        "/onboarding/kayak-step-1.webp",
+        "/onboarding/kayak-step-2.webp",
+        "/onboarding/kayak-step-3.webp",
+        "/onboarding/kayak-step-4.webp",
+        "/onboarding/kayak-step-5.webp",
+        "/onboarding/kayak-step-6.webp",
+        "/onboarding/kayak-step-7.webp",
+        "/onboarding/kayak-step-8.webp",
+        "/onboarding/kayak-step-9.webp"
+      ]
+    }
+  },
+  "PayPal": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/paypal/onboarding",
+      "images": [
+        "/onboarding/paypal-step-0.webp",
+        "/onboarding/paypal-step-1.webp",
+        "/onboarding/paypal-step-2.webp",
+        "/onboarding/paypal-step-3.webp",
+        "/onboarding/paypal-step-4.webp",
+        "/onboarding/paypal-step-5.webp",
+        "/onboarding/paypal-step-6.webp",
+        "/onboarding/paypal-step-7.webp",
+        "/onboarding/paypal-step-8.webp",
+        "/onboarding/paypal-step-9.webp",
+        "/onboarding/paypal-step-10.webp",
+        "/onboarding/paypal-step-11.webp",
+        "/onboarding/paypal-step-12.webp",
+        "/onboarding/paypal-step-13.webp",
+        "/onboarding/paypal-step-14.webp",
+        "/onboarding/paypal-step-15.webp",
+        "/onboarding/paypal-step-16.webp",
+        "/onboarding/paypal-step-17.webp",
+        "/onboarding/paypal-step-18.webp",
+        "/onboarding/paypal-step-19.webp",
+        "/onboarding/paypal-step-20.webp",
+        "/onboarding/paypal-step-21.webp",
+        "/onboarding/paypal-step-22.webp",
+        "/onboarding/paypal-step-23.webp",
+        "/onboarding/paypal-step-24.webp",
+        "/onboarding/paypal-step-25.webp"
+      ]
+    }
+  },
+  "Revolut": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/revolut/onboarding",
+      "images": [
+        "/onboarding/revolut-step-0.webp",
+        "/onboarding/revolut-step-1.webp",
+        "/onboarding/revolut-step-2.webp",
+        "/onboarding/revolut-step-3.webp",
+        "/onboarding/revolut-step-4.webp",
+        "/onboarding/revolut-step-5.webp",
+        "/onboarding/revolut-step-6.webp",
+        "/onboarding/revolut-step-7.webp",
+        "/onboarding/revolut-step-8.webp",
+        "/onboarding/revolut-step-9.webp",
+        "/onboarding/revolut-step-10.webp",
+        "/onboarding/revolut-step-11.webp",
+        "/onboarding/revolut-step-12.webp",
+        "/onboarding/revolut-step-13.webp",
+        "/onboarding/revolut-step-14.webp",
+        "/onboarding/revolut-step-15.webp",
+        "/onboarding/revolut-step-16.webp",
+        "/onboarding/revolut-step-17.webp",
+        "/onboarding/revolut-step-18.webp",
+        "/onboarding/revolut-step-19.webp",
+        "/onboarding/revolut-step-20.webp",
+        "/onboarding/revolut-step-21.webp",
+        "/onboarding/revolut-step-22.webp",
+        "/onboarding/revolut-step-23.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/revolut/paywall",
+      "images": [
+        "/paywalls/revolut-0.webp",
+        "/paywalls/revolut-1.webp",
+        "/paywalls/revolut-2.webp"
+      ]
+    }
+  },
+  "Coinbase": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/coinbase/onboarding",
+      "images": [
+        "/onboarding/coinbase-step-0.webp",
+        "/onboarding/coinbase-step-1.webp",
+        "/onboarding/coinbase-step-2.webp",
+        "/onboarding/coinbase-step-3.webp",
+        "/onboarding/coinbase-step-4.webp",
+        "/onboarding/coinbase-step-5.webp",
+        "/onboarding/coinbase-step-6.webp",
+        "/onboarding/coinbase-step-7.webp",
+        "/onboarding/coinbase-step-8.webp",
+        "/onboarding/coinbase-step-9.webp",
+        "/onboarding/coinbase-step-10.webp",
+        "/onboarding/coinbase-step-11.webp",
+        "/onboarding/coinbase-step-12.webp",
+        "/onboarding/coinbase-step-13.webp",
+        "/onboarding/coinbase-step-14.webp",
+        "/onboarding/coinbase-step-15.webp",
+        "/onboarding/coinbase-step-16.webp",
+        "/onboarding/coinbase-step-17.webp",
+        "/onboarding/coinbase-step-18.webp"
+      ]
+    }
+  },
+  "Slack": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/slack/onboarding",
+      "images": [
+        "/onboarding/slack-step-0.webp",
+        "/onboarding/slack-step-1.webp",
+        "/onboarding/slack-step-2.webp",
+        "/onboarding/slack-step-3.webp",
+        "/onboarding/slack-step-4.webp",
+        "/onboarding/slack-step-5.webp",
+        "/onboarding/slack-step-6.webp",
+        "/onboarding/slack-step-7.webp",
+        "/onboarding/slack-step-8.webp",
+        "/onboarding/slack-step-9.webp",
+        "/onboarding/slack-step-10.webp",
+        "/onboarding/slack-step-11.webp",
+        "/onboarding/slack-step-12.webp",
+        "/onboarding/slack-step-13.webp",
+        "/onboarding/slack-step-14.webp"
+      ]
+    }
+  },
+  "Zoom": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/zoom/onboarding",
+      "images": [
+        "/onboarding/zoom-step-0.webp",
+        "/onboarding/zoom-step-1.webp",
+        "/onboarding/zoom-step-2.webp",
+        "/onboarding/zoom-step-3.webp",
+        "/onboarding/zoom-step-4.webp",
+        "/onboarding/zoom-step-5.webp",
+        "/onboarding/zoom-step-6.webp",
+        "/onboarding/zoom-step-7.webp",
+        "/onboarding/zoom-step-8.webp",
+        "/onboarding/zoom-step-9.webp",
+        "/onboarding/zoom-step-10.webp"
+      ]
+    }
+  },
+  "LinkedIn": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/linkedin/onboarding",
+      "images": [
+        "/onboarding/linkedin-step-0.webp",
+        "/onboarding/linkedin-step-1.webp",
+        "/onboarding/linkedin-step-2.webp",
+        "/onboarding/linkedin-step-3.webp",
+        "/onboarding/linkedin-step-4.webp",
+        "/onboarding/linkedin-step-5.webp",
+        "/onboarding/linkedin-step-6.webp",
+        "/onboarding/linkedin-step-7.webp",
+        "/onboarding/linkedin-step-8.webp",
+        "/onboarding/linkedin-step-9.webp",
+        "/onboarding/linkedin-step-10.webp",
+        "/onboarding/linkedin-step-11.webp",
+        "/onboarding/linkedin-step-12.webp",
+        "/onboarding/linkedin-step-13.webp",
+        "/onboarding/linkedin-step-14.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/linkedin/paywall",
+      "images": [
+        "/paywalls/linkedin-0.webp",
+        "/paywalls/linkedin-1.webp"
+      ]
+    }
+  },
+  "Shopify": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/shopify/onboarding",
+      "images": [
+        "/onboarding/shopify-step-0.webp",
+        "/onboarding/shopify-step-1.webp",
+        "/onboarding/shopify-step-2.webp",
+        "/onboarding/shopify-step-3.webp",
+        "/onboarding/shopify-step-4.webp",
+        "/onboarding/shopify-step-5.webp",
+        "/onboarding/shopify-step-6.webp",
+        "/onboarding/shopify-step-7.webp",
+        "/onboarding/shopify-step-8.webp",
+        "/onboarding/shopify-step-9.webp",
+        "/onboarding/shopify-step-10.webp",
+        "/onboarding/shopify-step-11.webp",
+        "/onboarding/shopify-step-12.webp",
+        "/onboarding/shopify-step-13.webp",
+        "/onboarding/shopify-step-14.webp",
+        "/onboarding/shopify-step-15.webp",
+        "/onboarding/shopify-step-16.webp",
+        "/onboarding/shopify-step-17.webp",
+        "/onboarding/shopify-step-18.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/shopify/paywall",
+      "images": [
+        "/paywalls/shopify-0.webp",
+        "/paywalls/shopify-1.webp"
+      ]
+    }
+  },
+  "Discord": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/discord/onboarding",
+      "images": [
+        "/onboarding/discord-step-0.webp",
+        "/onboarding/discord-step-1.webp",
+        "/onboarding/discord-step-2.webp",
+        "/onboarding/discord-step-3.webp",
+        "/onboarding/discord-step-4.webp",
+        "/onboarding/discord-step-5.webp",
+        "/onboarding/discord-step-6.webp",
+        "/onboarding/discord-step-7.webp",
+        "/onboarding/discord-step-8.webp",
+        "/onboarding/discord-step-9.webp",
+        "/onboarding/discord-step-10.webp",
+        "/onboarding/discord-step-11.webp",
+        "/onboarding/discord-step-12.webp",
+        "/onboarding/discord-step-13.webp",
+        "/onboarding/discord-step-14.webp",
+        "/onboarding/discord-step-15.webp",
+        "/onboarding/discord-step-16.webp",
+        "/onboarding/discord-step-17.webp",
+        "/onboarding/discord-step-18.webp",
+        "/onboarding/discord-step-19.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/discord/paywall",
+      "images": [
+        "/paywalls/discord-0.webp",
+        "/paywalls/discord-1.webp"
+      ]
+    }
+  },
+  "Reddit": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/reddit/onboarding",
+      "images": [
+        "/onboarding/reddit-step-0.webp",
+        "/onboarding/reddit-step-1.webp",
+        "/onboarding/reddit-step-2.webp",
+        "/onboarding/reddit-step-3.webp",
+        "/onboarding/reddit-step-4.webp",
+        "/onboarding/reddit-step-5.webp",
+        "/onboarding/reddit-step-6.webp",
+        "/onboarding/reddit-step-7.webp",
+        "/onboarding/reddit-step-8.webp",
+        "/onboarding/reddit-step-9.webp",
+        "/onboarding/reddit-step-10.webp",
+        "/onboarding/reddit-step-11.webp",
+        "/onboarding/reddit-step-12.webp",
+        "/onboarding/reddit-step-13.webp",
+        "/onboarding/reddit-step-14.webp",
+        "/onboarding/reddit-step-15.webp",
+        "/onboarding/reddit-step-16.webp",
+        "/onboarding/reddit-step-17.webp",
+        "/onboarding/reddit-step-18.webp",
+        "/onboarding/reddit-step-19.webp",
+        "/onboarding/reddit-step-20.webp"
+      ]
+    }
+  },
+  "Pinterest": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/pinterest/onboarding",
+      "images": [
+        "/onboarding/pinterest-step-0.webp",
+        "/onboarding/pinterest-step-1.webp",
+        "/onboarding/pinterest-step-2.webp",
+        "/onboarding/pinterest-step-3.webp",
+        "/onboarding/pinterest-step-4.webp",
+        "/onboarding/pinterest-step-5.webp",
+        "/onboarding/pinterest-step-6.webp",
+        "/onboarding/pinterest-step-7.webp",
+        "/onboarding/pinterest-step-8.webp",
+        "/onboarding/pinterest-step-9.webp",
+        "/onboarding/pinterest-step-10.webp",
+        "/onboarding/pinterest-step-11.webp",
+        "/onboarding/pinterest-step-12.webp",
+        "/onboarding/pinterest-step-13.webp",
+        "/onboarding/pinterest-step-14.webp",
+        "/onboarding/pinterest-step-15.webp",
+        "/onboarding/pinterest-step-16.webp",
+        "/onboarding/pinterest-step-17.webp",
+        "/onboarding/pinterest-step-18.webp"
+      ]
+    }
+  },
+  "Snapchat": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/snapchat/onboarding",
+      "images": [
+        "/onboarding/snapchat-step-0.webp",
+        "/onboarding/snapchat-step-1.webp",
+        "/onboarding/snapchat-step-2.webp",
+        "/onboarding/snapchat-step-3.webp",
+        "/onboarding/snapchat-step-4.webp",
+        "/onboarding/snapchat-step-5.webp",
+        "/onboarding/snapchat-step-6.webp",
+        "/onboarding/snapchat-step-7.webp",
+        "/onboarding/snapchat-step-8.webp",
+        "/onboarding/snapchat-step-9.webp",
+        "/onboarding/snapchat-step-10.webp",
+        "/onboarding/snapchat-step-11.webp",
+        "/onboarding/snapchat-step-12.webp",
+        "/onboarding/snapchat-step-13.webp",
+        "/onboarding/snapchat-step-14.webp",
+        "/onboarding/snapchat-step-15.webp",
+        "/onboarding/snapchat-step-16.webp",
+        "/onboarding/snapchat-step-17.webp",
+        "/onboarding/snapchat-step-18.webp",
+        "/onboarding/snapchat-step-19.webp",
+        "/onboarding/snapchat-step-20.webp",
+        "/onboarding/snapchat-step-21.webp",
+        "/onboarding/snapchat-step-22.webp",
+        "/onboarding/snapchat-step-23.webp",
+        "/onboarding/snapchat-step-24.webp",
+        "/onboarding/snapchat-step-25.webp",
+        "/onboarding/snapchat-step-26.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/snapchat/paywall",
+      "images": [
+        "/paywalls/snapchat-0.webp",
+        "/paywalls/snapchat-1.webp"
+      ]
+    }
+  },
+  "Facebook": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/facebook/onboarding",
+      "images": [
+        "/onboarding/facebook-step-0.webp",
+        "/onboarding/facebook-step-1.webp",
+        "/onboarding/facebook-step-2.webp",
+        "/onboarding/facebook-step-3.webp",
+        "/onboarding/facebook-step-4.webp",
+        "/onboarding/facebook-step-5.webp",
+        "/onboarding/facebook-step-6.webp",
+        "/onboarding/facebook-step-7.webp",
+        "/onboarding/facebook-step-8.webp",
+        "/onboarding/facebook-step-9.webp",
+        "/onboarding/facebook-step-10.webp",
+        "/onboarding/facebook-step-11.webp",
+        "/onboarding/facebook-step-12.webp",
+        "/onboarding/facebook-step-13.webp",
+        "/onboarding/facebook-step-14.webp",
+        "/onboarding/facebook-step-15.webp",
+        "/onboarding/facebook-step-16.webp",
+        "/onboarding/facebook-step-17.webp",
+        "/onboarding/facebook-step-18.webp",
+        "/onboarding/facebook-step-19.webp",
+        "/onboarding/facebook-step-20.webp",
+        "/onboarding/facebook-step-21.webp",
+        "/onboarding/facebook-step-22.webp",
+        "/onboarding/facebook-step-23.webp",
+        "/onboarding/facebook-step-24.webp",
+        "/onboarding/facebook-step-25.webp",
+        "/onboarding/facebook-step-26.webp",
+        "/onboarding/facebook-step-27.webp",
+        "/onboarding/facebook-step-28.webp",
+        "/onboarding/facebook-step-29.webp",
+        "/onboarding/facebook-step-30.webp",
+        "/onboarding/facebook-step-31.webp"
+      ]
+    }
+  },
+  "Strava": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/strava/onboarding",
+      "images": [
+        "/onboarding/strava-step-0.webp",
+        "/onboarding/strava-step-1.webp",
+        "/onboarding/strava-step-2.webp",
+        "/onboarding/strava-step-3.webp",
+        "/onboarding/strava-step-4.webp",
+        "/onboarding/strava-step-5.webp",
+        "/onboarding/strava-step-6.webp",
+        "/onboarding/strava-step-7.webp",
+        "/onboarding/strava-step-8.webp",
+        "/onboarding/strava-step-9.webp",
+        "/onboarding/strava-step-10.webp",
+        "/onboarding/strava-step-11.webp",
+        "/onboarding/strava-step-12.webp",
+        "/onboarding/strava-step-13.webp",
+        "/onboarding/strava-step-14.webp",
+        "/onboarding/strava-step-15.webp",
+        "/onboarding/strava-step-16.webp",
+        "/onboarding/strava-step-17.webp"
+      ]
+    }
+  },
+  "Calm": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/calm/onboarding",
+      "images": [
+        "/onboarding/calm-step-0.webp",
+        "/onboarding/calm-step-1.webp",
+        "/onboarding/calm-step-2.webp",
+        "/onboarding/calm-step-3.webp",
+        "/onboarding/calm-step-4.webp",
+        "/onboarding/calm-step-5.webp",
+        "/onboarding/calm-step-6.webp",
+        "/onboarding/calm-step-7.webp",
+        "/onboarding/calm-step-8.webp",
+        "/onboarding/calm-step-9.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/calm/paywall",
+      "images": [
+        "/paywalls/calm-0.webp",
+        "/paywalls/calm-1.webp",
+        "/paywalls/calm-2.webp"
+      ]
+    }
+  },
+  "AllTrails": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/alltrails/onboarding",
+      "images": [
+        "/onboarding/alltrails-step-0.webp",
+        "/onboarding/alltrails-step-1.webp",
+        "/onboarding/alltrails-step-2.webp",
+        "/onboarding/alltrails-step-3.webp",
+        "/onboarding/alltrails-step-4.webp",
+        "/onboarding/alltrails-step-5.webp",
+        "/onboarding/alltrails-step-6.webp",
+        "/onboarding/alltrails-step-7.webp",
+        "/onboarding/alltrails-step-8.webp",
+        "/onboarding/alltrails-step-9.webp"
+      ]
+    }
+  },
+  "Etsy": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/etsy/onboarding",
+      "images": [
+        "/onboarding/etsy-step-0.webp",
+        "/onboarding/etsy-step-1.webp",
+        "/onboarding/etsy-step-2.webp",
+        "/onboarding/etsy-step-3.webp",
+        "/onboarding/etsy-step-4.webp",
+        "/onboarding/etsy-step-5.webp",
+        "/onboarding/etsy-step-6.webp",
+        "/onboarding/etsy-step-7.webp",
+        "/onboarding/etsy-step-8.webp",
+        "/onboarding/etsy-step-9.webp",
+        "/onboarding/etsy-step-10.webp",
+        "/onboarding/etsy-step-11.webp",
+        "/onboarding/etsy-step-12.webp",
+        "/onboarding/etsy-step-13.webp",
+        "/onboarding/etsy-step-14.webp"
+      ]
+    }
+  },
+  "Nike": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/nike/onboarding",
+      "images": [
+        "/onboarding/nike-step-0.webp",
+        "/onboarding/nike-step-1.webp",
+        "/onboarding/nike-step-2.webp",
+        "/onboarding/nike-step-3.webp",
+        "/onboarding/nike-step-4.webp",
+        "/onboarding/nike-step-5.webp",
+        "/onboarding/nike-step-6.webp",
+        "/onboarding/nike-step-7.webp",
+        "/onboarding/nike-step-8.webp",
+        "/onboarding/nike-step-9.webp",
+        "/onboarding/nike-step-10.webp",
+        "/onboarding/nike-step-11.webp",
+        "/onboarding/nike-step-12.webp",
+        "/onboarding/nike-step-13.webp",
+        "/onboarding/nike-step-14.webp",
+        "/onboarding/nike-step-15.webp",
+        "/onboarding/nike-step-16.webp",
+        "/onboarding/nike-step-17.webp",
+        "/onboarding/nike-step-18.webp",
+        "/onboarding/nike-step-19.webp",
+        "/onboarding/nike-step-20.webp",
+        "/onboarding/nike-step-21.webp",
+        "/onboarding/nike-step-22.webp",
+        "/onboarding/nike-step-23.webp"
+      ]
+    }
+  },
+  "DoorDash": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/doordash/onboarding",
+      "images": [
+        "/onboarding/doordash-step-0.webp",
+        "/onboarding/doordash-step-1.webp",
+        "/onboarding/doordash-step-2.webp",
+        "/onboarding/doordash-step-3.webp",
+        "/onboarding/doordash-step-4.webp",
+        "/onboarding/doordash-step-5.webp",
+        "/onboarding/doordash-step-6.webp",
+        "/onboarding/doordash-step-7.webp",
+        "/onboarding/doordash-step-8.webp",
+        "/onboarding/doordash-step-9.webp",
+        "/onboarding/doordash-step-10.webp",
+        "/onboarding/doordash-step-11.webp"
+      ]
+    }
+  },
+  "Instacart": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/instacart/onboarding",
+      "images": [
+        "/onboarding/instacart-step-0.webp",
+        "/onboarding/instacart-step-1.webp",
+        "/onboarding/instacart-step-2.webp",
+        "/onboarding/instacart-step-3.webp",
+        "/onboarding/instacart-step-4.webp",
+        "/onboarding/instacart-step-5.webp",
+        "/onboarding/instacart-step-6.webp",
+        "/onboarding/instacart-step-7.webp",
+        "/onboarding/instacart-step-8.webp",
+        "/onboarding/instacart-step-9.webp",
+        "/onboarding/instacart-step-10.webp",
+        "/onboarding/instacart-step-11.webp",
+        "/onboarding/instacart-step-12.webp",
+        "/onboarding/instacart-step-13.webp",
+        "/onboarding/instacart-step-14.webp",
+        "/onboarding/instacart-step-15.webp",
+        "/onboarding/instacart-step-16.webp",
+        "/onboarding/instacart-step-17.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/instacart/paywall",
+      "images": [
+        "/paywalls/instacart-0.webp",
+        "/paywalls/instacart-1.webp"
+      ]
+    }
+  },
+  "Yelp": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/yelp/onboarding",
+      "images": [
+        "/onboarding/yelp-step-0.webp",
+        "/onboarding/yelp-step-1.webp",
+        "/onboarding/yelp-step-2.webp",
+        "/onboarding/yelp-step-3.webp",
+        "/onboarding/yelp-step-4.webp",
+        "/onboarding/yelp-step-5.webp",
+        "/onboarding/yelp-step-6.webp",
+        "/onboarding/yelp-step-7.webp",
+        "/onboarding/yelp-step-8.webp",
+        "/onboarding/yelp-step-9.webp",
+        "/onboarding/yelp-step-10.webp"
+      ]
+    }
+  },
+  "Waze": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/waze/onboarding",
+      "images": [
+        "/onboarding/waze-step-0.webp",
+        "/onboarding/waze-step-1.webp",
+        "/onboarding/waze-step-2.webp",
+        "/onboarding/waze-step-3.webp",
+        "/onboarding/waze-step-4.webp",
+        "/onboarding/waze-step-5.webp",
+        "/onboarding/waze-step-6.webp",
+        "/onboarding/waze-step-7.webp",
+        "/onboarding/waze-step-8.webp",
+        "/onboarding/waze-step-9.webp",
+        "/onboarding/waze-step-10.webp",
+        "/onboarding/waze-step-11.webp",
+        "/onboarding/waze-step-12.webp",
+        "/onboarding/waze-step-13.webp",
+        "/onboarding/waze-step-14.webp",
+        "/onboarding/waze-step-15.webp",
+        "/onboarding/waze-step-16.webp"
+      ]
+    }
+  },
+  "Audible": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/audible/onboarding",
+      "images": [
+        "/onboarding/audible-step-0.webp",
+        "/onboarding/audible-step-1.webp",
+        "/onboarding/audible-step-2.webp",
+        "/onboarding/audible-step-3.webp",
+        "/onboarding/audible-step-4.webp",
+        "/onboarding/audible-step-5.webp",
+        "/onboarding/audible-step-6.webp",
+        "/onboarding/audible-step-7.webp",
+        "/onboarding/audible-step-8.webp",
+        "/onboarding/audible-step-9.webp",
+        "/onboarding/audible-step-10.webp",
+        "/onboarding/audible-step-11.webp",
+        "/onboarding/audible-step-12.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/audible/paywall",
+      "images": [
+        "/paywalls/audible-0.webp",
+        "/paywalls/audible-1.webp"
+      ]
+    }
+  },
+  "Canva": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/canva/onboarding",
+      "images": [
+        "/onboarding/canva-step-0.webp",
+        "/onboarding/canva-step-1.webp",
+        "/onboarding/canva-step-2.webp",
+        "/onboarding/canva-step-3.webp",
+        "/onboarding/canva-step-4.webp",
+        "/onboarding/canva-step-5.webp",
+        "/onboarding/canva-step-6.webp",
+        "/onboarding/canva-step-7.webp",
+        "/onboarding/canva-step-8.webp",
+        "/onboarding/canva-step-9.webp",
+        "/onboarding/canva-step-10.webp",
+        "/onboarding/canva-step-11.webp",
+        "/onboarding/canva-step-12.webp",
+        "/onboarding/canva-step-13.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/canva/paywall",
+      "images": [
+        "/paywalls/canva-0.webp",
+        "/paywalls/canva-1.webp"
+      ]
+    }
+  },
+  "Figma": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/figma/onboarding",
+      "images": [
+        "/onboarding/figma-step-0.webp",
+        "/onboarding/figma-step-1.webp",
+        "/onboarding/figma-step-2.webp",
+        "/onboarding/figma-step-3.webp",
+        "/onboarding/figma-step-4.webp",
+        "/onboarding/figma-step-5.webp",
+        "/onboarding/figma-step-6.webp",
+        "/onboarding/figma-step-7.webp",
+        "/onboarding/figma-step-8.webp",
+        "/onboarding/figma-step-9.webp",
+        "/onboarding/figma-step-10.webp",
+        "/onboarding/figma-step-11.webp",
+        "/onboarding/figma-step-12.webp",
+        "/onboarding/figma-step-13.webp",
+        "/onboarding/figma-step-14.webp",
+        "/onboarding/figma-step-15.webp",
+        "/onboarding/figma-step-16.webp"
+      ]
+    }
+  },
+  "ESPN": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/espn/onboarding",
+      "images": [
+        "/onboarding/espn-step-0.webp",
+        "/onboarding/espn-step-1.webp",
+        "/onboarding/espn-step-2.webp",
+        "/onboarding/espn-step-3.webp",
+        "/onboarding/espn-step-4.webp",
+        "/onboarding/espn-step-5.webp",
+        "/onboarding/espn-step-6.webp",
+        "/onboarding/espn-step-7.webp",
+        "/onboarding/espn-step-8.webp",
+        "/onboarding/espn-step-9.webp",
+        "/onboarding/espn-step-10.webp",
+        "/onboarding/espn-step-11.webp",
+        "/onboarding/espn-step-12.webp",
+        "/onboarding/espn-step-13.webp",
+        "/onboarding/espn-step-14.webp",
+        "/onboarding/espn-step-15.webp",
+        "/onboarding/espn-step-16.webp",
+        "/onboarding/espn-step-17.webp",
+        "/onboarding/espn-step-18.webp",
+        "/onboarding/espn-step-19.webp",
+        "/onboarding/espn-step-20.webp",
+        "/onboarding/espn-step-21.webp",
+        "/onboarding/espn-step-22.webp",
+        "/onboarding/espn-step-23.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/espn/",
+      "images": [
+        "/paywalls/espn-0.webp"
+      ]
+    }
+  },
+  "NYTimes": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/nytimes/onboarding",
+      "images": [
+        "/onboarding/nytimes-step-0.webp",
+        "/onboarding/nytimes-step-1.webp",
+        "/onboarding/nytimes-step-2.webp",
+        "/onboarding/nytimes-step-3.webp",
+        "/onboarding/nytimes-step-4.webp",
+        "/onboarding/nytimes-step-5.webp",
+        "/onboarding/nytimes-step-6.webp",
+        "/onboarding/nytimes-step-7.webp",
+        "/onboarding/nytimes-step-8.webp",
+        "/onboarding/nytimes-step-9.webp",
+        "/onboarding/nytimes-step-10.webp"
+      ]
+    }
+  },
+  "Netflix": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/netflix/onboarding",
+      "images": [
+        "/onboarding/netflix-step-0.webp",
+        "/onboarding/netflix-step-1.webp",
+        "/onboarding/netflix-step-2.webp",
+        "/onboarding/netflix-step-3.webp",
+        "/onboarding/netflix-step-4.webp",
+        "/onboarding/netflix-step-5.webp",
+        "/onboarding/netflix-step-6.webp",
+        "/onboarding/netflix-step-7.webp",
+        "/onboarding/netflix-step-8.webp",
+        "/onboarding/netflix-step-9.webp",
+        "/onboarding/netflix-step-10.webp",
+        "/onboarding/netflix-step-11.webp",
+        "/onboarding/netflix-step-12.webp",
+        "/onboarding/netflix-step-13.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/netflix/",
+      "images": [
+        "/paywalls/netflix-0.webp"
+      ]
+    }
+  },
+  "SoundCloud": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/soundcloud/onboarding",
+      "images": [
+        "/onboarding/soundcloud-step-0.webp",
+        "/onboarding/soundcloud-step-1.webp",
+        "/onboarding/soundcloud-step-2.webp",
+        "/onboarding/soundcloud-step-3.webp",
+        "/onboarding/soundcloud-step-4.webp",
+        "/onboarding/soundcloud-step-5.webp",
+        "/onboarding/soundcloud-step-6.webp",
+        "/onboarding/soundcloud-step-7.webp",
+        "/onboarding/soundcloud-step-8.webp",
+        "/onboarding/soundcloud-step-9.webp",
+        "/onboarding/soundcloud-step-10.webp",
+        "/onboarding/soundcloud-step-11.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/soundcloud/",
+      "images": [
+        "/paywalls/soundcloud-0.webp"
+      ]
+    }
+  },
+  "Coursera": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/coursera/onboarding",
+      "images": [
+        "/onboarding/coursera-step-0.webp",
+        "/onboarding/coursera-step-1.webp",
+        "/onboarding/coursera-step-2.webp",
+        "/onboarding/coursera-step-3.webp",
+        "/onboarding/coursera-step-4.webp"
+      ]
+    }
+  },
+  "Quizlet": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/quizlet/onboarding",
+      "images": [
+        "/onboarding/quizlet-step-0.webp",
+        "/onboarding/quizlet-step-1.webp",
+        "/onboarding/quizlet-step-2.webp",
+        "/onboarding/quizlet-step-3.webp",
+        "/onboarding/quizlet-step-4.webp",
+        "/onboarding/quizlet-step-5.webp",
+        "/onboarding/quizlet-step-6.webp",
+        "/onboarding/quizlet-step-7.webp",
+        "/onboarding/quizlet-step-8.webp",
+        "/onboarding/quizlet-step-9.webp",
+        "/onboarding/quizlet-step-10.webp",
+        "/onboarding/quizlet-step-11.webp",
+        "/onboarding/quizlet-step-12.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/quizlet/",
+      "images": [
+        "/paywalls/quizlet-0.webp"
+      ]
+    }
+  },
+  "Babbel": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/babbel/onboarding",
+      "images": [
+        "/onboarding/babbel-step-0.webp",
+        "/onboarding/babbel-step-1.webp",
+        "/onboarding/babbel-step-2.webp",
+        "/onboarding/babbel-step-3.webp",
+        "/onboarding/babbel-step-4.webp",
+        "/onboarding/babbel-step-5.webp",
+        "/onboarding/babbel-step-6.webp",
+        "/onboarding/babbel-step-7.webp",
+        "/onboarding/babbel-step-8.webp",
+        "/onboarding/babbel-step-9.webp",
+        "/onboarding/babbel-step-10.webp",
+        "/onboarding/babbel-step-11.webp",
+        "/onboarding/babbel-step-12.webp",
+        "/onboarding/babbel-step-13.webp",
+        "/onboarding/babbel-step-14.webp",
+        "/onboarding/babbel-step-15.webp",
+        "/onboarding/babbel-step-16.webp",
+        "/onboarding/babbel-step-17.webp",
+        "/onboarding/babbel-step-18.webp",
+        "/onboarding/babbel-step-19.webp",
+        "/onboarding/babbel-step-20.webp",
+        "/onboarding/babbel-step-21.webp",
+        "/onboarding/babbel-step-22.webp",
+        "/onboarding/babbel-step-23.webp",
+        "/onboarding/babbel-step-24.webp",
+        "/onboarding/babbel-step-25.webp",
+        "/onboarding/babbel-step-26.webp",
+        "/onboarding/babbel-step-27.webp"
+      ]
+    }
+  },
+  "Dropbox": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/dropbox/onboarding",
+      "images": [
+        "/onboarding/dropbox-step-0.webp",
+        "/onboarding/dropbox-step-1.webp",
+        "/onboarding/dropbox-step-2.webp",
+        "/onboarding/dropbox-step-3.webp",
+        "/onboarding/dropbox-step-4.webp",
+        "/onboarding/dropbox-step-5.webp",
+        "/onboarding/dropbox-step-6.webp",
+        "/onboarding/dropbox-step-7.webp",
+        "/onboarding/dropbox-step-8.webp",
+        "/onboarding/dropbox-step-9.webp",
+        "/onboarding/dropbox-step-10.webp",
+        "/onboarding/dropbox-step-11.webp",
+        "/onboarding/dropbox-step-12.webp",
+        "/onboarding/dropbox-step-13.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/dropbox/",
+      "images": [
+        "/paywalls/dropbox-0.webp"
+      ]
+    }
+  },
+  "Todoist": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/todoist/onboarding",
+      "images": [
+        "/onboarding/todoist-step-0.webp",
+        "/onboarding/todoist-step-1.webp",
+        "/onboarding/todoist-step-2.webp",
+        "/onboarding/todoist-step-3.webp",
+        "/onboarding/todoist-step-4.webp",
+        "/onboarding/todoist-step-5.webp",
+        "/onboarding/todoist-step-6.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/todoist/paywall",
+      "images": [
+        "/paywalls/todoist-0.webp",
+        "/paywalls/todoist-1.webp"
+      ]
+    }
+  },
+  "Telegram Messenger": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/telegram/onboarding",
+      "images": [
+        "/onboarding/telegram-step-0.webp",
+        "/onboarding/telegram-step-1.webp",
+        "/onboarding/telegram-step-2.webp",
+        "/onboarding/telegram-step-3.webp",
+        "/onboarding/telegram-step-4.webp",
+        "/onboarding/telegram-step-5.webp",
+        "/onboarding/telegram-step-6.webp",
+        "/onboarding/telegram-step-7.webp",
+        "/onboarding/telegram-step-8.webp",
+        "/onboarding/telegram-step-9.webp",
+        "/onboarding/telegram-step-10.webp",
+        "/onboarding/telegram-step-11.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/telegram-messenger/",
+      "images": [
+        "/paywalls/telegram-messenger-0.webp"
+      ]
+    }
+  },
+  "Google News": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/google-news/onboarding",
+      "images": [
+        "/onboarding/google-news-step-0.webp",
+        "/onboarding/google-news-step-1.webp",
+        "/onboarding/google-news-step-2.webp",
+        "/onboarding/google-news-step-3.webp",
+        "/onboarding/google-news-step-4.webp",
+        "/onboarding/google-news-step-5.webp"
+      ]
+    }
+  },
+  "The Weather Channel": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/the-weather-channel/onboarding",
+      "images": [
+        "/onboarding/the-weather-channel-step-0.webp",
+        "/onboarding/the-weather-channel-step-1.webp",
+        "/onboarding/the-weather-channel-step-2.webp",
+        "/onboarding/the-weather-channel-step-3.webp",
+        "/onboarding/the-weather-channel-step-4.webp",
+        "/onboarding/the-weather-channel-step-5.webp",
+        "/onboarding/the-weather-channel-step-6.webp",
+        "/onboarding/the-weather-channel-step-7.webp",
+        "/onboarding/the-weather-channel-step-8.webp",
+        "/onboarding/the-weather-channel-step-9.webp",
+        "/onboarding/the-weather-channel-step-10.webp",
+        "/onboarding/the-weather-channel-step-11.webp",
+        "/onboarding/the-weather-channel-step-12.webp",
+        "/onboarding/the-weather-channel-step-13.webp",
+        "/onboarding/the-weather-channel-step-14.webp",
+        "/onboarding/the-weather-channel-step-15.webp",
+        "/onboarding/the-weather-channel-step-16.webp",
+        "/onboarding/the-weather-channel-step-17.webp",
+        "/onboarding/the-weather-channel-step-18.webp",
+        "/onboarding/the-weather-channel-step-19.webp",
+        "/onboarding/the-weather-channel-step-20.webp",
+        "/onboarding/the-weather-channel-step-21.webp"
+      ]
+    }
+  },
+  "Cash App": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/cash-app/onboarding",
+      "images": [
+        "/onboarding/cash-app-step-0.webp",
+        "/onboarding/cash-app-step-1.webp",
+        "/onboarding/cash-app-step-2.webp",
+        "/onboarding/cash-app-step-3.webp",
+        "/onboarding/cash-app-step-4.webp",
+        "/onboarding/cash-app-step-5.webp",
+        "/onboarding/cash-app-step-6.webp",
+        "/onboarding/cash-app-step-7.webp",
+        "/onboarding/cash-app-step-8.webp",
+        "/onboarding/cash-app-step-9.webp",
+        "/onboarding/cash-app-step-10.webp",
+        "/onboarding/cash-app-step-11.webp",
+        "/onboarding/cash-app-step-12.webp",
+        "/onboarding/cash-app-step-13.webp",
+        "/onboarding/cash-app-step-14.webp",
+        "/onboarding/cash-app-step-15.webp",
+        "/onboarding/cash-app-step-16.webp",
+        "/onboarding/cash-app-step-17.webp",
+        "/onboarding/cash-app-step-18.webp",
+        "/onboarding/cash-app-step-19.webp",
+        "/onboarding/cash-app-step-20.webp",
+        "/onboarding/cash-app-step-21.webp"
+      ]
+    }
+  },
+  "Amazon Shopping": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/amazon-shopping/onboarding",
+      "images": [
+        "/onboarding/amazon-shopping-step-0.webp",
+        "/onboarding/amazon-shopping-step-1.webp",
+        "/onboarding/amazon-shopping-step-2.webp",
+        "/onboarding/amazon-shopping-step-3.webp",
+        "/onboarding/amazon-shopping-step-4.webp",
+        "/onboarding/amazon-shopping-step-5.webp",
+        "/onboarding/amazon-shopping-step-6.webp",
+        "/onboarding/amazon-shopping-step-7.webp",
+        "/onboarding/amazon-shopping-step-8.webp",
+        "/onboarding/amazon-shopping-step-9.webp",
+        "/onboarding/amazon-shopping-step-10.webp",
+        "/onboarding/amazon-shopping-step-11.webp",
+        "/onboarding/amazon-shopping-step-12.webp"
+      ]
+    }
+  },
+  "1Password": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/1password/onboarding",
+      "images": [
+        "/onboarding/1password-step-0.webp",
+        "/onboarding/1password-step-1.webp",
+        "/onboarding/1password-step-2.webp",
+        "/onboarding/1password-step-3.webp",
+        "/onboarding/1password-step-4.webp",
+        "/onboarding/1password-step-5.webp",
+        "/onboarding/1password-step-6.webp",
+        "/onboarding/1password-step-7.webp",
+        "/onboarding/1password-step-8.webp",
+        "/onboarding/1password-step-9.webp",
+        "/onboarding/1password-step-10.webp",
+        "/onboarding/1password-step-11.webp",
+        "/onboarding/1password-step-12.webp",
+        "/onboarding/1password-step-13.webp",
+        "/onboarding/1password-step-14.webp",
+        "/onboarding/1password-step-15.webp",
+        "/onboarding/1password-step-16.webp",
+        "/onboarding/1password-step-17.webp",
+        "/onboarding/1password-step-18.webp",
+        "/onboarding/1password-step-19.webp",
+        "/onboarding/1password-step-20.webp",
+        "/onboarding/1password-step-21.webp",
+        "/onboarding/1password-step-22.webp"
+      ]
+    }
+  },
+  "Microsoft Teams": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/microsoft-teams/onboarding",
+      "images": [
+        "/onboarding/microsoft-teams-step-0.webp",
+        "/onboarding/microsoft-teams-step-1.webp",
+        "/onboarding/microsoft-teams-step-2.webp",
+        "/onboarding/microsoft-teams-step-3.webp",
+        "/onboarding/microsoft-teams-step-4.webp",
+        "/onboarding/microsoft-teams-step-5.webp",
+        "/onboarding/microsoft-teams-step-6.webp",
+        "/onboarding/microsoft-teams-step-7.webp",
+        "/onboarding/microsoft-teams-step-8.webp",
+        "/onboarding/microsoft-teams-step-9.webp",
+        "/onboarding/microsoft-teams-step-10.webp",
+        "/onboarding/microsoft-teams-step-11.webp",
+        "/onboarding/microsoft-teams-step-12.webp",
+        "/onboarding/microsoft-teams-step-13.webp",
+        "/onboarding/microsoft-teams-step-14.webp",
+        "/onboarding/microsoft-teams-step-15.webp",
+        "/onboarding/microsoft-teams-step-16.webp",
+        "/onboarding/microsoft-teams-step-17.webp",
+        "/onboarding/microsoft-teams-step-18.webp",
+        "/onboarding/microsoft-teams-step-19.webp",
+        "/onboarding/microsoft-teams-step-20.webp",
+        "/onboarding/microsoft-teams-step-21.webp",
+        "/onboarding/microsoft-teams-step-22.webp",
+        "/onboarding/microsoft-teams-step-23.webp",
+        "/onboarding/microsoft-teams-step-24.webp"
+      ]
+    }
+  },
+  "Apple Music": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/apple-music/onboarding",
+      "images": [
+        "/onboarding/apple-music-step-0.webp",
+        "/onboarding/apple-music-step-1.webp",
+        "/onboarding/apple-music-step-2.webp",
+        "/onboarding/apple-music-step-3.webp",
+        "/onboarding/apple-music-step-4.webp",
+        "/onboarding/apple-music-step-5.webp",
+        "/onboarding/apple-music-step-6.webp",
+        "/onboarding/apple-music-step-7.webp",
+        "/onboarding/apple-music-step-8.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/apple-music/paywall",
+      "images": [
+        "/paywalls/apple-music-0.webp"
+      ]
+    }
+  },
+  "Google Drive": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/google-drive/onboarding",
+      "images": [
+        "/onboarding/google-drive-step-0.webp",
+        "/onboarding/google-drive-step-1.webp",
+        "/onboarding/google-drive-step-2.webp",
+        "/onboarding/google-drive-step-3.webp",
+        "/onboarding/google-drive-step-4.webp",
+        "/onboarding/google-drive-step-5.webp",
+        "/onboarding/google-drive-step-6.webp",
+        "/onboarding/google-drive-step-7.webp",
+        "/onboarding/google-drive-step-8.webp",
+        "/onboarding/google-drive-step-9.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/google-drive/",
+      "images": [
+        "/paywalls/google-drive-0.webp"
+      ]
+    }
+  },
+  "Transit": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/transit/onboarding",
+      "images": [
+        "/onboarding/transit-step-0.webp",
+        "/onboarding/transit-step-1.webp",
+        "/onboarding/transit-step-2.webp",
+        "/onboarding/transit-step-3.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/transit/paywall",
+      "images": [
+        "/paywalls/transit-0.webp",
+        "/paywalls/transit-1.webp",
+        "/paywalls/transit-2.webp"
+      ]
+    }
+  },
+  "Goodreads": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/goodreads/onboarding",
+      "images": [
+        "/onboarding/goodreads-step-0.webp",
+        "/onboarding/goodreads-step-1.webp",
+        "/onboarding/goodreads-step-2.webp",
+        "/onboarding/goodreads-step-3.webp",
+        "/onboarding/goodreads-step-4.webp",
+        "/onboarding/goodreads-step-5.webp",
+        "/onboarding/goodreads-step-6.webp",
+        "/onboarding/goodreads-step-7.webp",
+        "/onboarding/goodreads-step-8.webp",
+        "/onboarding/goodreads-step-9.webp",
+        "/onboarding/goodreads-step-10.webp",
+        "/onboarding/goodreads-step-11.webp",
+        "/onboarding/goodreads-step-12.webp",
+        "/onboarding/goodreads-step-13.webp",
+        "/onboarding/goodreads-step-14.webp",
+        "/onboarding/goodreads-step-15.webp",
+        "/onboarding/goodreads-step-16.webp"
+      ]
+    }
+  },
+  "Bumble": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/bumble/onboarding",
+      "images": [
+        "/onboarding/bumble-step-0.webp",
+        "/onboarding/bumble-step-1.webp",
+        "/onboarding/bumble-step-2.webp",
+        "/onboarding/bumble-step-3.webp",
+        "/onboarding/bumble-step-4.webp",
+        "/onboarding/bumble-step-5.webp",
+        "/onboarding/bumble-step-6.webp",
+        "/onboarding/bumble-step-7.webp",
+        "/onboarding/bumble-step-8.webp",
+        "/onboarding/bumble-step-9.webp",
+        "/onboarding/bumble-step-10.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/bumble/",
+      "images": [
+        "/paywalls/bumble-0.webp"
+      ]
+    }
+  },
+  "Hinge": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/hinge/onboarding",
+      "images": [
+        "/onboarding/hinge-step-0.webp",
+        "/onboarding/hinge-step-1.webp",
+        "/onboarding/hinge-step-2.webp",
+        "/onboarding/hinge-step-3.webp",
+        "/onboarding/hinge-step-4.webp",
+        "/onboarding/hinge-step-5.webp",
+        "/onboarding/hinge-step-6.webp",
+        "/onboarding/hinge-step-7.webp",
+        "/onboarding/hinge-step-8.webp",
+        "/onboarding/hinge-step-9.webp",
+        "/onboarding/hinge-step-10.webp",
+        "/onboarding/hinge-step-11.webp",
+        "/onboarding/hinge-step-12.webp",
+        "/onboarding/hinge-step-13.webp",
+        "/onboarding/hinge-step-14.webp",
+        "/onboarding/hinge-step-15.webp",
+        "/onboarding/hinge-step-16.webp",
+        "/onboarding/hinge-step-17.webp",
+        "/onboarding/hinge-step-18.webp",
+        "/onboarding/hinge-step-19.webp",
+        "/onboarding/hinge-step-20.webp",
+        "/onboarding/hinge-step-21.webp",
+        "/onboarding/hinge-step-22.webp",
+        "/onboarding/hinge-step-23.webp",
+        "/onboarding/hinge-step-24.webp",
+        "/onboarding/hinge-step-25.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/hinge/paywall",
+      "images": [
+        "/paywalls/hinge-0.webp",
+        "/paywalls/hinge-1.webp",
+        "/paywalls/hinge-2.webp"
+      ]
+    }
+  },
+  "Zocdoc": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/zocdoc/onboarding",
+      "images": [
+        "/onboarding/zocdoc-step-0.webp",
+        "/onboarding/zocdoc-step-1.webp",
+        "/onboarding/zocdoc-step-2.webp",
+        "/onboarding/zocdoc-step-3.webp",
+        "/onboarding/zocdoc-step-4.webp",
+        "/onboarding/zocdoc-step-5.webp",
+        "/onboarding/zocdoc-step-6.webp",
+        "/onboarding/zocdoc-step-7.webp",
+        "/onboarding/zocdoc-step-8.webp",
+        "/onboarding/zocdoc-step-9.webp",
+        "/onboarding/zocdoc-step-10.webp",
+        "/onboarding/zocdoc-step-11.webp",
+        "/onboarding/zocdoc-step-12.webp",
+        "/onboarding/zocdoc-step-13.webp"
+      ]
+    }
+  },
+  "NordVPN": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/nordvpn/onboarding",
+      "images": [
+        "/onboarding/nordvpn-step-0.webp",
+        "/onboarding/nordvpn-step-1.webp",
+        "/onboarding/nordvpn-step-2.webp",
+        "/onboarding/nordvpn-step-3.webp",
+        "/onboarding/nordvpn-step-4.webp",
+        "/onboarding/nordvpn-step-5.webp",
+        "/onboarding/nordvpn-step-6.webp",
+        "/onboarding/nordvpn-step-7.webp",
+        "/onboarding/nordvpn-step-8.webp",
+        "/onboarding/nordvpn-step-9.webp",
+        "/onboarding/nordvpn-step-10.webp",
+        "/onboarding/nordvpn-step-11.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/nordvpn/",
+      "images": [
+        "/paywalls/nordvpn-0.webp"
+      ]
+    }
+  },
+  "Picsart": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/picsart/onboarding",
+      "images": [
+        "/onboarding/picsart-step-0.webp",
+        "/onboarding/picsart-step-1.webp",
+        "/onboarding/picsart-step-2.webp",
+        "/onboarding/picsart-step-3.webp",
+        "/onboarding/picsart-step-4.webp",
+        "/onboarding/picsart-step-5.webp",
+        "/onboarding/picsart-step-6.webp",
+        "/onboarding/picsart-step-7.webp",
+        "/onboarding/picsart-step-8.webp",
+        "/onboarding/picsart-step-9.webp",
+        "/onboarding/picsart-step-10.webp",
+        "/onboarding/picsart-step-11.webp",
+        "/onboarding/picsart-step-12.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/picsart/paywall",
+      "images": [
+        "/paywalls/picsart-0.webp",
+        "/paywalls/picsart-1.webp"
+      ]
+    }
+  },
+  "The Wall Street Journal": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/the-wall-street-journal/onboarding",
+      "images": [
+        "/onboarding/the-wall-street-journal-step-0.webp",
+        "/onboarding/the-wall-street-journal-step-1.webp",
+        "/onboarding/the-wall-street-journal-step-2.webp",
+        "/onboarding/the-wall-street-journal-step-3.webp",
+        "/onboarding/the-wall-street-journal-step-4.webp",
+        "/onboarding/the-wall-street-journal-step-5.webp",
+        "/onboarding/the-wall-street-journal-step-6.webp",
+        "/onboarding/the-wall-street-journal-step-7.webp",
+        "/onboarding/the-wall-street-journal-step-8.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/the-wall-street-journal/",
+      "images": [
+        "/paywalls/the-wall-street-journal-0.webp"
+      ]
+    }
+  },
+  "5 Minute Journal・Daily Diary": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/5-minute-journal/onboarding",
+      "images": [
+        "/onboarding/5-minute-journal-step-0.webp",
+        "/onboarding/5-minute-journal-step-1.webp",
+        "/onboarding/5-minute-journal-step-2.webp",
+        "/onboarding/5-minute-journal-step-3.webp",
+        "/onboarding/5-minute-journal-step-4.webp",
+        "/onboarding/5-minute-journal-step-5.webp",
+        "/onboarding/5-minute-journal-step-6.webp",
+        "/onboarding/5-minute-journal-step-7.webp",
+        "/onboarding/5-minute-journal-step-8.webp",
+        "/onboarding/5-minute-journal-step-9.webp",
+        "/onboarding/5-minute-journal-step-10.webp",
+        "/onboarding/5-minute-journal-step-11.webp",
+        "/onboarding/5-minute-journal-step-12.webp",
+        "/onboarding/5-minute-journal-step-13.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/5-minute-journal/",
+      "images": [
+        "/paywalls/5-minute-journal-0.webp"
+      ]
+    }
+  },
+  "Clue": {
+    "Onboarding": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/clue/onboarding",
+      "images": [
+        "/onboarding/clue-step-0.webp",
+        "/onboarding/clue-step-1.webp",
+        "/onboarding/clue-step-2.webp",
+        "/onboarding/clue-step-3.webp",
+        "/onboarding/clue-step-4.webp",
+        "/onboarding/clue-step-5.webp",
+        "/onboarding/clue-step-6.webp",
+        "/onboarding/clue-step-7.webp",
+        "/onboarding/clue-step-8.webp",
+        "/onboarding/clue-step-9.webp",
+        "/onboarding/clue-step-10.webp",
+        "/onboarding/clue-step-11.webp",
+        "/onboarding/clue-step-12.webp",
+        "/onboarding/clue-step-13.webp",
+        "/onboarding/clue-step-14.webp",
+        "/onboarding/clue-step-15.webp",
+        "/onboarding/clue-step-16.webp",
+        "/onboarding/clue-step-17.webp",
+        "/onboarding/clue-step-18.webp",
+        "/onboarding/clue-step-19.webp",
+        "/onboarding/clue-step-20.webp",
+        "/onboarding/clue-step-21.webp",
+        "/onboarding/clue-step-22.webp",
+        "/onboarding/clue-step-23.webp",
+        "/onboarding/clue-step-24.webp",
+        "/onboarding/clue-step-25.webp",
+        "/onboarding/clue-step-26.webp"
+      ]
+    }
+  },
+  "Wikipedia": {
+    "Onboarding": {
+      "source": "https://www.mediawiki.org/wiki/Wikimedia_Apps/iOS_Suggested_edits_project",
+      "feature": "Image recommendations",
+      "images": [
+        "/onboarding/wiki-1.png",
+        "/onboarding/wiki-2.png",
+        "/onboarding/wiki-3.png",
+        "/onboarding/wiki-4.png"
+      ]
+    }
+  },
+  "Monzo": {
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/monzo/paywall",
+      "images": [
+        "/paywalls/monzo-0.webp",
+        "/paywalls/monzo-1.webp",
+        "/paywalls/monzo-2.webp"
+      ]
+    }
+  },
+  "(Not Boring) Habits": {
+    "Paywalls": {
+      "source": "https://www.vibecodeapp.com/design-library/apps/not-boring-habits/paywall",
+      "images": [
+        "/paywalls/not-boring-habits-0.webp",
+        "/paywalls/not-boring-habits-1.webp",
+        "/paywalls/not-boring-habits-2.webp"
+      ]
+    }
+  },
+  "1 Second Everyday": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/1-second-everyday/",
+      "images": [
+        "/paywalls/1-second-everyday-0.webp"
+      ]
+    }
+  },
+  "Afterlight": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/afterlight/",
+      "images": [
+        "/paywalls/afterlight-0.webp"
+      ]
+    }
+  },
+  "Alarmy": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/alarmy/",
+      "images": [
+        "/paywalls/alarmy-0.webp"
+      ]
+    }
+  },
+  "Beat Maker Pro": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/beat-maker-pro/",
+      "images": [
+        "/paywalls/beat-maker-pro-0.webp"
+      ]
+    }
+  },
+  "Dogo": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/dogo/",
+      "images": [
+        "/paywalls/dogo-0.webp"
+      ]
+    }
+  },
+  "Fishbrain": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/fishbrain/",
+      "images": [
+        "/paywalls/fishbrain-0.webp"
+      ]
+    }
+  },
+  "Flighty": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/flighty/",
+      "images": [
+        "/paywalls/flighty-0.webp"
+      ]
+    }
+  },
+  "Habitify": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/habitify/",
+      "images": [
+        "/paywalls/habitify-0.webp"
+      ]
+    }
+  },
+  "Moshi Kids": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/moshi-kids/",
+      "images": [
+        "/paywalls/moshi-kids-0.webp"
+      ]
+    }
+  },
+  "Night Sky": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/night-sky/",
+      "images": [
+        "/paywalls/night-sky-0.webp"
+      ]
+    }
+  },
+  "Penbook": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/penbook/",
+      "images": [
+        "/paywalls/penbook-0.webp"
+      ]
+    }
+  },
+  "Rootd": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/rootd/",
+      "images": [
+        "/paywalls/rootd-0.webp"
+      ]
+    }
+  },
+  "ShutEye®": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/shuteye/",
+      "images": [
+        "/paywalls/shuteye-0.webp"
+      ]
+    }
+  },
+  "Sky Guide": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/sky-guide/",
+      "images": [
+        "/paywalls/sky-guide-0.webp"
+      ]
+    }
+  },
+  "stoic. journal & mental health": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/stoic-journal-mental-health/",
+      "images": [
+        "/paywalls/stoic-journal-mental-health-0.webp"
+      ]
+    }
+  },
+  "Water tracker Waterllama": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/water-tracker-waterllama/",
+      "images": [
+        "/paywalls/water-tracker-waterllama-0.webp"
+      ]
+    }
+  },
+  "Widgetsmith": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/widgetsmith/",
+      "images": [
+        "/paywalls/widgetsmith-0.webp"
+      ]
+    }
+  },
+  "PolyGit Git Client": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/polygit-git-client/",
+      "images": [
+        "/paywalls/polygit-git-client-0.webp"
+      ]
+    }
+  },
+  "LaunchBuddy: App Planner": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/launchbuddy-indie-developer/",
+      "images": [
+        "/paywalls/launchbuddy-indie-developer-0.webp"
+      ]
+    }
+  },
+  "Clone - Git client advanced": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/clone-git-client-advanced/",
+      "images": [
+        "/paywalls/clone-git-client-advanced-0.webp"
+      ]
+    }
+  },
+  "Code Editor for HTML CSS JS": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/code-editor-for-html-css-js/",
+      "images": [
+        "/paywalls/code-editor-for-html-css-js-0.webp"
+      ]
+    }
+  },
+  "The New Yorker": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/the-new-yorker/",
+      "images": [
+        "/paywalls/the-new-yorker-0.webp"
+      ]
+    }
+  },
+  "The Atlantic Magazine": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/the-atlantic-magazine/",
+      "images": [
+        "/paywalls/the-atlantic-magazine-0.webp"
+      ]
+    }
+  },
+  "TIME Magazine": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/time-magazine/",
+      "images": [
+        "/paywalls/time-magazine-0.webp"
+      ]
+    }
+  },
+  "Chess Royale": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/chess-royale/",
+      "images": [
+        "/paywalls/chess-royale-0.webp"
+      ]
+    }
+  },
+  "BayWatch - Alerts for eBay": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/baywatch-alerts-for-ebay/",
+      "images": [
+        "/paywalls/baywatch-alerts-for-ebay-0.webp"
+      ]
+    }
+  },
+  "OfferUp Buy & Sell Marketplace": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/offerup-buy-sell-letgo/",
+      "images": [
+        "/paywalls/offerup-buy-sell-letgo-0.webp"
+      ]
+    }
+  },
+  "D4D Shopping Offers & Coupons": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/d4d-shopping-deals-offers/",
+      "images": [
+        "/paywalls/d4d-shopping-deals-offers-0.webp"
+      ]
+    }
+  },
+  "Adobe Fresco: Draw & Paint App": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/adobe-fresco/",
+      "images": [
+        "/paywalls/adobe-fresco-0.webp"
+      ]
+    }
+  },
+  "Adobe Express: Create Anything": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/adobe-express-ai-photo-video/",
+      "images": [
+        "/paywalls/adobe-express-ai-photo-video-0.webp"
+      ]
+    }
+  },
+  "AI Logo Maker: Graphic Design": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/ai-logo-maker-graphic-design/",
+      "images": [
+        "/paywalls/ai-logo-maker-graphic-design-0.webp"
+      ]
+    }
+  },
+  "3D modeling: Design my model": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/3d-modeling-design-my-model/",
+      "images": [
+        "/paywalls/3d-modeling-design-my-model-0.webp"
+      ]
+    }
+  },
+  "Anatomy Learning - 3D Atlas": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/anatomy-learning/",
+      "images": [
+        "/paywalls/anatomy-learning-0.webp"
+      ]
+    }
+  },
+  "AMBOSS Medical Knowledge": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/amboss-medical-knowledge/",
+      "images": [
+        "/paywalls/amboss-medical-knowledge-0.webp"
+      ]
+    }
+  },
+  "Complete Anatomy for iPhone": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/complete-anatomy/",
+      "images": [
+        "/paywalls/complete-anatomy-0.webp"
+      ]
+    }
+  },
+  "Anatomy 3D Atlas": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/anatomy-3d-atlas/",
+      "images": [
+        "/paywalls/anatomy-3d-atlas-0.webp"
+      ]
+    }
+  },
+  "Full Code Medical Simulation": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/full-code-medical-simulation/",
+      "images": [
+        "/paywalls/full-code-medical-simulation-0.webp"
+      ]
+    }
+  },
+  "America's Test Kitchen": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/americas-test-kitchen/",
+      "images": [
+        "/paywalls/americas-test-kitchen-0.webp"
+      ]
+    }
+  },
+  "BigOven Recipes & Meal Planner": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/bigoven-recipes-meal-planner/",
+      "images": [
+        "/paywalls/bigoven-recipes-meal-planner-0.webp"
+      ]
+    }
+  },
+  "Recipe Keeper: CookBook": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/cookbook-recipe-manager/",
+      "images": [
+        "/paywalls/cookbook-recipe-manager-0.webp"
+      ]
+    }
+  },
+  "Cookpad: Recipe & Meal Planner": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/cookpad-find-share-recipes/",
+      "images": [
+        "/paywalls/cookpad-find-share-recipes-0.webp"
+      ]
+    }
+  },
+  "Spoke Route Planner": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/circuit-route-planner/",
+      "images": [
+        "/paywalls/circuit-route-planner-0.webp"
+      ]
+    }
+  },
+  "CoPilot GPS Navigation": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/copilot-gps-navigation/",
+      "images": [
+        "/paywalls/copilot-gps-navigation-0.webp"
+      ]
+    }
+  },
+  "Argo Navigation: Boat GPS, Map": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/argo-boating-navigation/",
+      "images": [
+        "/paywalls/argo-boating-navigation-0.webp"
+      ]
+    }
+  },
+  "Beans - Maps for Apartments": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/beans-maps-for-apartments/",
+      "images": [
+        "/paywalls/beans-maps-for-apartments-0.webp"
+      ]
+    }
+  },
+  "Book Tracker: Bookshelf & TBR": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/book-tracker-reading-list/",
+      "images": [
+        "/paywalls/book-tracker-reading-list-0.webp"
+      ]
+    }
+  },
+  "Bookclubs: Book Club & Reading": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/bookclubs-book-club-organizer/",
+      "images": [
+        "/paywalls/bookclubs-book-club-organizer-0.webp"
+      ]
+    }
+  },
+  "Buddy: Budget Planner App": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/buddy-budget-planner-app/",
+      "images": [
+        "/paywalls/buddy-budget-planner-app-0.webp"
+      ]
+    }
+  },
+  "Daily Budget Original": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/daily-budget-original/",
+      "images": [
+        "/paywalls/daily-budget-original-0.webp"
+      ]
+    }
+  },
+  "Goodbudget Budget Planner": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/goodbudget-budget-planner/",
+      "images": [
+        "/paywalls/goodbudget-budget-planner-0.webp"
+      ]
+    }
+  },
+  "Acrobat Reader: PDF Editor": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/adobe-acrobat-reader-edit-pdf/",
+      "images": [
+        "/paywalls/adobe-acrobat-reader-edit-pdf-0.webp"
+      ]
+    }
+  },
+  "Adobe Scan: PDF & Doc Scanner": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/adobe-scan/",
+      "images": [
+        "/paywalls/adobe-scan-0.webp"
+      ]
+    }
+  },
+  "Amazon Music: Songs & Podcasts": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/amazon-music/",
+      "images": [
+        "/paywalls/amazon-music-0.webp"
+      ]
+    }
+  },
+  "BBC Sky at Night Magazine": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/bbc-sky-at-night-magazine/",
+      "images": [
+        "/paywalls/bbc-sky-at-night-magazine-0.webp"
+      ]
+    }
+  },
+  "Magzter: Magazines, Newspapers": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/magzter-magazines-newspapers/",
+      "images": [
+        "/paywalls/magzter-magazines-newspapers-0.webp"
+      ]
+    }
+  },
+  "Retro Gamer Official Magazine": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/retro-gamer-official-magazine/",
+      "images": [
+        "/paywalls/retro-gamer-official-magazine-0.webp"
+      ]
+    }
+  },
+  "Linux Magazine": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/linux-magazine/",
+      "images": [
+        "/paywalls/linux-magazine-0.webp"
+      ]
+    }
+  },
+  "The Week US: Daily Analysis": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/the-week-magazine-us/",
+      "images": [
+        "/paywalls/the-week-magazine-us-0.webp"
+      ]
+    }
+  },
+  "ZINIO - Magazine Newsstand": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/zinio-magazine-newsstand/",
+      "images": [
+        "/paywalls/zinio-magazine-newsstand-0.webp"
+      ]
+    }
+  },
+  "Crossword Daily: Word Puzzle": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/crossword-daily-word-puzzle/",
+      "images": [
+        "/paywalls/crossword-daily-word-puzzle-0.webp"
+      ]
+    }
+  },
+  "Crossword+": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/crossword/",
+      "images": [
+        "/paywalls/crossword-0.webp"
+      ]
+    }
+  },
+  "Hello Weather": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/hello-weather/",
+      "images": [
+        "/paywalls/hello-weather-0.webp"
+      ]
+    }
+  },
+  "AccuWeather: Weather Forecast": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/accuweather/",
+      "images": [
+        "/paywalls/accuweather-0.webp"
+      ]
+    }
+  },
+  "CuteWeather: weather widget": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/cuteweather/",
+      "images": [
+        "/paywalls/cuteweather-0.webp"
+      ]
+    }
+  },
+  "MyRadar Accurate Weather Radar": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/myradar-weather-radar/",
+      "images": [
+        "/paywalls/myradar-weather-radar-0.webp"
+      ]
+    }
+  },
+  "Proton VPN: Fast & Secure": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/proton-vpn-fast-secure/",
+      "images": [
+        "/paywalls/proton-vpn-fast-secure-0.webp"
+      ]
+    }
+  },
+  "CyberGhost: Safe & Private VPN": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/cyberghost-vpn-safe-wifi/",
+      "images": [
+        "/paywalls/cyberghost-vpn-safe-wifi-0.webp"
+      ]
+    }
+  },
+  "Copilot": {
+    "Paywalls": {
+      "source": "https://adapty.io/paywall-library/copilot-track-budget-money/",
+      "images": [
+        "/paywalls/copilot-track-budget-money-0.webp"
       ]
     }
   }

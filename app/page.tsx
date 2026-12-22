@@ -22,17 +22,18 @@ import {
   X,
   Clock3,
   CodeXml,
-  Play,
 } from "lucide-react";
 import {
   views,
   keyFor,
   variants,
   names,
-  posts,
+  storePosts,
+  postKinds,
   colors,
   command,
   media,
+  capture,
   type App,
   type Folder,
   type View,
@@ -40,7 +41,7 @@ import {
 import { handleGalleryClick, playCopySound, playPop } from "./sounds";
 import { useLibrary } from "./use-library";
 import { CategoryIcon } from "./category-icon";
-import { Art, Card, CopyGlyph, Detail, Preview } from "./gallery";
+import { Art, Card, CopyGlyph, Detail } from "./gallery";
 
 const initial: Folder = { id: "saved", name: "Saved", color: 0, items: [] };
 
@@ -157,6 +158,21 @@ function Inbox({
   );
 }
 
+// Give each category a turn before showing its next app.
+function mixCategories(rows: App[]) {
+  const groups = new Map<string, App[]>();
+  for (const app of rows) {
+    const group = groups.get(app.category);
+    if (group) group.push(app);
+    else groups.set(app.category, [app]);
+  }
+  const mixed: App[] = [];
+  for (let i = 0; mixed.length < rows.length; i++) {
+    for (const group of groups.values()) if (group[i]) mixed.push(group[i]);
+  }
+  return mixed;
+}
+
 export default function Home() {
   const { apps, error } = useLibrary();
   const categories = [
@@ -171,7 +187,7 @@ export default function Home() {
   const [category, setCategory] = useState(categories[0]);
   const [view, setView] = useState<View>("Screenshots");
   const [kind, setKind] = useState("All");
-  const [variant, setVariant] = useState(variants[0]);
+  const [preferredVariant, setVariant] = useState(variants[0]);
   const [filterApps, setFilterApps] = useState("");
   const [autoplay, setAutoplay] = useState(false);
   const [online, setOnline] = useState(true);
@@ -213,17 +229,48 @@ export default function Home() {
       .join(" ")
       .toLowerCase()
       .includes(normalized);
-  const available = apps.filter(
+  const matches = apps.filter(
     (a) =>
       match(a) &&
-      (folder
-        ? folder.items.includes(a.name)
-        : a.platform === platform &&
-          (category === categories[0] || category === a.category)),
+      (folder ? folder.items.includes(a.name) : a.platform === platform),
   );
-  const list = available.filter((a) => media(a, mode, variant).length);
+  const available = matches.filter(
+    (a) => folder || category === categories[0] || category === a.category,
+  );
+  const categoryCounts = new Map<string, number>();
+  const duoCounts =
+    mode === "iPhone Duo"
+      ? variants.map(
+          (key) => available.filter((a) => media(a, mode, key).length).length,
+        )
+      : [];
+  const variant =
+    mode === "iPhone Duo" && !duoCounts[variants.indexOf(preferredVariant)]
+      ? (variants.find((_, i) => duoCounts[i]) ?? preferredVariant)
+      : preferredVariant;
+  const visibleApps = matches.filter((a) => media(a, mode, variant).length);
+  for (const a of visibleApps) {
+    categoryCounts.set(a.category, (categoryCounts.get(a.category) ?? 0) + 1);
+  }
+  categoryCounts.set(categories[0], visibleApps.length);
+  const filtered =
+    folder || category === categories[0]
+      ? visibleApps
+      : visibleApps.filter((a) => category === a.category);
+  const list =
+    (mode === "Onboarding" ||
+      mode === "Paywalls" ||
+      mode === "Headers" ||
+      mode === "iPhone Duo") &&
+    sort === "Hot Picks"
+      ? mixCategories(filtered)
+      : filtered;
   if (sort === "Latest" && gallery)
     list.sort((a, b) => b.updated.localeCompare(a.updated));
+  const hasStoreScreens = (mode === "Headers" || mode === "iPhone Duo")
+    ? list.length > 0
+    : list.some((row) => capture(row,mode)?.source);
+  const posts = storePosts(apps);
   const feed = posts.filter(
     (p) =>
       (kind === "All" || p.kind === kind) &&
@@ -442,7 +489,9 @@ export default function Home() {
   }
   function selectView(v: View) {
     setGridSize(36);
-    filters(v, category);
+    const keepCategory =
+      v === "Inspiration" || available.some((a) => media(a, v).length);
+    filters(v, keepCategory ? category : categories[0]);
     setKind("All");
   }
   const foldersMenu = (
@@ -600,10 +649,10 @@ export default function Home() {
           {inspiration ? (
             <details open>
               <summary>
-                Post type
+                Design type
                 <ChevronDown size={15} />
               </summary>
-              {["All", "Shipped", "Code", "Concept"].map((k) => (
+              {postKinds.map((k) => (
                 <button
                   key={k}
                   aria-pressed={k === kind}
@@ -623,13 +672,7 @@ export default function Home() {
                 <ChevronDown size={15} />
               </summary>
               {categories
-                .filter(
-                  (c, i) =>
-                    !i ||
-                    apps.some(
-                      (a) => a.platform === platform && a.category === c,
-                    ),
-                )
+                .filter((c, i) => !i || categoryCounts.has(c))
                 .map((c) => (
                   <button
                     key={c}
@@ -638,6 +681,12 @@ export default function Home() {
                   >
                     <CategoryIcon name={c} />
                     {c}
+                    <span
+                      aria-hidden="true"
+                      className="ml-auto text-xs tabular-nums"
+                    >
+                      {categoryCounts.get(c)}
+                    </span>
                   </button>
                 ))}
             </details>
@@ -1003,18 +1052,18 @@ export default function Home() {
                   )
                 ) : mode === "iPhone Duo" ? (
                   <div className="flex flex-wrap gap-2">
-                    {variants.map((t) => (
+                    {variants.map((t, i) => (
                       <button
                         key={t}
                         className="chip capitalize"
                         aria-pressed={variant === t}
-                        onClick={() => setVariant(t)}
+                        disabled={!duoCounts[i]}
+                        onClick={() => {
+                          setGridSize(36);
+                          setVariant(t);
+                        }}
                       >
-                        {t.replace("-", " ")} ·{" "}
-                        {
-                          available.filter((a) => media(a, mode, t).length)
-                            .length
-                        }
+                        {t.replace("-", " ")} · {duoCounts[i]}
                       </button>
                     ))}
                   </div>
@@ -1024,7 +1073,7 @@ export default function Home() {
                   </button>
                 ) : inspiration ? (
                   <div className="flex gap-1 flex-wrap">
-                    {["All", "Shipped", "Code", "Concept"].map((k) => (
+                    {postKinds.map((k) => (
                       <button
                         key={k}
                         className="chip"
@@ -1054,41 +1103,14 @@ export default function Home() {
                 mode,
               ) && (
                 <p className="text-sm mb-4">
-                  {mode === "Onboarding" || mode === "Paywalls" ? (
-                    <>
-                      {" "}
-                      {list.reduce(
-                        (total, a) => total + media(a, mode, variant).length,
-                        0,
-                      )}{" "}
-                      screens across {list.length}{" "}
-                      {list.length === 1 ? "app" : "apps"} ·{" "}
-                      <a
-                        className="underline"
-                        href={
-                          "https://www.before.click/?view=" + mode.toLowerCase()
-                        }
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        via before.click
-                      </a>
-                    </>
-                  ) : (
-                    <a
-                      className="underline"
-                      href={
-                        "https://www.before.click/?view=" +
-                        (mode === "Headers" ? "headers" : "duo")
-                      }
-                      target="_blank"
-                      rel="noreferrer"
-                    >
-                      {mode === "Headers"
-                        ? "Header archive · before.click & Petal Studio"
-                        : "App Store previews via before.click"}
-                    </a>
-                  )}
+                  {" "}
+                  {list.reduce(
+                    (total, a) => total + media(a, mode, variant).length,
+                    0,
+                  )}{" "}
+                  {mode === "Headers" ? "headers" : "screens"} across{" "}
+                  {list.length} {list.length === 1 ? "app" : "apps"}
+                  {hasStoreScreens && <> · <a className="underline" href="https://apps.apple.com/" target="_blank" rel="noreferrer">App Store</a></>}
                 </p>
               )}
               {inspiration ? (
@@ -1102,21 +1124,7 @@ export default function Home() {
                       }}
                     >
                       <div className="postArt">
-                        {p.video ? (
-                          <>
-                            <Preview
-                              poster={p.poster}
-                              src={
-                                "preview" in p && typeof p.preview === "string"
-                                  ? p.preview
-                                  : p.src
-                              }
-                            />
-                            <Play className="tag" />
-                          </>
-                        ) : (
-                          <Art src={p.src} alt={p.handle} />
-                        )}
+                        <Art src={p.src} alt={p.handle} />
                       </div>
                       <div className="flex gap-2 text-left items-center mt-3 text-sm">
                         <Image
@@ -1227,28 +1235,7 @@ export default function Home() {
             ) : panel === "Post" && post ? (
               <div className="postLayout">
                 <div className="postArt" key={post.src}>
-                  {post.video ? (
-                    <video
-                      controls
-                      autoPlay={autoplay}
-                      muted
-                      loop
-                      playsInline
-                      src={post.src}
-                      onError={(e) => {
-                        const video = e.currentTarget;
-                        if (
-                          "preview" in post &&
-                          typeof post.preview === "string" &&
-                          video.getAttribute("src") !== post.preview
-                        )
-                          video.src = post.preview;
-                      }}
-                      poster={post.poster}
-                    />
-                  ) : (
-                    <Art src={post.src} alt={post.handle} />
-                  )}
+                  <Art src={post.src} alt={post.handle} />
                 </div>
                 <div className="flex flex-col gap-5 justify-center">
                   <small>
@@ -1262,7 +1249,7 @@ export default function Home() {
                     rel="noreferrer"
                     href={post.link}
                   >
-                    View original ↗
+                    View on App Store ↗
                   </a>
                   <div className="flex items-center gap-4">
                     <button

@@ -1,5 +1,5 @@
 import designs from "./designs.json";
-import inspiration from "./posts.json";
+
 import apps from "./apps.json";
 import captures from "./captures.json";
 import {
@@ -29,20 +29,12 @@ export const views = {
 };
 export type View = keyof typeof views;
 export const names = Object.keys(views) as View[];
-const inspirationApps = [
-  "Headspace",
-  "Flighty",
-  "Craft",
-  "Spotify",
-  "Things 3",
-  "Medito",
-];
-type Capture = { source: string; images: string[] };
+type Capture = { source: string; images: string[]; feature?: string };
 const library: Record<
   string,
   Partial<Record<"Onboarding" | "Paywalls", Capture>>
 > = captures;
-export function capture(a: App, view: View) {
+export function capture(a: App, view: View): Capture | undefined {
   if (view === "Onboarding" || view === "Paywalls")
     return a.uploads?.[view]
       ? { source: "", images: a.uploads[view] }
@@ -73,37 +65,20 @@ export function media(a: App, v: View, variant?: string): string[] {
   }
   return a.images.slice(1);
 }
-const originals = inspirationApps.map((name, i) => {
-  const app = apps.find((a) => a.name === name)!;
-  const kind = ["Code", "Shipped", "Concept", "Shipped", "Concept", "Concept"][
-    i
-  ];
-  const video = i === 0;
-  return {
-    link: app.store,
-    handle: app.name,
-    avatar: kind === "Shipped" ? app.images[0] : "/petal.svg",
-    date: kind === "Shipped" ? app.updated : "2026-12-21",
-    poster: video ? "/apps/study-0-0.png" : "",
-    kind,
-    video,
-    creator: kind === "Shipped" ? app.developer : "Petal Studio",
-    src: video
-      ? "/apps/motion.mp4"
-      : kind === "Shipped"
-        ? app.images[2]
-        : `/apps/study-${i}-${i === 4 ? 3 : 1}.png`,
-    caption: [
-      "A rotating bloom marks the start of a meditation session. A motion study made with procedural SVG.",
-      "Flight tracking, set against a night sky. A bright route line draws the eye to the destination.",
-      "A workspace picker that leads with what you want to write.",
-      "Album artwork takes the lead above an understated player.",
-      "A two-plan subscription study with the annual option selected.",
-      "A simple daily practice starts with a choice of session length.",
-    ][i],
-  };
-});
-export const posts = [...inspiration, ...originals];
+export const postKinds = ["All", "Screenshots", "Headers", "iPhone Duo"] as const;
+export function storePosts(rows: App[]) {
+  return rows.flatMap((app) => {
+    if (!app.store) return [];
+    const kind = media(app, "Headers").length ? "Headers" :
+      media(app, "iPhone Duo").length ? "iPhone Duo" : "Screenshots";
+    const src = media(app, kind)[0];
+    if (!src) return [];
+    return [{
+      link: app.store, handle: app.name, avatar: app.images[0], date: app.updated,
+      kind, creator: app.name, src, caption: [app.category, app.developer].filter(Boolean).join(" · "),
+    }];
+  });
+}
 export type Folder = {
   id: string;
   name: string;
