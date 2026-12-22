@@ -237,11 +237,7 @@ export function Art({ src, alt = "" }: { src: string; alt?: string }) {
 }
 function headerVideo(app: App) {
   const url = design(app)?.video;
-  return typeof url === "string"
-    ? url
-    : app.name === "Headspace"
-      ? "/apps/motion.mp4"
-      : "";
+  return typeof url === "string" ? url : "";
 }
 export function Card({
   notify,
@@ -328,7 +324,7 @@ export function Card({
               {view === "Onboarding" && (
                 <>
                   {" "}
-                  · {images.length} screens
+                  · {images.length} {images.length === 1 ? "screen" : "screens"}
                   {capture(app, view)?.feature && " · App Store preview"}
                 </>
               )}
@@ -408,10 +404,10 @@ export function Detail({
       <div className="flex items-center gap-4">
         <Image
           unoptimized
-          className="rounded-2xl"
+          className="size-16 md:size-20 shrink-0 rounded-2xl"
           src={app.images[0]}
-          width={64}
-          height={64}
+          width={80}
+          height={80}
           alt=""
         />
         <div>
@@ -463,9 +459,7 @@ export function Detail({
             <ArrowUpRight size={14} />
           </a>
         ) : (
-          <span className="credit">
-            Screens · Uploaded
-          </span>
+          <span className="credit">Screens · Uploaded</span>
         )}
       </div>
       <div className="flex gap-2 flex-wrap items-center mt-8 mb-4">
@@ -563,7 +557,24 @@ export function Detail({
           <div
             key={tab + active}
             ref={strip}
-            className="strip flex overflow-x-auto gap-3 pb-4 snap-x"
+            className="strip flex overflow-x-auto snap-x"
+            role="region"
+            aria-label={app.name + " screenshots"}
+            tabIndex={0}
+            onKeyDown={(event) => {
+              if (event.key !== "ArrowRight" && event.key !== "ArrowLeft")
+                return;
+              event.preventDefault();
+              jump(
+                Math.max(
+                  0,
+                  Math.min(
+                    images.length - 1,
+                    index + (event.key === "ArrowRight" ? 1 : -1),
+                  ),
+                ),
+              );
+            }}
           >
             {images.map((src, i) => (
               <div key={src} className="shrink-0 relative snap-start">

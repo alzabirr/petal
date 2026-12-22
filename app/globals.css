@@ -709,11 +709,45 @@ aside {
 .dot[aria-pressed="true"] {
   background: var(--ink);
 }
+.explorerList button {
+  padding: 7px 10px;
+  gap: 11px;
+  font-size: 15px;
+  border-radius: 12px;
+}
+.explorerList button span {
+  opacity: 1;
+}
+.detail .strip {
+  gap: clamp(12px, 1.3vw, 22px);
+  margin-bottom: 16px;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+}
+.detail .strip::-webkit-scrollbar {
+  display: none;
+}
+@media (min-width: 1101px) {
+  .workspace:has(.detail) {
+    grid-template-columns: clamp(240px, 19vw, 292px) minmax(0, 1fr);
+  }
+}
 .pick img {
   width: auto;
-  height: min(50vh, 520px);
+  height: min(76dvh, 760px);
   max-width: 78vw;
   object-fit: contain;
+}
+.strip .pick {
+  border-radius: 0;
+}
+.strip > :first-child .pick {
+  border-start-start-radius: 24px;
+  border-end-start-radius: 24px;
+}
+.strip > :last-child .pick {
+  border-start-end-radius: 24px;
+  border-end-end-radius: 24px;
 }
 .pick {
   position: relative;

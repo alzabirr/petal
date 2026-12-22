@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Image from "next/image";
 import { SunMoonThemeToggle } from "@/components/ui/sun-moon-theme-toggle";
 import {
@@ -189,7 +189,6 @@ export default function Home() {
   const [kind, setKind] = useState("All");
   const [preferredVariant, setVariant] = useState(variants[0]);
   const [filterApps, setFilterApps] = useState("");
-  const [autoplay, setAutoplay] = useState(false);
   const [online, setOnline] = useState(true);
   const [folders, setFolders] = useState<Folder[]>([initial]);
   const [panel, setPanel] = useState<Panel | null>(null);
@@ -267,10 +266,11 @@ export default function Home() {
       : filtered;
   if (sort === "Latest" && gallery)
     list.sort((a, b) => b.updated.localeCompare(a.updated));
-  const hasStoreScreens = (mode === "Headers" || mode === "iPhone Duo")
-    ? list.length > 0
-    : list.some((row) => capture(row,mode)?.source);
-  const posts = storePosts(apps);
+  const hasStoreScreens =
+    mode === "Headers" || mode === "iPhone Duo"
+      ? list.length > 0
+      : list.some((row) => capture(row, mode)?.source);
+  const posts = useMemo(() => storePosts(apps), [apps]);
   const feed = posts.filter(
     (p) =>
       (kind === "All" || p.kind === kind) &&
@@ -381,9 +381,6 @@ export default function Home() {
     const frame = requestAnimationFrame(() => {
       change();
       network();
-      setAutoplay(
-        !window.matchMedia("(prefers-reduced-motion: reduce)").matches,
-      );
       try {
         const data = JSON.parse(
           localStorage.getItem("petal.folders") || "null",
@@ -529,7 +526,7 @@ export default function Home() {
     </details>
   );
   const sidebar = (
-    <div className="sidebar">
+    <div className={app ? "sidebar explorerList" : "sidebar"}>
       {app ? (
         <>
           <h2>Applications</h2>
@@ -553,13 +550,15 @@ export default function Home() {
               >
                 <Image
                   unoptimized
-                  width={24}
-                  height={24}
-                  className="rounded-md"
+                  width={32}
+                  height={32}
+                  className="size-8 rounded-lg shrink-0"
                   alt=""
                   src={a.images[0]}
                 />
-                {a.name}
+                <span className="truncate" title={a.name}>
+                  {a.name}
+                </span>
               </button>
             ))}
         </>
@@ -1110,7 +1109,26 @@ export default function Home() {
                   )}{" "}
                   {mode === "Headers" ? "headers" : "screens"} across{" "}
                   {list.length} {list.length === 1 ? "app" : "apps"}
-                  {hasStoreScreens && <> · <a className="underline" href="https://apps.apple.com/" target="_blank" rel="noreferrer">App Store</a></>}
+                  {mode === "Paywalls" &&
+                    hasStoreScreens &&
+                    " · Subscription & upgrade previews"}
+                  {mode === "Onboarding" &&
+                    hasStoreScreens &&
+                    " · Welcome & setup previews"}
+                  {hasStoreScreens && (
+                    <>
+                      {" "}
+                      ·{" "}
+                      <a
+                        className="underline"
+                        href="https://apps.apple.com/"
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        App Store
+                      </a>
+                    </>
+                  )}
                 </p>
               )}
               {inspiration ? (

@@ -65,18 +65,34 @@ export function media(a: App, v: View, variant?: string): string[] {
   }
   return a.images.slice(1);
 }
-export const postKinds = ["All", "Screenshots", "Headers", "iPhone Duo"] as const;
+export const postKinds = [
+  "All",
+  "Screenshots",
+  "Headers",
+  "iPhone Duo",
+] as const;
 export function storePosts(rows: App[]) {
   return rows.flatMap((app) => {
     if (!app.store) return [];
-    const kind = media(app, "Headers").length ? "Headers" :
-      media(app, "iPhone Duo").length ? "iPhone Duo" : "Screenshots";
+    const kind = media(app, "Headers").length
+      ? "Headers"
+      : media(app, "iPhone Duo").length
+        ? "iPhone Duo"
+        : "Screenshots";
     const src = media(app, kind)[0];
     if (!src) return [];
-    return [{
-      link: app.store, handle: app.name, avatar: app.images[0], date: app.updated,
-      kind, creator: app.name, src, caption: [app.category, app.developer].filter(Boolean).join(" · "),
-    }];
+    return [
+      {
+        link: app.store,
+        handle: app.name,
+        avatar: app.images[0],
+        date: app.updated,
+        kind,
+        creator: app.name,
+        src,
+        caption: [app.category, app.developer].filter(Boolean).join(" · "),
+      },
+    ];
   });
 }
 export type Folder = {

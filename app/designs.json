@@ -1,92 +1,171 @@
 {
-  "my mind": {
-    "header": "/showcase/mymind.webp"
-  },
-  "Afterlight": {
-    "header": "/showcase/afterlight.webp"
-  },
-  "1 good thing": {
-    "header": "/showcase/1goodthing.webp",
-    "video": "/showcase/1goodthing-preview.mp4"
-  },
-  "Sofa Time": {
-    "header": "/showcase/sofatime.webp"
-  },
-  "Must Read": {
-    "header": "/showcase/mustread.webp",
-    "unfolded-landscape": [
-      "/showcase/mustread-unfolded-landscape0.jpg",
-      "/showcase/mustread-unfolded-landscape1.jpg",
-      "/showcase/mustread-unfolded-landscape2.jpg",
-      "/showcase/mustread-unfolded-landscape3.jpg",
-      "/showcase/mustread-unfolded-landscape4.jpg",
-      "/showcase/mustread-unfolded-landscape5.jpg",
-      "/showcase/mustread-unfolded-landscape6.jpg",
-      "/showcase/mustread-unfolded-landscape7.jpg",
-      "/showcase/mustread-unfolded-landscape8.jpg",
-      "/showcase/mustread-unfolded-landscape9.jpg"
+  "Flighty": {
+    "header": "/headers/1358823008.webp",
+    "unfolded-portrait": [
+      "/store/1358823008-unfolded-portrait-0.webp",
+      "/store/1358823008-unfolded-portrait-1.webp"
     ],
-    "video": "/showcase/mustread-preview.mp4"
+    "unfolded-landscape": [
+      "/store/1358823008-unfolded-landscape-0.webp"
+    ]
+  },
+  "Craft": {
+    "unfolded-landscape": [
+      "/store/1487937127-unfolded-landscape-0.webp",
+      "/store/1487937127-unfolded-landscape-1.webp",
+      "/store/1487937127-unfolded-landscape-2.webp",
+      "/store/1487937127-unfolded-landscape-3.webp"
+    ]
+  },
+  "Spotify": {
+    "folded-portrait": [
+      "/duo/324684580-folded-portrait-0.webp",
+      "/duo/324684580-folded-portrait-1.webp"
+    ]
+  },
+  "Things 3": {
+    "header": "/store/904237743-header.webp",
+    "unfolded-landscape": [
+      "/store/904237743-unfolded-landscape-0.webp"
+    ],
+    "unfolded-portrait": [
+      "/store/904237743-unfolded-portrait-0.webp",
+      "/store/904237743-unfolded-portrait-1.webp"
+    ]
+  },
+  "Goodnotes": {
+    "header": "/headers/1444383602.webp"
+  },
+  "Hopper": {
+    "header": "/headers/904052407.webp"
+  },
+  "ChatGPT": {
+    "folded-portrait": [
+      "/store/6448311069-folded-portrait-0.webp",
+      "/store/6448311069-folded-portrait-1.webp"
+    ]
+  },
+  "CapCut": {
+    "header": "/headers/1500855883.webp"
+  },
+  "grug": {
+    "header": "/store/6751649802-header.webp"
+  },
+  "Locket": {
+    "header": "/headers/1600525061.webp"
+  },
+  "Duolingo": {
+    "header": "/headers/570060128.webp"
+  },
+  "Instagram": {
+    "header": "/headers/389801252.webp",
+    "folded-landscape": [
+      "/duo/389801252-folded-landscape-0.webp",
+      "/duo/389801252-folded-landscape-1.webp"
+    ]
+  },
+  "YouTube": {
+    "folded-portrait": [
+      "/duo/544007664-folded-portrait-0.webp",
+      "/duo/544007664-folded-portrait-1.webp"
+    ]
+  },
+  "WhatsApp": {
+    "header": "/headers/310633997.webp"
+  },
+  "Paste": {
+    "header": "/headers/967805235.webp"
+  },
+  "(Not Boring) Weather": {
+    "unfolded-landscape": [
+      "/store/1531063436-unfolded-landscape-0.webp",
+      "/store/1531063436-unfolded-landscape-1.webp"
+    ],
+    "folded-portrait": [
+      "/store/1531063436-folded-portrait-0.webp",
+      "/store/1531063436-folded-portrait-1.webp"
+    ]
   },
   "Finalist": {
-    "header": "/showcase/finalist.webp",
-    "folded-portrait": [
-      "/showcase/finalist-folded-portrait0.jpg",
-      "/showcase/finalist-folded-portrait1.jpg",
-      "/showcase/finalist-folded-portrait2.jpg",
-      "/showcase/finalist-folded-portrait3.jpg",
-      "/showcase/finalist-folded-portrait4.jpg",
-      "/showcase/finalist-folded-portrait5.jpg"
+    "unfolded-landscape": [
+      "/store/6447014685-unfolded-landscape-0.webp",
+      "/store/6447014685-unfolded-landscape-1.webp",
+      "/store/6447014685-unfolded-landscape-2.webp",
+      "/store/6447014685-unfolded-landscape-3.webp"
+    ]
+  },
+  "Suno": {
+    "unfolded-portrait": [
+      "/duo/6480136315-unfolded-portrait-0.webp"
     ],
     "unfolded-landscape": [
-      "/showcase/finalist-unfolded-landscape0.jpg",
-      "/showcase/finalist-unfolded-landscape1.jpg",
-      "/showcase/finalist-unfolded-landscape2.jpg",
-      "/showcase/finalist-unfolded-landscape3.jpg"
+      "/duo/6480136315-unfolded-landscape-0.webp",
+      "/duo/6480136315-unfolded-landscape-1.webp"
     ],
-    "video": "/showcase/finalist-preview.mp4"
+    "folded-portrait": [
+      "/duo/6480136315-folded-portrait-0.webp",
+      "/duo/6480136315-folded-portrait-1.webp"
+    ]
   },
-  "RONDO": {
-    "header": "/showcase/rondo.webp",
-    "video": "/showcase/rondo-preview.mp4"
+  "Must Read": {
+    "unfolded-landscape": [
+      "/store/930967257-unfolded-landscape-0.webp",
+      "/store/930967257-unfolded-landscape-1.webp",
+      "/store/930967257-unfolded-landscape-2.webp",
+      "/store/930967257-unfolded-landscape-3.webp"
+    ]
   },
-  "Bevel": {
-    "header": "/showcase/bevel.webp",
-    "video": "/showcase/bevel-preview.mp4"
+  "Hearing Buddy": {
+    "unfolded-landscape": [
+      "/store/6747363502-unfolded-landscape-0.webp",
+      "/store/6747363502-unfolded-landscape-1.webp",
+      "/store/6747363502-unfolded-landscape-2.webp"
+    ],
+    "folded-portrait": [
+      "/store/6747363502-folded-portrait-0.webp",
+      "/store/6747363502-folded-portrait-1.webp"
+    ]
   },
-  "DuoDisc": {
-    "header": "/showcase/duodisc.webp"
+  "chilli": {
+    "header": "/headers/1645549437.webp"
   },
-  "Habit Tracker": {
-    "header": "/showcase/habittracker2.webp",
-    "video": "/showcase/habittracker2-preview.mp4"
+  "Moonlitt": {
+    "header": "/store/6444718902-header.webp",
+    "unfolded-landscape": [
+      "/store/6444718902-unfolded-landscape-0.webp",
+      "/store/6444718902-unfolded-landscape-1.webp",
+      "/store/6444718902-unfolded-landscape-2.webp",
+      "/store/6444718902-unfolded-landscape-3.webp"
+    ],
+    "unfolded-portrait": [
+      "/store/6444718902-unfolded-portrait-0.webp",
+      "/store/6444718902-unfolded-portrait-1.webp",
+      "/store/6444718902-unfolded-portrait-2.webp"
+    ]
   },
-  "Placify": {
-    "header": "/showcase/placify.webp",
-    "video": "/showcase/placify-preview.mp4"
+  "Tiimo": {
+    "header": "/headers/1480220328.webp"
   },
-  "Optimal Trainer": {
-    "header": "/showcase/optimaltrainer.webp"
+  "Comet": {
+    "header": "/headers/6748622471.webp"
   },
-  "Runmo": {
-    "header": "/showcase/runmo.webp"
+  "Denim": {
+    "header": "/store/1532250420-header.webp"
   },
-  "Armilla": {
-    "header": "/showcase/armilla.webp"
+  "Slopes": {
+    "header": "/headers/643351983.webp",
+    "folded-portrait": [
+      "/store/643351983-folded-portrait-0.webp",
+      "/store/643351983-folded-portrait-1.webp"
+    ]
   },
-  "BandLab": {
-    "header": "/showcase/bandlab.webp"
+  "Endel": {
+    "header": "/headers/1346247457.webp"
   },
-  "Oscar Stories for Children": {
-    "header": "/showcase/oscarstories.webp"
-  },
-  "Raylie": {
-    "header": "/showcase/raylie.webp"
+  "Dogo": {
+    "header": "/headers/1153294767.webp"
   },
   "MoneyCoach AI Budget Planner": {
-    "header": "/showcase/moneycoachaibudgetplanner.webp",
-    "video": "/showcase/moneycoachaibudgetplanner-preview.mp4",
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/989642198-unfolded-landscape-0.webp",
       "/duo/989642198-unfolded-landscape-1.webp",
@@ -96,866 +175,535 @@
     ]
   },
   "Penbook": {
-    "header": "/showcase/penbook.webp",
     "unfolded-landscape": [
-      "/showcase/penbook-unfolded-landscape0.jpg",
-      "/showcase/penbook-unfolded-landscape1.jpg",
-      "/showcase/penbook-unfolded-landscape2.jpg",
-      "/showcase/penbook-unfolded-landscape3.jpg",
-      "/showcase/penbook-unfolded-landscape4.jpg"
+      "/store/1473064295-unfolded-landscape-0.webp",
+      "/store/1473064295-unfolded-landscape-1.webp",
+      "/store/1473064295-unfolded-landscape-2.webp",
+      "/store/1473064295-unfolded-landscape-3.webp"
     ]
   },
-  "Folklore Skies": {
-    "header": "/showcase/folkloreskies.webp"
-  },
-  "AR Game": {
-    "header": "/showcase/argame.webp"
-  },
-  "BoomBap": {
-    "header": "/showcase/boombap.webp"
-  },
-  "Memo": {
-    "header": "/showcase/memo.webp",
+  "(Not Boring) Camera": {
     "unfolded-landscape": [
-      "/showcase/memo-unfolded-landscape0.jpg",
-      "/showcase/memo-unfolded-landscape1.jpg",
-      "/showcase/memo-unfolded-landscape2.jpg",
-      "/showcase/memo-unfolded-landscape3.jpg",
-      "/showcase/memo-unfolded-landscape4.jpg",
-      "/showcase/memo-unfolded-landscape5.jpg",
-      "/showcase/memo-unfolded-landscape6.jpg",
-      "/showcase/memo-unfolded-landscape7.jpg",
-      "/showcase/memo-unfolded-landscape8.jpg"
+      "/store/6737783441-unfolded-landscape-0.webp",
+      "/store/6737783441-unfolded-landscape-1.webp"
     ]
   },
-  "Olfa": {
-    "header": "/showcase/olfa.webp",
-    "video": "/showcase/olfa-preview.mp4"
-  },
-  "Superfluent": {
-    "header": "/showcase/superfluent.webp"
-  },
-  "Vernans": {
-    "header": "/showcase/vernans.webp"
-  },
-  "0xCal": {
-    "header": "/showcase/0xcal.webp"
-  },
-  "Route 25": {
-    "header": "/showcase/route25.webp"
-  },
-  "ThisDay": {
-    "header": "/showcase/thisday.webp"
+  "Callsheet": {
+    "unfolded-landscape": [
+      "/store/1672356376-unfolded-landscape-0.webp",
+      "/store/1672356376-unfolded-landscape-1.webp",
+      "/store/1672356376-unfolded-landscape-2.webp"
+    ],
+    "unfolded-portrait": [
+      "/store/1672356376-unfolded-portrait-0.webp"
+    ]
   },
   "MindNode": {
-    "header": "/showcase/mindnode.webp",
-    "folded-portrait": [
-      "/showcase/mindnode-folded-portrait0.jpg",
-      "/showcase/mindnode-folded-portrait1.jpg",
-      "/showcase/mindnode-folded-portrait2.jpg",
-      "/showcase/mindnode-folded-portrait3.jpg",
-      "/showcase/mindnode-folded-portrait4.jpg"
-    ],
     "unfolded-landscape": [
-      "/showcase/mindnode-unfolded-landscape0.jpg",
-      "/showcase/mindnode-unfolded-landscape1.jpg",
-      "/showcase/mindnode-unfolded-landscape2.jpg",
-      "/showcase/mindnode-unfolded-landscape3.jpg",
-      "/showcase/mindnode-unfolded-landscape4.jpg"
-    ],
-    "video": "/showcase/mindnode-preview.mp4"
-  },
-  "DayCity": {
-    "header": "/showcase/daycity.webp",
-    "unfolded-portrait": [
-      "/showcase/daycity-unfolded-portrait0.jpg",
-      "/showcase/daycity-unfolded-portrait1.jpg",
-      "/showcase/daycity-unfolded-portrait2.jpg",
-      "/showcase/daycity-unfolded-portrait3.jpg",
-      "/showcase/daycity-unfolded-portrait4.jpg",
-      "/showcase/daycity-unfolded-portrait5.jpg"
-    ],
-    "video": "/showcase/daycity-preview.mp4"
-  },
-  "Patch": {
-    "header": "/showcase/patch.webp",
-    "video": "/showcase/patch-preview.mp4"
-  },
-  "stoic. journal & mental health": {
-    "header": "/showcase/stoic.webp",
-    "unfolded-landscape": [
-      "/showcase/stoic-unfolded-landscape0.jpg",
-      "/showcase/stoic-unfolded-landscape1.jpg",
-      "/showcase/stoic-unfolded-landscape2.jpg",
-      "/showcase/stoic-unfolded-landscape3.jpg",
-      "/showcase/stoic-unfolded-landscape4.jpg",
-      "/showcase/stoic-unfolded-landscape5.jpg",
-      "/showcase/stoic-unfolded-landscape6.jpg",
-      "/showcase/stoic-unfolded-landscape7.jpg"
+      "/store/6446116532-unfolded-landscape-0.webp",
+      "/store/6446116532-unfolded-landscape-1.webp",
+      "/store/6446116532-unfolded-landscape-2.webp",
+      "/store/6446116532-unfolded-landscape-3.webp"
     ]
   },
-  "One Year": {
-    "header": "/showcase/oneyear.webp",
-    "video": "/showcase/oneyear-preview.mp4"
+  "Savee — Inspiration for you": {
+    "header": "/headers/1375238218.webp"
+  },
+  "DayCity": {
+    "unfolded-portrait": [
+      "/store/6757228109-unfolded-portrait-0.webp",
+      "/store/6757228109-unfolded-portrait-1.webp",
+      "/store/6757228109-unfolded-portrait-2.webp",
+      "/store/6757228109-unfolded-portrait-3.webp"
+    ]
+  },
+  "stoic. journal & mental health": {
+    "unfolded-landscape": [
+      "/store/1312926037-unfolded-landscape-0.webp",
+      "/store/1312926037-unfolded-landscape-1.webp",
+      "/store/1312926037-unfolded-landscape-2.webp",
+      "/store/1312926037-unfolded-landscape-3.webp"
+    ]
   },
   "Post Club": {
-    "header": "/showcase/postclub.webp",
-    "duoSource": "App Store",
     "unfolded-portrait": [
       "/duo/6820756745-unfolded-portrait-0.webp",
       "/duo/6820756745-unfolded-portrait-1.webp",
       "/duo/6820756745-unfolded-portrait-2.webp"
     ]
   },
-  "Brink": {
-    "header": "/showcase/brink.webp"
-  },
-  "REK": {
-    "header": "/showcase/rek.webp"
-  },
   "AltoPaint": {
-    "header": "/showcase/altopaint.webp",
-    "duoSource": "App Store",
     "unfolded-portrait": [
       "/duo/6825181273-unfolded-portrait-0.webp",
       "/duo/6825181273-unfolded-portrait-1.webp",
       "/duo/6825181273-unfolded-portrait-2.webp"
     ]
   },
-  "Time Player Cassette": {
-    "header": "/showcase/timeplayercassette.webp"
-  },
-  "Screen Time": {
-    "header": "/showcase/screentime.webp"
-  },
-  "Odio": {
-    "header": "/showcase/odio.webp",
-    "video": "/showcase/odio-preview.mp4"
-  },
-  "Signal Void": {
-    "header": "/showcase/signalvoid.webp"
-  },
   "Night Sky": {
-    "header": "/showcase/nightsky.webp",
-    "folded-portrait": [
-      "/showcase/nightsky-folded-portrait0.jpg"
+    "unfolded-landscape": [
+      "/store/475772902-unfolded-landscape-0.webp"
     ],
     "unfolded-portrait": [
-      "/showcase/nightsky-unfolded-portrait0.jpg",
-      "/showcase/nightsky-unfolded-portrait1.jpg"
+      "/store/475772902-unfolded-portrait-0.webp",
+      "/store/475772902-unfolded-portrait-1.webp"
     ],
-    "unfolded-landscape": [
-      "/showcase/nightsky-unfolded-landscape0.jpg"
-    ],
-    "video": "/showcase/nightsky-preview.mp4"
+    "folded-portrait": [
+      "/store/475772902-folded-portrait-0.webp"
+    ]
   },
-  "I Have a Garden": {
-    "header": "/showcase/ihaveagarden.webp"
+  "Lumy": {
+    "header": "/store/908905093-header.webp",
+    "unfolded-landscape": [
+      "/store/908905093-unfolded-landscape-0.webp",
+      "/store/908905093-unfolded-landscape-1.webp",
+      "/store/908905093-unfolded-landscape-2.webp"
+    ],
+    "folded-portrait": [
+      "/store/908905093-folded-portrait-0.webp",
+      "/store/908905093-folded-portrait-1.webp"
+    ]
   },
   "LADDER Strength Training Plans": {
-    "header": "/showcase/ladder.webp",
     "unfolded-portrait": [
-      "/showcase/ladder-unfolded-portrait0.jpg",
-      "/showcase/ladder-unfolded-portrait1.jpg",
-      "/showcase/ladder-unfolded-portrait2.jpg",
-      "/showcase/ladder-unfolded-portrait3.jpg",
-      "/showcase/ladder-unfolded-portrait4.jpg",
-      "/showcase/ladder-unfolded-portrait5.jpg",
-      "/showcase/ladder-unfolded-portrait6.jpg",
-      "/showcase/ladder-unfolded-portrait7.jpg"
+      "/store/1502936453-unfolded-portrait-0.webp",
+      "/store/1502936453-unfolded-portrait-1.webp",
+      "/store/1502936453-unfolded-portrait-2.webp"
     ]
-  },
-  "Sticky Notes & Color Widget": {
-    "header": "/showcase/stickynotes.webp"
-  },
-  "Pour Over Coffee Timer": {
-    "header": "/showcase/pourovercoffeetimer.webp"
-  },
-  "Planta": {
-    "header": "/showcase/planta.webp",
-    "video": "/showcase/planta-preview.mp4"
-  },
-  "Anxiety Checklist": {
-    "header": "/showcase/anxietychecklist.webp"
-  },
-  "5 Minute Journal・Daily Diary": {
-    "header": "/showcase/5minute.webp"
-  },
-  "footnotes": {
-    "header": "/showcase/footnotes.webp",
-    "video": "/showcase/footnotes-preview.mp4"
-  },
-  "Wiggle Together": {
-    "header": "/showcase/wiggletogether.webp",
-    "video": "/showcase/wiggletogether-preview.mp4"
   },
   "CapWords AI": {
-    "header": "/showcase/capwords.webp",
     "unfolded-portrait": [
-      "/showcase/capwords-unfolded-portrait0.jpg",
-      "/showcase/capwords-unfolded-portrait1.jpg",
-      "/showcase/capwords-unfolded-portrait2.jpg",
-      "/showcase/capwords-unfolded-portrait3.jpg",
-      "/showcase/capwords-unfolded-portrait4.jpg",
-      "/showcase/capwords-unfolded-portrait5.jpg",
-      "/showcase/capwords-unfolded-portrait6.jpg",
-      "/showcase/capwords-unfolded-portrait7.jpg",
-      "/showcase/capwords-unfolded-portrait8.jpg",
-      "/showcase/capwords-unfolded-portrait9.jpg"
-    ],
-    "video": "/showcase/capwords-preview.mp4"
+      "/store/6738896465-unfolded-portrait-0.webp",
+      "/store/6738896465-unfolded-portrait-1.webp",
+      "/store/6738896465-unfolded-portrait-2.webp",
+      "/store/6738896465-unfolded-portrait-3.webp"
+    ]
   },
   "Sky Guide": {
-    "header": "/showcase/skyguide.webp",
     "unfolded-landscape": [
-      "/showcase/skyguide-unfolded-landscape0.jpg",
-      "/showcase/skyguide-unfolded-landscape1.jpg",
-      "/showcase/skyguide-unfolded-landscape2.jpg",
-      "/showcase/skyguide-unfolded-landscape3.jpg",
-      "/showcase/skyguide-unfolded-landscape4.jpg",
-      "/showcase/skyguide-unfolded-landscape5.jpg",
-      "/showcase/skyguide-unfolded-landscape6.jpg"
+      "/store/576588894-unfolded-landscape-0.webp",
+      "/store/576588894-unfolded-landscape-1.webp",
+      "/store/576588894-unfolded-landscape-2.webp"
     ]
   },
-  "Deck": {
-    "header": "/showcase/deck.webp",
-    "folded-portrait": [
-      "/showcase/deck-folded-portrait0.jpg",
-      "/showcase/deck-folded-portrait1.jpg",
-      "/showcase/deck-folded-portrait2.jpg",
-      "/showcase/deck-folded-portrait3.jpg",
-      "/showcase/deck-folded-portrait4.jpg",
-      "/showcase/deck-folded-portrait5.jpg"
+  "Filtru": {
+    "header": "/headers/1150921819.webp"
+  },
+  "Unedo": {
+    "header": "/store/6503170902-header.webp"
+  },
+  "Water tracker Waterllama": {
+    "unfolded-portrait": [
+      "/store/1454778585-unfolded-portrait-0.webp",
+      "/store/1454778585-unfolded-portrait-1.webp",
+      "/store/1454778585-unfolded-portrait-2.webp",
+      "/store/1454778585-unfolded-portrait-3.webp"
     ]
   },
-  "WalkHero": {
-    "header": "/showcase/walkhero.webp"
-  },
-  "Afterparty": {
-    "header": "/showcase/afterparty.webp",
-    "video": "/showcase/afterparty-preview.mp4"
-  },
-  "Komorebi — Film Camera": {
-    "header": "/showcase/komorebifilmcamera.webp"
-  },
-  "Cats by Post": {
-    "header": "/showcase/catsbypost.webp",
-    "video": "/showcase/catsbypost-preview.mp4"
-  },
-  "Roost Social": {
-    "header": "/showcase/roostsocial.webp",
-    "video": "/showcase/roostsocial-preview.mp4"
-  },
-  "Sofa": {
-    "header": "/showcase/sofa.webp",
+  "PocketShelf": {
     "unfolded-landscape": [
-      "/showcase/sofa-unfolded-landscape0.jpg",
-      "/showcase/sofa-unfolded-landscape1.jpg",
-      "/showcase/sofa-unfolded-landscape2.jpg",
-      "/showcase/sofa-unfolded-landscape3.jpg",
-      "/showcase/sofa-unfolded-landscape4.jpg",
-      "/showcase/sofa-unfolded-landscape5.jpg",
-      "/showcase/sofa-unfolded-landscape6.jpg",
-      "/showcase/sofa-unfolded-landscape7.jpg"
+      "/store/6745476834-unfolded-landscape-0.webp",
+      "/store/6745476834-unfolded-landscape-1.webp",
+      "/store/6745476834-unfolded-landscape-2.webp",
+      "/store/6745476834-unfolded-landscape-3.webp"
     ]
-  },
-  "Panols": {
-    "header": "/showcase/panols.webp",
-    "video": "/showcase/panols-preview.mp4"
   },
   "Timepage": {
-    "header": "/showcase/timepage.webp",
     "unfolded-landscape": [
-      "/showcase/timepage-unfolded-landscape0.jpg",
-      "/showcase/timepage-unfolded-landscape1.jpg",
-      "/showcase/timepage-unfolded-landscape2.jpg",
-      "/showcase/timepage-unfolded-landscape3.jpg",
-      "/showcase/timepage-unfolded-landscape4.jpg",
-      "/showcase/timepage-unfolded-landscape5.jpg",
-      "/showcase/timepage-unfolded-landscape6.jpg",
-      "/showcase/timepage-unfolded-landscape7.jpg",
-      "/showcase/timepage-unfolded-landscape8.jpg"
+      "/store/989178902-unfolded-landscape-0.webp",
+      "/store/989178902-unfolded-landscape-1.webp",
+      "/store/989178902-unfolded-landscape-2.webp",
+      "/store/989178902-unfolded-landscape-3.webp"
     ]
   },
   "Detail": {
-    "header": "/showcase/detail.webp",
     "unfolded-landscape": [
-      "/showcase/detail-unfolded-landscape0.jpg",
-      "/showcase/detail-unfolded-landscape1.jpg",
-      "/showcase/detail-unfolded-landscape2.jpg",
-      "/showcase/detail-unfolded-landscape3.jpg",
-      "/showcase/detail-unfolded-landscape4.jpg",
-      "/showcase/detail-unfolded-landscape5.jpg",
-      "/showcase/detail-unfolded-landscape6.jpg",
-      "/showcase/detail-unfolded-landscape7.jpg"
+      "/store/1673518618-unfolded-landscape-0.webp",
+      "/store/1673518618-unfolded-landscape-1.webp",
+      "/store/1673518618-unfolded-landscape-2.webp",
+      "/store/1673518618-unfolded-landscape-3.webp"
     ]
   },
-  "Pool": {
-    "header": "/showcase/pool.webp",
-    "video": "/showcase/pool-preview.mp4"
+  "Polestar": {
+    "header": "/headers/1451196635.webp"
   },
-  "openers": {
-    "header": "/showcase/openers.webp",
-    "video": "/showcase/openers-preview.mp4"
-  },
-  "Hibi Calendar": {
-    "header": "/showcase/hibicalendar.webp"
-  },
-  "Geo Genius": {
-    "header": "/showcase/geogenius.webp",
-    "video": "/showcase/geogenius-preview.mp4"
-  },
-  "Bump": {
-    "header": "/showcase/bump.webp",
-    "folded-portrait": [
-      "/showcase/bump-folded-portrait0.jpg",
-      "/showcase/bump-folded-portrait1.jpg"
-    ],
-    "video": "/showcase/bump-preview.mp4"
+  "Claude by Anthropic": {
+    "header": "/headers/6473753684.webp",
+    "unfolded-landscape": [
+      "/duo/6473753684-unfolded-landscape-0.webp",
+      "/duo/6473753684-unfolded-landscape-1.webp",
+      "/duo/6473753684-unfolded-landscape-2.webp"
+    ]
   },
   "MD Vinyl for Music App": {
-    "header": "/showcase/mdvinyl.webp",
     "unfolded-portrait": [
-      "/showcase/mdvinyl-unfolded-portrait0.jpg",
-      "/showcase/mdvinyl-unfolded-portrait1.jpg",
-      "/showcase/mdvinyl-unfolded-portrait2.jpg",
-      "/showcase/mdvinyl-unfolded-portrait3.jpg",
-      "/showcase/mdvinyl-unfolded-portrait4.jpg",
-      "/showcase/mdvinyl-unfolded-portrait5.jpg",
-      "/showcase/mdvinyl-unfolded-portrait6.jpg",
-      "/showcase/mdvinyl-unfolded-portrait7.jpg"
+      "/store/1606306441-unfolded-portrait-0.webp",
+      "/store/1606306441-unfolded-portrait-1.webp",
+      "/store/1606306441-unfolded-portrait-2.webp",
+      "/store/1606306441-unfolded-portrait-3.webp"
     ],
     "unfolded-landscape": [
-      "/showcase/mdvinyl-unfolded-landscape0.jpg",
-      "/showcase/mdvinyl-unfolded-landscape1.jpg"
-    ],
-    "video": "/showcase/mdvinyl-preview.mp4"
-  },
-  "Eron": {
-    "header": "/showcase/eron.webp"
-  },
-  "Rootd": {
-    "header": "/showcase/rootd.webp"
-  },
-  "Y2K Camera": {
-    "header": "/showcase/y2kcamera.webp"
-  },
-  "ElevenLabs": {
-    "header": "/showcase/elevenlabs.webp",
-    "folded-portrait": [
-      "/showcase/elevenlabs-folded-portrait0.jpg",
-      "/showcase/elevenlabs-folded-portrait1.jpg"
-    ],
-    "unfolded-portrait": [
-      "/showcase/elevenlabs-unfolded-portrait0.jpg"
-    ],
-    "unfolded-landscape": [
-      "/showcase/elevenlabs-unfolded-landscape0.jpg",
-      "/showcase/elevenlabs-unfolded-landscape1.jpg"
-    ],
-    "folded-landscape": [
-      "/showcase/elevenlabs-folded-landscape0.jpg"
+      "/store/1606306441-unfolded-landscape-0.webp",
+      "/store/1606306441-unfolded-landscape-1.webp"
     ]
   },
-  "Fenn": {
-    "header": "/showcase/fenn.webp"
+  "Fishbrain": {
+    "header": "/headers/477967747.webp"
   },
-  "golden": {
-    "header": "/showcase/golden.webp",
-    "video": "/showcase/golden-preview.mp4"
+  "TIDE": {
+    "unfolded-portrait": [
+      "/store/1077776989-unfolded-portrait-0.webp",
+      "/store/1077776989-unfolded-portrait-1.webp",
+      "/store/1077776989-unfolded-portrait-2.webp",
+      "/store/1077776989-unfolded-portrait-3.webp"
+    ]
   },
-  "Pressed": {
-    "header": "/showcase/pressed.webp"
+  "Noted": {
+    "header": "/headers/1149425482.webp"
   },
-  "Terrible Focus": {
-    "header": "/showcase/terriblefocus.webp",
-    "folded-portrait": [
-      "/showcase/terriblefocus-folded-portrait0.jpg",
-      "/showcase/terriblefocus-folded-portrait1.jpg"
+  "Bear Markdown Notes & Journal": {
+    "unfolded-landscape": [
+      "/store/1016366447-unfolded-landscape-0.webp",
+      "/store/1016366447-unfolded-landscape-1.webp",
+      "/store/1016366447-unfolded-landscape-2.webp"
+    ]
+  },
+  "ElevenLabs": {
+    "unfolded-portrait": [
+      "/store/6743162587-unfolded-portrait-0.webp"
     ],
     "unfolded-landscape": [
-      "/showcase/terriblefocus-unfolded-landscape0.jpg",
-      "/showcase/terriblefocus-unfolded-landscape1.jpg",
-      "/showcase/terriblefocus-unfolded-landscape2.jpg"
+      "/store/6743162587-unfolded-landscape-0.webp",
+      "/store/6743162587-unfolded-landscape-1.webp"
+    ],
+    "folded-portrait": [
+      "/store/6743162587-folded-portrait-0.webp",
+      "/store/6743162587-folded-portrait-1.webp"
+    ]
+  },
+  "Gigs": {
+    "unfolded-landscape": [
+      "/store/6755610665-unfolded-landscape-0.webp",
+      "/store/6755610665-unfolded-landscape-1.webp",
+      "/store/6755610665-unfolded-landscape-2.webp",
+      "/store/6755610665-unfolded-landscape-3.webp"
+    ]
+  },
+  "Terrible Focus": {
+    "unfolded-landscape": [
+      "/store/6756170441-unfolded-landscape-0.webp",
+      "/store/6756170441-unfolded-landscape-1.webp",
+      "/store/6756170441-unfolded-landscape-2.webp"
+    ]
+  },
+  "Tesla Robotaxi": {
+    "unfolded-portrait": [
+      "/duo/6744257048-unfolded-portrait-0.webp",
+      "/duo/6744257048-unfolded-portrait-1.webp",
+      "/duo/6744257048-unfolded-portrait-2.webp"
+    ]
+  },
+  "Art of Flora": {
+    "unfolded-landscape": [
+      "/store/6743834964-unfolded-landscape-0.webp",
+      "/store/6743834964-unfolded-landscape-1.webp",
+      "/store/6743834964-unfolded-landscape-2.webp",
+      "/store/6743834964-unfolded-landscape-3.webp"
+    ]
+  },
+  "Wise": {
+    "unfolded-landscape": [
+      "/store/612261027-unfolded-landscape-0.webp",
+      "/store/612261027-unfolded-landscape-1.webp",
+      "/store/612261027-unfolded-landscape-2.webp"
+    ],
+    "folded-portrait": [
+      "/store/612261027-folded-portrait-0.webp",
+      "/store/612261027-folded-portrait-1.webp"
     ]
   },
   "NBA": {
-    "header": "/showcase/nba.webp",
+    "unfolded-landscape": [
+      "/store/484672289-unfolded-landscape-0.webp",
+      "/store/484672289-unfolded-landscape-1.webp"
+    ],
+    "unfolded-portrait": [
+      "/store/484672289-unfolded-portrait-0.webp"
+    ],
     "folded-portrait": [
-      "/showcase/nba-folded-portrait0.jpg",
-      "/showcase/nba-folded-portrait1.jpg",
-      "/showcase/nba-folded-portrait2.jpg",
-      "/showcase/nba-folded-portrait3.jpg",
-      "/showcase/nba-folded-portrait4.jpg",
-      "/showcase/nba-folded-portrait5.jpg",
-      "/showcase/nba-folded-portrait6.jpg",
-      "/showcase/nba-folded-portrait7.jpg",
-      "/showcase/nba-folded-portrait8.jpg"
+      "/store/484672289-folded-portrait-0.webp",
+      "/store/484672289-folded-portrait-1.webp"
     ]
   },
   "Hour by Hour": {
-    "header": "/showcase/hourbyhour.webp",
     "unfolded-landscape": [
-      "/showcase/hourbyhour-unfolded-landscape0.jpg",
-      "/showcase/hourbyhour-unfolded-landscape1.jpg",
-      "/showcase/hourbyhour-unfolded-landscape2.jpg",
-      "/showcase/hourbyhour-unfolded-landscape3.jpg"
+      "/store/6738743855-unfolded-landscape-0.webp",
+      "/store/6738743855-unfolded-landscape-1.webp",
+      "/store/6738743855-unfolded-landscape-2.webp",
+      "/store/6738743855-unfolded-landscape-3.webp"
     ]
   },
-  "Shiki": {
-    "header": "/showcase/shiki.webp"
+  "Harvee": {
+    "unfolded-portrait": [
+      "/store/6746194884-unfolded-portrait-0.webp"
+    ],
+    "unfolded-landscape": [
+      "/store/6746194884-unfolded-landscape-0.webp",
+      "/store/6746194884-unfolded-landscape-1.webp"
+    ]
   },
-  "RAD Weather": {
-    "header": "/showcase/radweather.webp"
+  "Commons": {
+    "header": "/headers/1438446236.webp"
   },
-  "MacroFactor": {
-    "header": "/showcase/macrofactor.webp"
+  "Sunlitt Sun Position and Path": {
+    "unfolded-landscape": [
+      "/store/1628751457-unfolded-landscape-0.webp",
+      "/store/1628751457-unfolded-landscape-1.webp",
+      "/store/1628751457-unfolded-landscape-2.webp",
+      "/store/1628751457-unfolded-landscape-3.webp"
+    ],
+    "unfolded-portrait": [
+      "/store/1628751457-unfolded-portrait-0.webp",
+      "/store/1628751457-unfolded-portrait-1.webp"
+    ]
   },
-  "Super.com Cash Advance, Travel": {
-    "header": "/showcase/supercomcashadvancetravel.webp"
-  },
-  "Roll Camera": {
-    "header": "/showcase/rollcamera.webp",
-    "video": "/showcase/rollcamera-preview.mp4"
-  },
-  "Sleevy": {
-    "header": "/showcase/sleevy.webp",
-    "video": "/showcase/sleevy-preview.mp4"
-  },
-  "Lumap": {
-    "header": "/showcase/lumap.webp"
+  "CARROT Weather": {
+    "header": "/headers/961390574.webp",
+    "unfolded-landscape": [
+      "/store/961390574-unfolded-landscape-0.webp"
+    ],
+    "folded-portrait": [
+      "/store/961390574-folded-portrait-0.webp",
+      "/store/961390574-folded-portrait-1.webp"
+    ]
   },
   "Map My Day!": {
-    "header": "/showcase/mapmyday.webp",
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/1449075057-unfolded-landscape-0.webp",
       "/duo/1449075057-unfolded-landscape-1.webp"
     ]
   },
-  "BlindPay": {
-    "header": "/showcase/blindpay.webp"
+  "Art of Fauna": {
+    "unfolded-landscape": [
+      "/store/1630468596-unfolded-landscape-0.webp",
+      "/store/1630468596-unfolded-landscape-1.webp",
+      "/store/1630468596-unfolded-landscape-2.webp",
+      "/store/1630468596-unfolded-landscape-3.webp"
+    ]
   },
   "Game Maps IRL": {
-    "header": "/showcase/gamemapsirl.webp",
-    "duoSource": "App Store",
     "unfolded-portrait": [
       "/duo/6742728012-unfolded-portrait-0.webp",
       "/duo/6742728012-unfolded-portrait-1.webp",
       "/duo/6742728012-unfolded-portrait-2.webp"
     ]
   },
-  "Focus Traveller": {
-    "header": "/showcase/focustraveller.webp"
+  "Ground News": {
+    "header": "/store/1324203419-header.webp"
   },
-  "Habit Tracker // init.Habits": {
-    "header": "/showcase/habittrackerinithabits.webp"
+  "Monzo": {
+    "header": "/headers/1052238659.webp"
   },
-  "TextPort": {
-    "header": "/showcase/textport.webp"
-  },
-  "Kutu": {
-    "header": "/showcase/kutu.webp"
-  },
-  "Alma": {
-    "header": "/showcase/alma.webp"
-  },
-  "PlainWalk": {
-    "header": "/showcase/plainwalk.webp",
-    "video": "/showcase/plainwalk-preview.mp4"
-  },
-  "Box Box Club": {
-    "header": "/showcase/boxboxclub.webp",
-    "video": "/showcase/boxboxclub-preview.mp4"
-  },
-  "GO Club": {
-    "header": "/showcase/goclub.webp"
-  },
-  "(Not Boring) Weather": {
+  "Airbnb": {
+    "unfolded-landscape": [
+      "/duo/401626263-unfolded-landscape-0.webp"
+    ],
     "folded-portrait": [
-      "/showcase/notboringweather-folded-portrait0.jpg",
-      "/showcase/notboringweather-folded-portrait1.jpg",
-      "/showcase/notboringweather-folded-portrait2.jpg"
-    ],
-    "unfolded-landscape": [
-      "/showcase/notboringweather-unfolded-landscape0.jpg",
-      "/showcase/notboringweather-unfolded-landscape1.jpg"
+      "/duo/401626263-folded-portrait-0.webp"
     ]
   },
-  "Slopes": {
+  "Lyft": {
+    "unfolded-landscape": [
+      "/duo/529379082-unfolded-landscape-0.webp",
+      "/duo/529379082-unfolded-landscape-1.webp"
+    ],
     "folded-portrait": [
-      "/showcase/slopes-folded-portrait0.jpg",
-      "/showcase/slopes-folded-portrait1.jpg",
-      "/showcase/slopes-folded-portrait2.jpg",
-      "/showcase/slopes-folded-portrait3.jpg",
-      "/showcase/slopes-folded-portrait4.jpg",
-      "/showcase/slopes-folded-portrait5.jpg",
-      "/showcase/slopes-folded-portrait6.jpg",
-      "/showcase/slopes-folded-portrait7.jpg",
-      "/showcase/slopes-folded-portrait8.jpg",
-      "/showcase/slopes-folded-portrait9.jpg"
-    ],
-    "header": "/headers/643351983.webp",
-    "headerSource": "App Store"
+      "/duo/529379082-folded-portrait-0.webp",
+      "/duo/529379082-folded-portrait-1.webp"
+    ]
   },
-  "Hearing Buddy": {
+  "Revolut": {
+    "header": "/headers/932493382.webp",
     "folded-portrait": [
-      "/showcase/hearingbuddy-folded-portrait0.jpg",
-      "/showcase/hearingbuddy-folded-portrait1.jpg",
-      "/showcase/hearingbuddy-folded-portrait2.jpg",
-      "/showcase/hearingbuddy-folded-portrait3.jpg",
-      "/showcase/hearingbuddy-folded-portrait4.jpg"
-    ],
+      "/store/932493382-folded-portrait-0.webp",
+      "/store/932493382-folded-portrait-1.webp"
+    ]
+  },
+  "Zoom": {
     "unfolded-landscape": [
-      "/showcase/hearingbuddy-unfolded-landscape0.jpg",
-      "/showcase/hearingbuddy-unfolded-landscape1.jpg",
-      "/showcase/hearingbuddy-unfolded-landscape2.jpg",
-      "/showcase/hearingbuddy-unfolded-landscape3.jpg"
-    ]
-  },
-  "Tiimo": {
-    "folded-portrait": [
-      "/showcase/tiimo-folded-portrait0.jpg",
-      "/showcase/tiimo-folded-portrait1.jpg",
-      "/showcase/tiimo-folded-portrait2.jpg",
-      "/showcase/tiimo-folded-portrait3.jpg",
-      "/showcase/tiimo-folded-portrait4.jpg",
-      "/showcase/tiimo-folded-portrait5.jpg"
-    ],
-    "header": "/headers/1480220328.webp",
-    "headerSource": "App Store"
-  },
-  "(Not Boring) Camera": {
-    "folded-portrait": [
-      "/showcase/notboringcamera-folded-portrait0.jpg",
-      "/showcase/notboringcamera-folded-portrait1.jpg",
-      "/showcase/notboringcamera-folded-portrait2.jpg",
-      "/showcase/notboringcamera-folded-portrait3.jpg",
-      "/showcase/notboringcamera-folded-portrait4.jpg"
-    ],
-    "unfolded-landscape": [
-      "/showcase/notboringcamera-unfolded-landscape0.jpg",
-      "/showcase/notboringcamera-unfolded-landscape1.jpg"
-    ]
-  },
-  "Callsheet": {
-    "folded-portrait": [
-      "/showcase/callsheet-folded-portrait0.jpg",
-      "/showcase/callsheet-folded-portrait1.jpg",
-      "/showcase/callsheet-folded-portrait2.jpg"
-    ],
-    "unfolded-portrait": [
-      "/showcase/callsheet-unfolded-portrait0.jpg"
-    ],
-    "unfolded-landscape": [
-      "/showcase/callsheet-unfolded-landscape0.jpg",
-      "/showcase/callsheet-unfolded-landscape1.jpg",
-      "/showcase/callsheet-unfolded-landscape2.jpg"
-    ]
-  },
-  "Moods Faster": {
-    "folded-portrait": [
-      "/showcase/moodsfaster-folded-portrait0.jpg",
-      "/showcase/moodsfaster-folded-portrait1.jpg",
-      "/showcase/moodsfaster-folded-portrait2.jpg",
-      "/showcase/moodsfaster-folded-portrait3.jpg"
-    ]
-  },
-  "Lumy": {
-    "folded-portrait": [
-      "/showcase/lumy-folded-portrait0.jpg",
-      "/showcase/lumy-folded-portrait1.jpg",
-      "/showcase/lumy-folded-portrait2.jpg",
-      "/showcase/lumy-folded-portrait3.jpg",
-      "/showcase/lumy-folded-portrait4.jpg",
-      "/showcase/lumy-folded-portrait5.jpg"
-    ],
-    "unfolded-landscape": [
-      "/showcase/lumy-unfolded-landscape0.jpg",
-      "/showcase/lumy-unfolded-landscape1.jpg",
-      "/showcase/lumy-unfolded-landscape2.jpg",
-      "/showcase/lumy-unfolded-landscape3.jpg"
-    ]
-  },
-  "Headspace": {
-    "folded-portrait": [
-      "/showcase/headspace-folded-portrait0.jpg",
-      "/showcase/headspace-folded-portrait1.jpg",
-      "/showcase/headspace-folded-portrait2.jpg",
-      "/showcase/headspace-folded-portrait3.jpg",
-      "/showcase/headspace-folded-portrait4.jpg",
-      "/showcase/headspace-folded-portrait5.jpg",
-      "/showcase/headspace-folded-portrait6.jpg",
-      "/showcase/headspace-folded-portrait7.jpg",
-      "/showcase/headspace-folded-portrait8.jpg",
-      "/showcase/headspace-folded-portrait9.jpg"
-    ]
-  },
-  "Noted": {
-    "folded-portrait": [
-      "/showcase/noted-folded-portrait0.jpg",
-      "/showcase/noted-folded-portrait1.jpg",
-      "/showcase/noted-folded-portrait2.jpg",
-      "/showcase/noted-folded-portrait3.jpg",
-      "/showcase/noted-folded-portrait4.jpg",
-      "/showcase/noted-folded-portrait5.jpg",
-      "/showcase/noted-folded-portrait6.jpg",
-      "/showcase/noted-folded-portrait7.jpg"
-    ],
-    "header": "/headers/1149425482.webp",
-    "headerSource": "App Store"
-  },
-  "Bear Markdown Notes & Journal": {
-    "folded-portrait": [
-      "/showcase/bearmarkdownnotesandjournal-folded-portrait0.jpg",
-      "/showcase/bearmarkdownnotesandjournal-folded-portrait1.jpg",
-      "/showcase/bearmarkdownnotesandjournal-folded-portrait2.jpg",
-      "/showcase/bearmarkdownnotesandjournal-folded-portrait3.jpg"
-    ],
-    "unfolded-landscape": [
-      "/showcase/bearmarkdownnotesandjournal-unfolded-landscape0.jpg",
-      "/showcase/bearmarkdownnotesandjournal-unfolded-landscape1.jpg",
-      "/showcase/bearmarkdownnotesandjournal-unfolded-landscape2.jpg"
-    ]
-  },
-  "Wise": {
-    "folded-portrait": [
-      "/showcase/wise-folded-portrait0.jpg",
-      "/showcase/wise-folded-portrait1.jpg",
-      "/showcase/wise-folded-portrait2.jpg",
-      "/showcase/wise-folded-portrait3.jpg"
-    ],
-    "unfolded-landscape": [
-      "/showcase/wise-unfolded-landscape0.jpg",
-      "/showcase/wise-unfolded-landscape1.jpg",
-      "/showcase/wise-unfolded-landscape2.jpg"
-    ]
-  },
-  "Harvee": {
-    "folded-portrait": [
-      "/showcase/harvee-folded-portrait0.jpg",
-      "/showcase/harvee-folded-portrait1.jpg"
-    ],
-    "unfolded-portrait": [
-      "/showcase/harvee-unfolded-portrait0.jpg"
-    ],
-    "unfolded-landscape": [
-      "/showcase/harvee-unfolded-landscape0.jpg",
-      "/showcase/harvee-unfolded-landscape1.jpg"
-    ]
-  },
-  "CARROT Weather": {
-    "folded-portrait": [
-      "/showcase/carrotweather-folded-portrait0.jpg",
-      "/showcase/carrotweather-folded-portrait1.jpg",
-      "/showcase/carrotweather-folded-portrait2.jpg",
-      "/showcase/carrotweather-folded-portrait3.jpg",
-      "/showcase/carrotweather-folded-portrait4.jpg",
-      "/showcase/carrotweather-folded-portrait5.jpg",
-      "/showcase/carrotweather-folded-portrait6.jpg"
-    ],
-    "unfolded-landscape": [
-      "/showcase/carrotweather-unfolded-landscape0.jpg"
-    ],
-    "header": "/headers/961390574.webp",
-    "headerSource": "App Store"
-  },
-  "Moonlitt": {
-    "unfolded-portrait": [
-      "/showcase/moonlitt-unfolded-portrait0.jpg",
-      "/showcase/moonlitt-unfolded-portrait1.jpg",
-      "/showcase/moonlitt-unfolded-portrait2.jpg"
-    ],
-    "unfolded-landscape": [
-      "/showcase/moonlitt-unfolded-landscape0.jpg",
-      "/showcase/moonlitt-unfolded-landscape1.jpg",
-      "/showcase/moonlitt-unfolded-landscape2.jpg",
-      "/showcase/moonlitt-unfolded-landscape3.jpg",
-      "/showcase/moonlitt-unfolded-landscape4.jpg",
-      "/showcase/moonlitt-unfolded-landscape5.jpg"
-    ]
-  },
-  "Things 3": {
-    "unfolded-portrait": [
-      "/showcase/things3-unfolded-portrait0.jpg",
-      "/showcase/things3-unfolded-portrait1.jpg"
-    ],
-    "unfolded-landscape": [
-      "/showcase/things3-unfolded-landscape0.jpg",
-      "/showcase/things3-unfolded-landscape1.jpg",
-      "/showcase/things3-unfolded-landscape2.jpg",
-      "/showcase/things3-unfolded-landscape3.jpg"
-    ]
-  },
-  "Water tracker Waterllama": {
-    "unfolded-portrait": [
-      "/showcase/watertracker-unfolded-portrait0.jpg",
-      "/showcase/watertracker-unfolded-portrait1.jpg",
-      "/showcase/watertracker-unfolded-portrait2.jpg",
-      "/showcase/watertracker-unfolded-portrait3.jpg",
-      "/showcase/watertracker-unfolded-portrait4.jpg",
-      "/showcase/watertracker-unfolded-portrait5.jpg",
-      "/showcase/watertracker-unfolded-portrait6.jpg",
-      "/showcase/watertracker-unfolded-portrait7.jpg",
-      "/showcase/watertracker-unfolded-portrait8.jpg",
-      "/showcase/watertracker-unfolded-portrait9.jpg"
-    ]
-  },
-  "TIDE": {
-    "unfolded-portrait": [
-      "/showcase/tide-unfolded-portrait0.jpg",
-      "/showcase/tide-unfolded-portrait1.jpg",
-      "/showcase/tide-unfolded-portrait2.jpg",
-      "/showcase/tide-unfolded-portrait3.jpg",
-      "/showcase/tide-unfolded-portrait4.jpg",
-      "/showcase/tide-unfolded-portrait5.jpg",
-      "/showcase/tide-unfolded-portrait6.jpg",
-      "/showcase/tide-unfolded-portrait7.jpg",
-      "/showcase/tide-unfolded-portrait8.jpg"
-    ]
-  },
-  "Flighty": {
-    "unfolded-portrait": [
-      "/showcase/flighty-unfolded-portrait0.jpg",
-      "/showcase/flighty-unfolded-portrait1.jpg",
-      "/showcase/flighty-unfolded-portrait2.jpg",
-      "/showcase/flighty-unfolded-portrait3.jpg",
-      "/showcase/flighty-unfolded-portrait4.jpg",
-      "/showcase/flighty-unfolded-portrait5.jpg"
-    ],
-    "unfolded-landscape": [
-      "/showcase/flighty-unfolded-landscape0.jpg",
-      "/showcase/flighty-unfolded-landscape1.jpg",
-      "/showcase/flighty-unfolded-landscape2.jpg",
-      "/showcase/flighty-unfolded-landscape3.jpg"
-    ],
-    "header": "/headers/1358823008.webp",
-    "headerSource": "App Store"
-  },
-  "Sunlitt Sun Position and Path": {
-    "unfolded-portrait": [
-      "/showcase/sunlitt-unfolded-portrait0.jpg",
-      "/showcase/sunlitt-unfolded-portrait1.jpg"
-    ],
-    "unfolded-landscape": [
-      "/showcase/sunlitt-unfolded-landscape0.jpg",
-      "/showcase/sunlitt-unfolded-landscape1.jpg",
-      "/showcase/sunlitt-unfolded-landscape2.jpg",
-      "/showcase/sunlitt-unfolded-landscape3.jpg",
-      "/showcase/sunlitt-unfolded-landscape4.jpg"
-    ]
-  },
-  "PocketShelf": {
-    "unfolded-landscape": [
-      "/showcase/pocketshelf-unfolded-landscape0.jpg",
-      "/showcase/pocketshelf-unfolded-landscape1.jpg",
-      "/showcase/pocketshelf-unfolded-landscape2.jpg",
-      "/showcase/pocketshelf-unfolded-landscape3.jpg",
-      "/showcase/pocketshelf-unfolded-landscape4.jpg"
-    ]
-  },
-  "Gigs": {
-    "unfolded-landscape": [
-      "/showcase/gigs-unfolded-landscape0.jpg",
-      "/showcase/gigs-unfolded-landscape1.jpg",
-      "/showcase/gigs-unfolded-landscape2.jpg",
-      "/showcase/gigs-unfolded-landscape3.jpg"
-    ]
-  },
-  "Art of Flora": {
-    "unfolded-landscape": [
-      "/showcase/artofflora-unfolded-landscape0.jpg",
-      "/showcase/artofflora-unfolded-landscape1.jpg",
-      "/showcase/artofflora-unfolded-landscape2.jpg",
-      "/showcase/artofflora-unfolded-landscape3.jpg",
-      "/showcase/artofflora-unfolded-landscape4.jpg",
-      "/showcase/artofflora-unfolded-landscape5.jpg",
-      "/showcase/artofflora-unfolded-landscape6.jpg",
-      "/showcase/artofflora-unfolded-landscape7.jpg"
-    ]
-  },
-  "Craft": {
-    "unfolded-landscape": [
-      "/showcase/craft-unfolded-landscape0.jpg",
-      "/showcase/craft-unfolded-landscape1.jpg",
-      "/showcase/craft-unfolded-landscape2.jpg",
-      "/showcase/craft-unfolded-landscape3.jpg",
-      "/showcase/craft-unfolded-landscape4.jpg",
-      "/showcase/craft-unfolded-landscape5.jpg",
-      "/showcase/craft-unfolded-landscape6.jpg",
-      "/showcase/craft-unfolded-landscape7.jpg",
-      "/showcase/craft-unfolded-landscape8.jpg",
-      "/showcase/craft-unfolded-landscape9.jpg"
-    ]
-  },
-  "Art of Fauna": {
-    "unfolded-landscape": [
-      "/showcase/artoffauna-unfolded-landscape0.jpg",
-      "/showcase/artoffauna-unfolded-landscape1.jpg",
-      "/showcase/artoffauna-unfolded-landscape2.jpg",
-      "/showcase/artoffauna-unfolded-landscape3.jpg",
-      "/showcase/artoffauna-unfolded-landscape4.jpg",
-      "/showcase/artoffauna-unfolded-landscape5.jpg",
-      "/showcase/artoffauna-unfolded-landscape6.jpg",
-      "/showcase/artoffauna-unfolded-landscape7.jpg",
-      "/showcase/artoffauna-unfolded-landscape8.jpg",
-      "/showcase/artoffauna-unfolded-landscape9.jpg"
-    ]
-  },
-  "Tripsy": {
-    "folded-landscape": [
-      "/showcase/tripsy-folded-landscape0.jpg",
-      "/showcase/tripsy-folded-landscape1.jpg",
-      "/showcase/tripsy-folded-landscape2.jpg",
-      "/showcase/tripsy-folded-landscape3.jpg",
-      "/showcase/tripsy-folded-landscape4.jpg"
-    ]
-  },
-  "Bulletin": {
-    "folded-landscape": [
-      "/showcase/bulletin-folded-landscape0.jpg",
-      "/showcase/bulletin-folded-landscape1.jpg",
-      "/showcase/bulletin-folded-landscape2.jpg",
-      "/showcase/bulletin-folded-landscape3.jpg",
-      "/showcase/bulletin-folded-landscape4.jpg"
+      "/duo/546505307-unfolded-landscape-0.webp",
+      "/duo/546505307-unfolded-landscape-1.webp",
+      "/duo/546505307-unfolded-landscape-2.webp"
     ]
   },
   "LinkedIn": {
-    "header": "/headers/288429040.webp",
-    "headerSource": "App Store"
+    "header": "/headers/288429040.webp"
+  },
+  "Shopify": {
+    "folded-portrait": [
+      "/store/371294472-folded-portrait-0.webp",
+      "/store/371294472-folded-portrait-1.webp"
+    ]
+  },
+  "Reddit": {
+    "header": "/headers/1064216828.webp",
+    "folded-portrait": [
+      "/duo/1064216828-folded-portrait-0.webp",
+      "/duo/1064216828-folded-portrait-1.webp"
+    ]
+  },
+  "Strava": {
+    "unfolded-landscape": [
+      "/duo/426826309-unfolded-landscape-0.webp",
+      "/duo/426826309-unfolded-landscape-1.webp"
+    ],
+    "folded-portrait": [
+      "/duo/426826309-folded-portrait-0.webp"
+    ]
+  },
+  "AllTrails": {
+    "unfolded-landscape": [
+      "/duo/405075943-unfolded-landscape-0.webp",
+      "/duo/405075943-unfolded-landscape-1.webp"
+    ],
+    "folded-portrait": [
+      "/duo/405075943-folded-portrait-0.webp",
+      "/duo/405075943-folded-portrait-1.webp"
+    ]
+  },
+  "Etsy": {
+    "header": "/headers/477128284.webp",
+    "unfolded-landscape": [
+      "/duo/477128284-unfolded-landscape-0.webp",
+      "/duo/477128284-unfolded-landscape-1.webp",
+      "/duo/477128284-unfolded-landscape-2.webp"
+    ]
+  },
+  "Nike": {
+    "header": "/headers/1095459556.webp"
+  },
+  "Yelp": {
+    "unfolded-portrait": [
+      "/duo/284910350-unfolded-portrait-0.webp",
+      "/duo/284910350-unfolded-portrait-1.webp",
+      "/duo/284910350-unfolded-portrait-2.webp"
+    ]
+  },
+  "Canva": {
+    "unfolded-landscape": [
+      "/duo/897446215-unfolded-landscape-0.webp",
+      "/duo/897446215-unfolded-landscape-1.webp",
+      "/duo/897446215-unfolded-landscape-2.webp"
+    ]
+  },
+  "Netflix": {
+    "header": "/headers/363590051.webp",
+    "unfolded-landscape": [
+      "/duo/363590051-unfolded-landscape-0.webp",
+      "/duo/363590051-unfolded-landscape-1.webp",
+      "/duo/363590051-unfolded-landscape-2.webp"
+    ]
+  },
+  "Telegram Messenger": {
+    "unfolded-landscape": [
+      "/duo/686449807-unfolded-landscape-0.webp"
+    ],
+    "folded-portrait": [
+      "/duo/686449807-folded-portrait-0.webp",
+      "/duo/686449807-folded-portrait-1.webp"
+    ]
+  },
+  "Cash App": {
+    "unfolded-landscape": [
+      "/duo/711923939-unfolded-landscape-0.webp",
+      "/duo/711923939-unfolded-landscape-1.webp",
+      "/duo/711923939-unfolded-landscape-2.webp"
+    ],
+    "folded-portrait": [
+      "/duo/711923939-folded-portrait-0.webp"
+    ]
+  },
+  "Amazon Shopping": {
+    "header": "/headers/297606951.webp"
+  },
+  "Microsoft Teams": {
+    "unfolded-landscape": [
+      "/duo/1113153706-unfolded-landscape-0.webp",
+      "/duo/1113153706-unfolded-landscape-1.webp",
+      "/duo/1113153706-unfolded-landscape-2.webp"
+    ]
+  },
+  "Transit": {
+    "header": "/headers/498151501.webp"
+  },
+  "The Wall Street Journal": {
+    "header": "/headers/364387007.webp"
+  },
+  "LaunchBuddy: App Planner": {
+    "header": "/headers/1615169630.webp"
+  },
+  "The New Yorker": {
+    "header": "/headers/1081530898.webp"
+  },
+  "Adobe Express: Create Anything": {
+    "header": "/headers/1051937863.webp"
+  },
+  "3D modeling: Design my model": {
+    "header": "/headers/1583923782.webp"
+  },
+  "Anatomy Learning - 3D Atlas": {
+    "header": "/headers/1593953398.webp"
+  },
+  "AMBOSS Medical Knowledge": {
+    "header": "/headers/1169487026.webp"
+  },
+  "Complete Anatomy for iPhone": {
+    "header": "/headers/1309253074.webp"
+  },
+  "Book Tracker: Bookshelf & TBR": {
+    "header": "/headers/1491660771.webp"
+  },
+  "Hello Weather": {
+    "unfolded-landscape": [
+      "/duo/978393692-unfolded-landscape-0.webp",
+      "/duo/978393692-unfolded-landscape-1.webp"
+    ]
+  },
+  "MyRadar Accurate Weather Radar": {
+    "unfolded-landscape": [
+      "/duo/322439990-unfolded-landscape-0.webp",
+      "/duo/322439990-unfolded-landscape-1.webp"
+    ],
+    "unfolded-portrait": [
+      "/duo/322439990-unfolded-portrait-0.webp"
+    ],
+    "folded-portrait": [
+      "/duo/322439990-folded-portrait-0.webp"
+    ]
+  },
+  "CyberGhost: Safe & Private VPN": {
+    "header": "/store/583009522-header.webp"
   },
   "Target: Shop. Style. Save.": {
     "header": "/headers/297430070.webp",
-    "headerSource": "App Store"
-  },
-  "Amazon Shopping": {
-    "header": "/headers/297606951.webp",
-    "headerSource": "App Store"
-  },
-  "WhatsApp": {
-    "header": "/headers/310633997.webp",
-    "headerSource": "App Store"
+    "folded-portrait": [
+      "/store/297430070-folded-portrait-0.webp",
+      "/store/297430070-folded-portrait-1.webp"
+    ]
   },
   "Zillow Real Estate & Rentals": {
-    "header": "/headers/310738695.webp",
-    "headerSource": "App Store"
+    "header": "/headers/310738695.webp"
   },
   "Chess.com - Play and Learn": {
-    "header": "/headers/329218549.webp",
-    "headerSource": "App Store"
+    "header": "/headers/329218549.webp"
   },
   "Starbucks": {
-    "header": "/headers/331177714.webp",
-    "headerSource": "App Store"
+    "header": "/headers/331177714.webp"
   },
   "CNN: Live & Breaking News": {
-    "header": "/headers/331786748.webp",
-    "headerSource": "App Store"
+    "header": "/headers/331786748.webp"
   },
   "Walmart: Shopping & Savings": {
     "header": "/headers/338137227.webp",
-    "headerSource": "App Store",
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/338137227-unfolded-landscape-0.webp",
       "/duo/338137227-unfolded-landscape-1.webp"
@@ -966,91 +714,45 @@
     ]
   },
   "Southwest Airlines: Travel App": {
-    "header": "/headers/344542975.webp",
-    "headerSource": "App Store"
-  },
-  "Netflix": {
-    "header": "/headers/363590051.webp",
-    "headerSource": "App Store",
-    "duoSource": "App Store",
-    "unfolded-landscape": [
-      "/duo/363590051-unfolded-landscape-0.webp",
-      "/duo/363590051-unfolded-landscape-1.webp",
-      "/duo/363590051-unfolded-landscape-2.webp"
-    ]
-  },
-  "The Wall Street Journal": {
-    "header": "/headers/364387007.webp",
-    "headerSource": "App Store"
+    "header": "/headers/344542975.webp"
   },
   "American Airlines": {
     "header": "/headers/382698565.webp",
-    "headerSource": "App Store",
-    "duoSource": "App Store",
     "folded-portrait": [
       "/duo/382698565-folded-portrait-0.webp",
       "/duo/382698565-folded-portrait-1.webp"
     ]
   },
   "Fly Delta": {
-    "header": "/headers/388491656.webp",
-    "headerSource": "App Store"
+    "header": "/headers/388491656.webp"
   },
   "NFL": {
-    "header": "/headers/389781154.webp",
-    "headerSource": "App Store"
-  },
-  "Instagram": {
-    "header": "/headers/389801252.webp",
-    "headerSource": "App Store",
-    "duoSource": "App Store",
-    "folded-landscape": [
-      "/duo/389801252-folded-landscape-0.webp",
-      "/duo/389801252-folded-landscape-1.webp"
-    ]
+    "header": "/headers/389781154.webp"
   },
   "Capital One Mobile": {
-    "header": "/headers/407558537.webp",
-    "headerSource": "App Store"
+    "header": "/headers/407558537.webp"
   },
   "Expedia: Hotels, Flights, Cars": {
-    "header": "/headers/427916203.webp",
-    "headerSource": "App Store"
+    "header": "/headers/427916203.webp"
   },
   "Roblox": {
-    "header": "/headers/431946152.webp",
-    "headerSource": "App Store"
+    "header": "/headers/431946152.webp"
   },
   "United Airlines": {
     "header": "/headers/449945214.webp",
-    "headerSource": "App Store"
-  },
-  "Marriott Bonvoy: Book Hotels": {
-    "header": "/headers/455004730.webp",
-    "headerSource": "App Store"
-  },
-  "Citymapper: All Live Transit": {
-    "header": "/headers/469463298.webp",
-    "headerSource": "App Store"
-  },
-  "Etsy": {
-    "header": "/headers/477128284.webp",
-    "headerSource": "App Store",
-    "duoSource": "App Store",
-    "unfolded-landscape": [
-      "/duo/477128284-unfolded-landscape-0.webp",
-      "/duo/477128284-unfolded-landscape-1.webp",
-      "/duo/477128284-unfolded-landscape-2.webp"
+    "folded-portrait": [
+      "/store/449945214-folded-portrait-0.webp",
+      "/store/449945214-folded-portrait-1.webp"
     ]
   },
-  "Fishbrain": {
-    "header": "/headers/477967747.webp",
-    "headerSource": "App Store"
+  "Marriott Bonvoy: Book Hotels": {
+    "header": "/headers/455004730.webp"
+  },
+  "Citymapper: All Live Transit": {
+    "header": "/headers/469463298.webp"
   },
   "Edjing Mix: DJ Music Mixer App": {
     "header": "/headers/493226494.webp",
-    "headerSource": "App Store",
-    "duoSource": "App Store",
     "unfolded-portrait": [
       "/duo/493226494-unfolded-portrait-0.webp",
       "/duo/493226494-unfolded-portrait-1.webp",
@@ -1059,14 +761,8 @@
       "/duo/493226494-unfolded-portrait-4.webp"
     ]
   },
-  "Transit": {
-    "header": "/headers/498151501.webp",
-    "headerSource": "App Store"
-  },
   "SpotHero: #1 Rated Parking App": {
     "header": "/headers/499097243.webp",
-    "headerSource": "App Store",
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/499097243-unfolded-landscape-0.webp",
       "/duo/499097243-unfolded-landscape-1.webp",
@@ -1075,8 +771,6 @@
   },
   "Depop - Buy & Sell Clothes": {
     "header": "/headers/518684914.webp",
-    "headerSource": "App Store",
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/518684914-unfolded-landscape-0.webp",
       "/duo/518684914-unfolded-landscape-1.webp",
@@ -1084,38 +778,26 @@
     ]
   },
   "ZipRecruiter Job Search": {
-    "header": "/headers/541933937.webp",
-    "headerSource": "App Store"
+    "header": "/headers/541933937.webp"
   },
   "Amazon Prime Video": {
     "header": "/headers/545519333.webp",
-    "headerSource": "App Store",
-    "duoSource": "App Store",
     "folded-portrait": [
       "/duo/545519333-folded-portrait-0.webp",
       "/duo/545519333-folded-portrait-1.webp"
     ]
   },
   "Tinder Dating App: Date & Chat": {
-    "header": "/headers/547702041.webp",
-    "headerSource": "App Store"
+    "header": "/headers/547702041.webp"
   },
   "Turo — Better car rental": {
-    "header": "/headers/555063314.webp",
-    "headerSource": "App Store"
-  },
-  "Duolingo": {
-    "header": "/headers/570060128.webp",
-    "headerSource": "App Store"
+    "header": "/headers/555063314.webp"
   },
   "Township": {
-    "header": "/headers/638689075.webp",
-    "headerSource": "App Store"
+    "header": "/headers/638689075.webp"
   },
   "Apple Developer": {
     "header": "/headers/640199958.webp",
-    "headerSource": "App Store",
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/640199958-unfolded-landscape-0.webp"
     ],
@@ -1125,133 +807,55 @@
     ]
   },
   "TikTok - Videos, Shop & LIVE": {
-    "header": "/headers/835599320.webp",
-    "headerSource": "App Store"
+    "header": "/headers/835599320.webp"
   },
   "Lightroom Photo Editor & Video": {
-    "header": "/headers/878783582.webp",
-    "headerSource": "App Store"
-  },
-  "Hopper": {
-    "header": "/headers/904052407.webp",
-    "headerSource": "App Store"
-  },
-  "Revolut": {
-    "header": "/headers/932493382.webp",
-    "headerSource": "App Store"
+    "header": "/headers/878783582.webp"
   },
   "Microsoft Outlook": {
     "header": "/headers/951937596.webp",
-    "headerSource": "App Store",
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/951937596-unfolded-landscape-0.webp",
       "/duo/951937596-unfolded-landscape-1.webp",
       "/duo/951937596-unfolded-landscape-2.webp"
     ]
   },
-  "Paste": {
-    "header": "/headers/967805235.webp",
-    "headerSource": "App Store"
-  },
   "Flo Cycle & Period Tracker": {
-    "header": "/headers/1038369065.webp",
-    "headerSource": "App Store"
+    "header": "/headers/1038369065.webp"
   },
   "NimbleRx": {
-    "header": "/headers/1047798731.webp",
-    "headerSource": "App Store"
-  },
-  "Adobe Express: Create Anything": {
-    "header": "/headers/1051937863.webp",
-    "headerSource": "App Store"
-  },
-  "Monzo": {
-    "header": "/headers/1052238659.webp",
-    "headerSource": "App Store"
+    "header": "/headers/1047798731.webp"
   },
   "Too Good To Go: End Food Waste": {
-    "header": "/headers/1060683933.webp",
-    "headerSource": "App Store"
-  },
-  "Reddit": {
-    "header": "/headers/1064216828.webp",
-    "headerSource": "App Store",
-    "duoSource": "App Store",
-    "folded-portrait": [
-      "/duo/1064216828-folded-portrait-0.webp",
-      "/duo/1064216828-folded-portrait-1.webp"
-    ]
-  },
-  "The New Yorker": {
-    "header": "/headers/1081530898.webp",
-    "headerSource": "App Store"
-  },
-  "Nike": {
-    "header": "/headers/1095459556.webp",
-    "headerSource": "App Store"
+    "header": "/headers/1060683933.webp"
   },
   "Klarna: Smarter everyday money": {
-    "header": "/headers/1115120118.webp",
-    "headerSource": "App Store"
+    "header": "/headers/1115120118.webp"
   },
   "Apple Support": {
-    "header": "/headers/1130498044.webp",
-    "headerSource": "App Store"
-  },
-  "Filtru": {
-    "header": "/headers/1150921819.webp",
-    "headerSource": "App Store"
-  },
-  "Dogo": {
-    "header": "/headers/1153294767.webp",
-    "headerSource": "App Store"
-  },
-  "AMBOSS Medical Knowledge": {
-    "header": "/headers/1169487026.webp",
-    "headerSource": "App Store"
+    "header": "/headers/1130498044.webp"
   },
   "Microsoft Edge": {
-    "header": "/headers/1288723196.webp",
-    "headerSource": "App Store"
-  },
-  "Complete Anatomy for iPhone": {
-    "header": "/headers/1309253074.webp",
-    "headerSource": "App Store"
-  },
-  "Endel": {
-    "header": "/headers/1346247457.webp",
-    "headerSource": "App Store"
+    "header": "/headers/1288723196.webp"
   },
   "Translate Now - AI Translator": {
     "header": "/headers/1348028646.webp",
-    "headerSource": "App Store",
-    "duoSource": "App Store",
     "folded-portrait": [
       "/duo/1348028646-folded-portrait-0.webp",
       "/duo/1348028646-folded-portrait-1.webp"
     ]
   },
   "UnitedHealthcare": {
-    "header": "/headers/1348316600.webp",
-    "headerSource": "App Store"
-  },
-  "Savee — Inspiration for you": {
-    "header": "/headers/1375238218.webp",
-    "headerSource": "App Store"
+    "header": "/headers/1348316600.webp"
   },
   "Galatea: Audio Stories & Books": {
-    "header": "/headers/1380362212.webp",
-    "headerSource": "App Store"
+    "header": "/headers/1380362212.webp"
   },
   "Hallow: Prayer & Meditation": {
-    "header": "/headers/1405323394.webp",
-    "headerSource": "App Store"
+    "header": "/headers/1405323394.webp"
   },
   "Scriptable": {
     "header": "/headers/1405459188.webp",
-    "headerSource": "App Store",
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/1405459188-unfolded-landscape-0.webp",
       "/duo/1405459188-unfolded-landscape-1.webp",
@@ -1263,33 +867,16 @@
     ]
   },
   "Dazz Cam - Vintage Camera": {
-    "header": "/headers/1422471180.webp",
-    "headerSource": "App Store"
+    "header": "/headers/1422471180.webp"
   },
   "Drive Weather": {
-    "header": "/headers/1424517685.webp",
-    "headerSource": "App Store"
-  },
-  "Commons": {
-    "header": "/headers/1438446236.webp",
-    "headerSource": "App Store"
-  },
-  "Goodnotes": {
-    "header": "/headers/1444383602.webp",
-    "headerSource": "App Store"
+    "header": "/headers/1424517685.webp"
   },
   "Disney+": {
-    "header": "/headers/1446075923.webp",
-    "headerSource": "App Store"
-  },
-  "Polestar": {
-    "header": "/headers/1451196635.webp",
-    "headerSource": "App Store"
+    "header": "/headers/1446075923.webp"
   },
   "Weather on the Way": {
     "header": "/headers/1471394318.webp",
-    "headerSource": "App Store",
-    "duoSource": "App Store",
     "unfolded-portrait": [
       "/duo/1471394318-unfolded-portrait-0.webp"
     ],
@@ -1303,57 +890,25 @@
     ]
   },
   "onX Offroad: Trail Maps & GPS": {
-    "header": "/headers/1475112177.webp",
-    "headerSource": "App Store"
-  },
-  "Book Tracker: Bookshelf & TBR": {
-    "header": "/headers/1491660771.webp",
-    "headerSource": "App Store"
-  },
-  "CapCut": {
-    "header": "/headers/1500855883.webp",
-    "headerSource": "App Store"
+    "header": "/headers/1475112177.webp"
   },
   "GoodNovel - Booktok, Stories": {
-    "header": "/headers/1503128132.webp",
-    "headerSource": "App Store"
+    "header": "/headers/1503128132.webp"
   },
   "Themify - Widget & Icon Themes": {
-    "header": "/headers/1534126062.webp",
-    "headerSource": "App Store"
+    "header": "/headers/1534126062.webp"
   },
   "FOX Weather: Daily Forecasts": {
-    "header": "/headers/1559236118.webp",
-    "headerSource": "App Store"
-  },
-  "3D modeling: Design my model": {
-    "header": "/headers/1583923782.webp",
-    "headerSource": "App Store"
-  },
-  "Anatomy Learning - 3D Atlas": {
-    "header": "/headers/1593953398.webp",
-    "headerSource": "App Store"
-  },
-  "Locket": {
-    "header": "/headers/1600525061.webp",
-    "headerSource": "App Store"
+    "header": "/headers/1559236118.webp"
   },
   "Collectr - TCG Collector App": {
-    "header": "/headers/1603892248.webp",
-    "headerSource": "App Store"
-  },
-  "LaunchBuddy: App Planner": {
-    "header": "/headers/1615169630.webp",
-    "headerSource": "App Store"
+    "header": "/headers/1603892248.webp"
   },
   "Mico - Widget & Live Wallpaper": {
-    "header": "/headers/1640653011.webp",
-    "headerSource": "App Store"
+    "header": "/headers/1640653011.webp"
   },
   "Temu: Shop Like a Billionaire": {
     "header": "/headers/1641486558.webp",
-    "headerSource": "App Store",
-    "duoSource": "App Store",
     "unfolded-portrait": [
       "/duo/1641486558-unfolded-portrait-0.webp",
       "/duo/1641486558-unfolded-portrait-1.webp"
@@ -1366,53 +921,27 @@
       "/duo/1641486558-folded-portrait-1.webp"
     ]
   },
-  "chilli": {
-    "header": "/headers/1645549437.webp",
-    "headerSource": "App Store"
-  },
   "CoinIn: Coin Scan Identifier": {
-    "header": "/headers/1672111368.webp",
-    "headerSource": "App Store"
+    "header": "/headers/1672111368.webp"
   },
   "GlobalComix": {
-    "header": "/headers/6444957733.webp",
-    "headerSource": "App Store"
+    "header": "/headers/6444957733.webp"
   },
   "Daily Relics": {
     "header": "/headers/6451397295.webp",
-    "headerSource": "App Store",
-    "duoSource": "App Store",
     "folded-portrait": [
       "/duo/6451397295-folded-portrait-0.webp",
       "/duo/6451397295-folded-portrait-1.webp"
     ]
   },
-  "Claude by Anthropic": {
-    "header": "/headers/6473753684.webp",
-    "headerSource": "App Store",
-    "duoSource": "App Store",
-    "unfolded-landscape": [
-      "/duo/6473753684-unfolded-landscape-0.webp",
-      "/duo/6473753684-unfolded-landscape-1.webp",
-      "/duo/6473753684-unfolded-landscape-2.webp"
-    ]
-  },
   "Edits: Video Editor": {
-    "header": "/headers/6738967378.webp",
-    "headerSource": "App Store"
+    "header": "/headers/6738967378.webp"
   },
   "Giggles: Collect a Trend": {
-    "header": "/headers/6740692268.webp",
-    "headerSource": "App Store"
-  },
-  "Comet": {
-    "header": "/headers/6748622471.webp",
-    "headerSource": "App Store"
+    "header": "/headers/6740692268.webp"
   },
   "frenzy - friends only": {
     "header": "/headers/6753807741.webp",
-    "headerSource": "App Store",
-    "duoSource": "App Store",
     "folded-portrait": [
       "/duo/6753807741-folded-portrait-0.webp",
       "/duo/6753807741-folded-portrait-1.webp"
@@ -1420,8 +949,6 @@
   },
   "Muse from Meta": {
     "header": "/headers/6760173601.webp",
-    "headerSource": "App Store",
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6760173601-unfolded-landscape-0.webp",
       "/duo/6760173601-unfolded-landscape-1.webp",
@@ -1434,8 +961,6 @@
   },
   "Health100": {
     "header": "/headers/6760536822.webp",
-    "headerSource": "App Store",
-    "duoSource": "App Store",
     "unfolded-portrait": [
       "/duo/6760536822-unfolded-portrait-0.webp",
       "/duo/6760536822-unfolded-portrait-1.webp",
@@ -1443,17 +968,13 @@
     ]
   },
   "Meowdoku!": {
-    "header": "/headers/6761760135.webp",
-    "headerSource": "App Store"
+    "header": "/headers/6761760135.webp"
   },
   "FreeAudiobooks: Listen Now": {
-    "header": "/headers/6773306508.webp",
-    "headerSource": "App Store"
+    "header": "/headers/6773306508.webp"
   },
   "OpenCode": {
     "header": "/headers/6788226734.webp",
-    "headerSource": "App Store",
-    "duoSource": "App Store",
     "unfolded-portrait": [
       "/duo/6788226734-unfolded-portrait-0.webp",
       "/duo/6788226734-unfolded-portrait-1.webp",
@@ -1461,25 +982,23 @@
     ]
   },
   "Inc42: Startup News & Data": {
-    "header": "/headers/6789025146.webp",
-    "headerSource": "App Store"
+    "header": "/headers/6789025146.webp"
   },
   "Antigravity: Mobile Editor": {
-    "header": "/headers/6821066394.webp",
-    "headerSource": "App Store"
+    "header": "/headers/6821066394.webp"
   },
   "GeoShare : GPS Tracker": {
-    "header": "/headers/6822730153.webp",
-    "headerSource": "App Store"
+    "header": "/headers/6822730153.webp"
   },
   "Google Antigravity": {
     "header": "/headers/6825611661.webp",
-    "headerSource": "App Store"
+    "folded-portrait": [
+      "/store/6825611661-folded-portrait-0.webp",
+      "/store/6825611661-folded-portrait-1.webp"
+    ]
   },
   "PodTunes": {
     "header": "/headers/6840256769.webp",
-    "headerSource": "App Store",
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6840256769-unfolded-landscape-0.webp",
       "/duo/6840256769-unfolded-landscape-1.webp",
@@ -1491,11 +1010,9 @@
     ]
   },
   "Juma Weather": {
-    "header": "/headers/6847846352.webp",
-    "headerSource": "App Store"
+    "header": "/headers/6847846352.webp"
   },
   "Google": {
-    "duoSource": "App Store",
     "folded-landscape": [
       "/duo/284815942-folded-landscape-0.webp"
     ],
@@ -1503,16 +1020,7 @@
       "/duo/284815942-folded-portrait-0.webp"
     ]
   },
-  "Yelp": {
-    "duoSource": "App Store",
-    "unfolded-portrait": [
-      "/duo/284910350-unfolded-portrait-0.webp",
-      "/duo/284910350-unfolded-portrait-1.webp",
-      "/duo/284910350-unfolded-portrait-2.webp"
-    ]
-  },
   "Universalis": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/284942719-unfolded-landscape-0.webp",
       "/duo/284942719-unfolded-landscape-1.webp"
@@ -1526,35 +1034,13 @@
     ]
   },
   "Amazon Kindle: Reading App": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/302584613-unfolded-landscape-0.webp",
       "/duo/302584613-unfolded-landscape-1.webp",
       "/duo/302584613-unfolded-landscape-2.webp"
     ]
   },
-  "MyRadar Accurate Weather Radar": {
-    "duoSource": "App Store",
-    "unfolded-landscape": [
-      "/duo/322439990-unfolded-landscape-0.webp",
-      "/duo/322439990-unfolded-landscape-1.webp"
-    ],
-    "unfolded-portrait": [
-      "/duo/322439990-unfolded-portrait-0.webp"
-    ],
-    "folded-portrait": [
-      "/duo/322439990-folded-portrait-0.webp"
-    ]
-  },
-  "Spotify": {
-    "duoSource": "App Store",
-    "folded-portrait": [
-      "/duo/324684580-folded-portrait-0.webp",
-      "/duo/324684580-folded-portrait-1.webp"
-    ]
-  },
   "Crunchyroll": {
-    "duoSource": "App Store",
     "unfolded-portrait": [
       "/duo/329913454-unfolded-portrait-0.webp",
       "/duo/329913454-unfolded-portrait-1.webp"
@@ -1565,7 +1051,6 @@
     ]
   },
   "Sun Seeker - Sunlight Tracker": {
-    "duoSource": "App Store",
     "unfolded-portrait": [
       "/duo/330247123-unfolded-portrait-0.webp",
       "/duo/330247123-unfolded-portrait-1.webp",
@@ -1576,7 +1061,6 @@
     ]
   },
   "微博": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/350962117-unfolded-landscape-0.webp",
       "/duo/350962117-unfolded-landscape-1.webp",
@@ -1586,7 +1070,6 @@
     ]
   },
   "Flipboard: The Social Magazine": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/358801284-unfolded-landscape-0.webp",
       "/duo/358801284-unfolded-landscape-1.webp",
@@ -1594,35 +1077,13 @@
     ]
   },
   "Living Earth - Clock & Weather": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/379869627-unfolded-landscape-0.webp",
       "/duo/379869627-unfolded-landscape-1.webp",
       "/duo/379869627-unfolded-landscape-2.webp"
     ]
   },
-  "Airbnb": {
-    "duoSource": "App Store",
-    "unfolded-landscape": [
-      "/duo/401626263-unfolded-landscape-0.webp"
-    ],
-    "folded-portrait": [
-      "/duo/401626263-folded-portrait-0.webp"
-    ]
-  },
-  "AllTrails": {
-    "duoSource": "App Store",
-    "unfolded-landscape": [
-      "/duo/405075943-unfolded-landscape-0.webp",
-      "/duo/405075943-unfolded-landscape-1.webp"
-    ],
-    "folded-portrait": [
-      "/duo/405075943-folded-portrait-0.webp",
-      "/duo/405075943-folded-portrait-1.webp"
-    ]
-  },
   "Google Translate": {
-    "duoSource": "App Store",
     "unfolded-portrait": [
       "/duo/414706506-unfolded-portrait-0.webp"
     ],
@@ -1635,18 +1096,7 @@
       "/duo/414706506-folded-portrait-1.webp"
     ]
   },
-  "Strava": {
-    "duoSource": "App Store",
-    "unfolded-landscape": [
-      "/duo/426826309-unfolded-landscape-0.webp",
-      "/duo/426826309-unfolded-landscape-1.webp"
-    ],
-    "folded-portrait": [
-      "/duo/426826309-folded-portrait-0.webp"
-    ]
-  },
   "KaraFun: Karaoke, Battle, Quiz": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/431050674-unfolded-landscape-0.webp",
       "/duo/431050674-unfolded-landscape-1.webp",
@@ -1656,7 +1106,6 @@
     ]
   },
   "QQ": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/444934666-unfolded-landscape-0.webp",
       "/duo/444934666-unfolded-landscape-1.webp",
@@ -1665,7 +1114,6 @@
     ]
   },
   "Taco Bell Fast Food & Delivery": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/497387361-unfolded-landscape-0.webp",
       "/duo/497387361-unfolded-landscape-1.webp",
@@ -1673,7 +1121,6 @@
     ]
   },
   "HP 12c Financial Calculator": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/503641946-unfolded-landscape-0.webp"
     ],
@@ -1682,7 +1129,6 @@
     ]
   },
   "FTPManager Pro": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/522627917-unfolded-landscape-0.webp",
       "/duo/522627917-unfolded-landscape-1.webp",
@@ -1693,7 +1139,6 @@
     ]
   },
   "Fieldrunners 2": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/527358348-unfolded-landscape-0.webp",
       "/duo/527358348-unfolded-landscape-1.webp",
@@ -1709,34 +1154,7 @@
       "/duo/527358348-unfolded-portrait-4.webp"
     ]
   },
-  "Lyft": {
-    "duoSource": "App Store",
-    "unfolded-landscape": [
-      "/duo/529379082-unfolded-landscape-0.webp",
-      "/duo/529379082-unfolded-landscape-1.webp"
-    ],
-    "folded-portrait": [
-      "/duo/529379082-folded-portrait-0.webp",
-      "/duo/529379082-folded-portrait-1.webp"
-    ]
-  },
-  "YouTube": {
-    "duoSource": "App Store",
-    "folded-portrait": [
-      "/duo/544007664-folded-portrait-0.webp",
-      "/duo/544007664-folded-portrait-1.webp"
-    ]
-  },
-  "Zoom": {
-    "duoSource": "App Store",
-    "unfolded-landscape": [
-      "/duo/546505307-unfolded-landscape-0.webp",
-      "/duo/546505307-unfolded-landscape-1.webp",
-      "/duo/546505307-unfolded-landscape-2.webp"
-    ]
-  },
   "Military Retirement": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/563082328-unfolded-landscape-0.webp",
       "/duo/563082328-unfolded-landscape-1.webp",
@@ -1747,7 +1165,6 @@
     ]
   },
   "minne": {
-    "duoSource": "App Store",
     "unfolded-portrait": [
       "/duo/563764220-unfolded-portrait-0.webp",
       "/duo/563764220-unfolded-portrait-1.webp"
@@ -1758,31 +1175,18 @@
     ]
   },
   "IT之家 - 快速全面客观的科技新闻头条快讯": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/570610859-unfolded-landscape-0.webp",
       "/duo/570610859-unfolded-landscape-1.webp"
     ]
   },
   "Monash FODMAP Diet": {
-    "duoSource": "App Store",
     "folded-portrait": [
       "/duo/586149216-folded-portrait-0.webp",
       "/duo/586149216-folded-portrait-1.webp"
     ]
   },
-  "Telegram Messenger": {
-    "duoSource": "App Store",
-    "unfolded-landscape": [
-      "/duo/686449807-unfolded-landscape-0.webp"
-    ],
-    "folded-portrait": [
-      "/duo/686449807-folded-portrait-0.webp",
-      "/duo/686449807-folded-portrait-1.webp"
-    ]
-  },
   "ARki: Room Planner & 3D Design": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/700695106-unfolded-landscape-0.webp",
       "/duo/700695106-unfolded-landscape-1.webp",
@@ -1791,19 +1195,7 @@
       "/duo/700695106-unfolded-landscape-4.webp"
     ]
   },
-  "Cash App": {
-    "duoSource": "App Store",
-    "unfolded-landscape": [
-      "/duo/711923939-unfolded-landscape-0.webp",
-      "/duo/711923939-unfolded-landscape-1.webp",
-      "/duo/711923939-unfolded-landscape-2.webp"
-    ],
-    "folded-portrait": [
-      "/duo/711923939-folded-portrait-0.webp"
-    ]
-  },
   "Pedometer++": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/712286167-unfolded-landscape-0.webp",
       "/duo/712286167-unfolded-landscape-1.webp",
@@ -1813,7 +1205,6 @@
     ]
   },
   "rednote": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/741292507-unfolded-landscape-0.webp",
       "/duo/741292507-unfolded-landscape-1.webp",
@@ -1823,7 +1214,6 @@
     ]
   },
   "Layout Photo Collage - Mixgram": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/785638228-unfolded-landscape-0.webp",
       "/duo/785638228-unfolded-landscape-1.webp",
@@ -1833,7 +1223,6 @@
     ]
   },
   "FileBrowser Professional": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/854618029-unfolded-landscape-0.webp",
       "/duo/854618029-unfolded-landscape-1.webp",
@@ -1844,7 +1233,6 @@
     ]
   },
   "Board Game Stats": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/892542000-unfolded-landscape-0.webp",
       "/duo/892542000-unfolded-landscape-1.webp",
@@ -1855,16 +1243,7 @@
       "/duo/892542000-folded-portrait-1.webp"
     ]
   },
-  "Canva": {
-    "duoSource": "App Store",
-    "unfolded-landscape": [
-      "/duo/897446215-unfolded-landscape-0.webp",
-      "/duo/897446215-unfolded-landscape-1.webp",
-      "/duo/897446215-unfolded-landscape-2.webp"
-    ]
-  },
   "World Clock Time Zone Widget": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/912698955-unfolded-landscape-0.webp",
       "/duo/912698955-unfolded-landscape-1.webp",
@@ -1873,15 +1252,7 @@
       "/duo/912698955-unfolded-landscape-4.webp"
     ]
   },
-  "Hello Weather": {
-    "duoSource": "App Store",
-    "unfolded-landscape": [
-      "/duo/978393692-unfolded-landscape-0.webp",
-      "/duo/978393692-unfolded-landscape-1.webp"
-    ]
-  },
   "EP Calipers": {
-    "duoSource": "App Store",
     "unfolded-portrait": [
       "/duo/982313078-unfolded-portrait-0.webp"
     ],
@@ -1894,7 +1265,6 @@
     ]
   },
   "Sneaky Sasquatch": {
-    "duoSource": "App Store",
     "unfolded-portrait": [
       "/duo/1098342019-unfolded-portrait-0.webp"
     ],
@@ -1906,16 +1276,7 @@
       "/duo/1098342019-unfolded-landscape-4.webp"
     ]
   },
-  "Microsoft Teams": {
-    "duoSource": "App Store",
-    "unfolded-landscape": [
-      "/duo/1113153706-unfolded-landscape-0.webp",
-      "/duo/1113153706-unfolded-landscape-1.webp",
-      "/duo/1113153706-unfolded-landscape-2.webp"
-    ]
-  },
   "RaceChrono Pro": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/1129429340-unfolded-landscape-0.webp",
       "/duo/1129429340-unfolded-landscape-1.webp",
@@ -1923,7 +1284,6 @@
     ]
   },
   "NobodySurf - Surfing Videos": {
-    "duoSource": "App Store",
     "unfolded-portrait": [
       "/duo/1146730002-unfolded-portrait-0.webp",
       "/duo/1146730002-unfolded-portrait-1.webp",
@@ -1932,7 +1292,6 @@
     ]
   },
   "Flow: Note Taking & Sketchbook": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/1271361459-unfolded-landscape-0.webp",
       "/duo/1271361459-unfolded-landscape-1.webp",
@@ -1942,7 +1301,6 @@
     ]
   },
   "Archery Success - Score & Plot": {
-    "duoSource": "App Store",
     "unfolded-portrait": [
       "/duo/1289128334-unfolded-portrait-0.webp",
       "/duo/1289128334-unfolded-portrait-1.webp",
@@ -1954,7 +1312,6 @@
     ]
   },
   "Code Runner Pro: CPR Timer": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/1318832552-unfolded-landscape-0.webp",
       "/duo/1318832552-unfolded-landscape-1.webp"
@@ -1965,7 +1322,6 @@
     ]
   },
   "Portal - Escape Into Nature": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/1436994560-unfolded-landscape-0.webp",
       "/duo/1436994560-unfolded-landscape-1.webp",
@@ -1975,7 +1331,6 @@
     ]
   },
   "Scanner+ Scan PDF Documents": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/1439227535-unfolded-landscape-0.webp",
       "/duo/1439227535-unfolded-landscape-1.webp"
@@ -1986,7 +1341,6 @@
     ]
   },
   "Liftin' - Gym Workout Tracker": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/1445041669-unfolded-landscape-0.webp",
       "/duo/1445041669-unfolded-landscape-1.webp"
@@ -2000,7 +1354,6 @@
     ]
   },
   "GoodLinks: Read Later": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/1474335294-unfolded-landscape-0.webp",
       "/duo/1474335294-unfolded-landscape-1.webp",
@@ -2012,7 +1365,6 @@
     ]
   },
   "To Do List - Reminders & Tasks": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/1476066606-unfolded-landscape-0.webp",
       "/duo/1476066606-unfolded-landscape-1.webp",
@@ -2025,7 +1377,6 @@
     ]
   },
   "Everlog: Daily Journal & Diary": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/1519935634-unfolded-landscape-0.webp",
       "/duo/1519935634-unfolded-landscape-1.webp",
@@ -2035,7 +1386,6 @@
     ]
   },
   "Mockup - UI/UX Design": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/1527554407-unfolded-landscape-0.webp",
       "/duo/1527554407-unfolded-landscape-1.webp",
@@ -2044,7 +1394,6 @@
     ]
   },
   "Pedi QuikCalc 5": {
-    "duoSource": "App Store",
     "unfolded-portrait": [
       "/duo/1539994807-unfolded-portrait-0.webp",
       "/duo/1539994807-unfolded-portrait-1.webp",
@@ -2056,7 +1405,6 @@
     ]
   },
   "Resolutioner": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/1563852783-unfolded-landscape-0.webp",
       "/duo/1563852783-unfolded-landscape-1.webp",
@@ -2068,7 +1416,6 @@
     ]
   },
   "Obscura — Pro Camera": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/1579306989-unfolded-landscape-0.webp",
       "/duo/1579306989-unfolded-landscape-1.webp",
@@ -2078,7 +1425,6 @@
     ]
   },
   "Praktika – AI Language Tutor": {
-    "duoSource": "App Store",
     "unfolded-portrait": [
       "/duo/1624701477-unfolded-portrait-0.webp",
       "/duo/1624701477-unfolded-portrait-1.webp",
@@ -2088,14 +1434,12 @@
     ]
   },
   "CellWalk": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/1627776848-unfolded-landscape-0.webp",
       "/duo/1627776848-unfolded-landscape-1.webp"
     ]
   },
   "BestNovel: Read Romance Novels": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/1628300409-unfolded-landscape-0.webp",
       "/duo/1628300409-unfolded-landscape-1.webp",
@@ -2103,7 +1447,7 @@
     ]
   },
   "Kalshi: Trade Sports & Events": {
-    "duoSource": "App Store",
+    "header": "/store/1632713844-header.webp",
     "unfolded-landscape": [
       "/duo/1632713844-unfolded-landscape-0.webp",
       "/duo/1632713844-unfolded-landscape-1.webp"
@@ -2113,7 +1457,6 @@
     ]
   },
   "GalacticAR: Space Sim & Quiz": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/1666796447-unfolded-landscape-0.webp",
       "/duo/1666796447-unfolded-landscape-1.webp",
@@ -2123,14 +1466,12 @@
     ]
   },
   "Scroll The Bible": {
-    "duoSource": "App Store",
     "folded-landscape": [
       "/duo/6756558351-folded-landscape-0.webp",
       "/duo/6756558351-folded-landscape-1.webp"
     ]
   },
   "Little Authors Club": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6753896965-unfolded-landscape-0.webp",
       "/duo/6753896965-unfolded-landscape-1.webp",
@@ -2140,7 +1481,6 @@
     ]
   },
   "Quire: EPUB & Ebook Reader": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6811309776-unfolded-landscape-0.webp",
       "/duo/6811309776-unfolded-landscape-1.webp",
@@ -2150,7 +1490,6 @@
     ]
   },
   "Cold Call X: Sales Dialer": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6751245004-unfolded-landscape-0.webp"
     ],
@@ -2163,7 +1502,6 @@
     ]
   },
   "HTML to App": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6796812125-unfolded-landscape-0.webp",
       "/duo/6796812125-unfolded-landscape-1.webp",
@@ -2175,7 +1513,6 @@
     ]
   },
   "GenK: Daily Learning & Quiz": {
-    "duoSource": "App Store",
     "unfolded-portrait": [
       "/duo/6612027371-unfolded-portrait-0.webp",
       "/duo/6612027371-unfolded-portrait-1.webp",
@@ -2188,7 +1525,6 @@
     ]
   },
   "Seismic tracker": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6740165946-unfolded-landscape-0.webp",
       "/duo/6740165946-unfolded-landscape-1.webp",
@@ -2199,7 +1535,6 @@
     ]
   },
   "Tiny Computers": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6816896250-unfolded-landscape-0.webp",
       "/duo/6816896250-unfolded-landscape-1.webp",
@@ -2209,7 +1544,6 @@
     ]
   },
   "Fold & Squish: Butterfly Paint": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6822789179-unfolded-landscape-0.webp",
       "/duo/6822789179-unfolded-landscape-1.webp",
@@ -2219,7 +1553,6 @@
     ]
   },
   "Bevnap: Cocktail Recipes": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6744274650-unfolded-landscape-0.webp",
       "/duo/6744274650-unfolded-landscape-1.webp",
@@ -2231,7 +1564,6 @@
     ]
   },
   "Mealie - Recipe & Meal Planner": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6762080217-unfolded-landscape-0.webp",
       "/duo/6762080217-unfolded-landscape-1.webp",
@@ -2239,7 +1571,6 @@
     ]
   },
   "Recipes: Markdown Cookbook": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6809130052-unfolded-landscape-0.webp",
       "/duo/6809130052-unfolded-landscape-1.webp",
@@ -2247,7 +1578,6 @@
     ]
   },
   "ClickClack - Typing Trainer": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6740695697-unfolded-landscape-0.webp",
       "/duo/6740695697-unfolded-landscape-1.webp"
@@ -2261,7 +1591,6 @@
     ]
   },
   "A Slight Chance of Sawblades": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6444032878-unfolded-landscape-0.webp",
       "/duo/6444032878-unfolded-landscape-1.webp",
@@ -2274,7 +1603,6 @@
     ]
   },
   "Papelle": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6816144743-unfolded-landscape-0.webp",
       "/duo/6816144743-unfolded-landscape-1.webp",
@@ -2284,7 +1612,6 @@
     ]
   },
   "Penjo: Pencil Journal, Planner": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6446053076-unfolded-landscape-0.webp",
       "/duo/6446053076-unfolded-landscape-1.webp",
@@ -2300,7 +1627,6 @@
     ]
   },
   "Chardon Now": {
-    "duoSource": "App Store",
     "unfolded-portrait": [
       "/duo/6761315468-unfolded-portrait-0.webp",
       "/duo/6761315468-unfolded-portrait-1.webp",
@@ -2312,34 +1638,17 @@
     ]
   },
   "Local News - weather & alerts": {
-    "duoSource": "App Store",
     "folded-landscape": [
       "/duo/6812715247-folded-landscape-0.webp",
       "/duo/6812715247-folded-landscape-1.webp"
     ]
   },
-  "Suno": {
-    "duoSource": "App Store",
-    "unfolded-portrait": [
-      "/duo/6480136315-unfolded-portrait-0.webp"
-    ],
-    "unfolded-landscape": [
-      "/duo/6480136315-unfolded-landscape-0.webp",
-      "/duo/6480136315-unfolded-landscape-1.webp"
-    ],
-    "folded-portrait": [
-      "/duo/6480136315-folded-portrait-0.webp",
-      "/duo/6480136315-folded-portrait-1.webp"
-    ]
-  },
   "Alpin Quest PRO – Outdoor GPS": {
-    "duoSource": "App Store",
     "folded-landscape": [
       "/duo/6760764479-folded-landscape-0.webp"
     ]
   },
   "CamsAhead: Speed Camera Alerts": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6834954376-unfolded-landscape-0.webp",
       "/duo/6834954376-unfolded-landscape-1.webp",
@@ -2351,7 +1660,6 @@
     ]
   },
   "Pollster Pass": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6744908209-unfolded-landscape-0.webp",
       "/duo/6744908209-unfolded-landscape-1.webp",
@@ -2361,7 +1669,6 @@
     ]
   },
   "Reeder.": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6475002485-unfolded-landscape-0.webp",
       "/duo/6475002485-unfolded-landscape-1.webp",
@@ -2369,7 +1676,6 @@
     ]
   },
   "Franzbrötchen - Hamburg Guide": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6753984831-unfolded-landscape-0.webp",
       "/duo/6753984831-unfolded-landscape-1.webp",
@@ -2384,7 +1690,7 @@
     ]
   },
   "Live Translator - AI Translate": {
-    "duoSource": "App Store",
+    "header": "/store/6740606431-header.webp",
     "unfolded-landscape": [
       "/duo/6740606431-unfolded-landscape-0.webp",
       "/duo/6740606431-unfolded-landscape-1.webp",
@@ -2396,7 +1702,6 @@
     ]
   },
   "KRSUOR": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6443946717-unfolded-landscape-0.webp",
       "/duo/6443946717-unfolded-landscape-1.webp",
@@ -2404,7 +1709,6 @@
     ]
   },
   "Threads": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6446901002-unfolded-landscape-0.webp",
       "/duo/6446901002-unfolded-landscape-1.webp",
@@ -2416,7 +1720,6 @@
     ]
   },
   "PickleJar - Pickleball": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6821230924-unfolded-landscape-0.webp",
       "/duo/6821230924-unfolded-landscape-1.webp",
@@ -2428,7 +1731,6 @@
     ]
   },
   "SwingDraw: Golf Swing Analyzer": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6746954769-unfolded-landscape-0.webp",
       "/duo/6746954769-unfolded-landscape-1.webp",
@@ -2436,7 +1738,6 @@
     ]
   },
   "Overhead: Plane Tracker & ISS": {
-    "duoSource": "App Store",
     "unfolded-portrait": [
       "/duo/6782262384-unfolded-portrait-0.webp",
       "/duo/6782262384-unfolded-portrait-1.webp",
@@ -2447,16 +1748,7 @@
       "/duo/6782262384-unfolded-landscape-1.webp"
     ]
   },
-  "Tesla Robotaxi": {
-    "duoSource": "App Store",
-    "unfolded-portrait": [
-      "/duo/6744257048-unfolded-portrait-0.webp",
-      "/duo/6744257048-unfolded-portrait-1.webp",
-      "/duo/6744257048-unfolded-portrait-2.webp"
-    ]
-  },
   "Split Flap: Display Board": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6748541838-unfolded-landscape-0.webp",
       "/duo/6748541838-unfolded-landscape-1.webp"
@@ -2466,13 +1758,1315 @@
     ]
   },
   "Weather360 - Forecast": {
-    "duoSource": "App Store",
     "unfolded-landscape": [
       "/duo/6761504115-unfolded-landscape-0.webp",
       "/duo/6761504115-unfolded-landscape-1.webp",
       "/duo/6761504115-unfolded-landscape-2.webp",
       "/duo/6761504115-unfolded-landscape-3.webp",
       "/duo/6761504115-unfolded-landscape-4.webp"
+    ]
+  },
+  "iTimeSheet: Hours & Invoices": {
+    "unfolded-landscape": [
+      "/store/287629482-unfolded-landscape-0.webp",
+      "/store/287629482-unfolded-landscape-1.webp",
+      "/store/287629482-unfolded-landscape-2.webp",
+      "/store/287629482-unfolded-landscape-3.webp"
+    ]
+  },
+  "OpenTable": {
+    "unfolded-portrait": [
+      "/store/296581815-unfolded-portrait-0.webp",
+      "/store/296581815-unfolded-portrait-1.webp",
+      "/store/296581815-unfolded-portrait-2.webp"
+    ]
+  },
+  "AutoScout24: Buying & leasing": {
+    "unfolded-landscape": [
+      "/store/311785642-unfolded-landscape-0.webp",
+      "/store/311785642-unfolded-landscape-1.webp",
+      "/store/311785642-unfolded-landscape-2.webp",
+      "/store/311785642-unfolded-landscape-3.webp"
+    ]
+  },
+  "MyRadar Weather Radar Pro": {
+    "unfolded-landscape": [
+      "/store/325683306-unfolded-landscape-0.webp",
+      "/store/325683306-unfolded-landscape-1.webp"
+    ],
+    "unfolded-portrait": [
+      "/store/325683306-unfolded-portrait-0.webp"
+    ],
+    "folded-portrait": [
+      "/store/325683306-folded-portrait-0.webp"
+    ]
+  },
+  "Alipay - Simplify Your Life": {
+    "unfolded-landscape": [
+      "/store/333206289-unfolded-landscape-0.webp",
+      "/store/333206289-unfolded-landscape-1.webp",
+      "/store/333206289-unfolded-landscape-2.webp",
+      "/store/333206289-unfolded-landscape-3.webp"
+    ]
+  },
+  "MyFitnessPal: Calorie Counter": {
+    "folded-portrait": [
+      "/store/341232718-folded-portrait-0.webp",
+      "/store/341232718-folded-portrait-1.webp"
+    ]
+  },
+  "franceinfo: l’info en continu": {
+    "unfolded-landscape": [
+      "/store/348684697-unfolded-landscape-0.webp",
+      "/store/348684697-unfolded-landscape-1.webp"
+    ]
+  },
+  "PeakFinder": {
+    "unfolded-portrait": [
+      "/store/357421934-unfolded-portrait-0.webp",
+      "/store/357421934-unfolded-portrait-1.webp",
+      "/store/357421934-unfolded-portrait-2.webp"
+    ]
+  },
+  "Plane Finder ⁃ Flight Tracker": {
+    "unfolded-landscape": [
+      "/store/361273585-unfolded-landscape-0.webp",
+      "/store/361273585-unfolded-landscape-1.webp",
+      "/store/361273585-unfolded-landscape-2.webp",
+      "/store/361273585-unfolded-landscape-3.webp"
+    ]
+  },
+  "Red Bull TV: Watch Live Events": {
+    "unfolded-landscape": [
+      "/store/364269164-unfolded-landscape-0.webp",
+      "/store/364269164-unfolded-landscape-1.webp",
+      "/store/364269164-unfolded-landscape-2.webp",
+      "/store/364269164-unfolded-landscape-3.webp"
+    ]
+  },
+  "ParkMobile: Park. Pay. Go.": {
+    "folded-portrait": [
+      "/store/365399299-folded-portrait-0.webp",
+      "/store/365399299-folded-portrait-1.webp"
+    ]
+  },
+  "FOX News: US & World Headlines": {
+    "header": "/store/367623543-header.webp"
+  },
+  "Sporty's E6B Flight Computer": {
+    "folded-portrait": [
+      "/store/371817955-folded-portrait-0.webp",
+      "/store/371817955-folded-portrait-1.webp"
+    ]
+  },
+  "Little Things™": {
+    "unfolded-landscape": [
+      "/store/382821388-unfolded-landscape-0.webp",
+      "/store/382821388-unfolded-landscape-1.webp",
+      "/store/382821388-unfolded-landscape-2.webp",
+      "/store/382821388-unfolded-landscape-3.webp"
+    ]
+  },
+  "Life360: Family Safety & GPS": {
+    "unfolded-landscape": [
+      "/store/384830320-unfolded-landscape-0.webp",
+      "/store/384830320-unfolded-landscape-1.webp",
+      "/store/384830320-unfolded-landscape-2.webp"
+    ]
+  },
+  "ARTE.tv": {
+    "unfolded-landscape": [
+      "/store/405028510-unfolded-landscape-0.webp",
+      "/store/405028510-unfolded-landscape-1.webp",
+      "/store/405028510-unfolded-landscape-2.webp"
+    ]
+  },
+  "CameraVision": {
+    "unfolded-landscape": [
+      "/store/412366083-unfolded-landscape-0.webp",
+      "/store/412366083-unfolded-landscape-1.webp",
+      "/store/412366083-unfolded-landscape-2.webp"
+    ]
+  },
+  "Pastel": {
+    "unfolded-landscape": [
+      "/store/413897608-unfolded-landscape-0.webp",
+      "/store/413897608-unfolded-landscape-1.webp",
+      "/store/413897608-unfolded-landscape-2.webp",
+      "/store/413897608-unfolded-landscape-3.webp"
+    ]
+  },
+  "Domino's Pizza USA": {
+    "folded-portrait": [
+      "/store/436491861-folded-portrait-0.webp",
+      "/store/436491861-folded-portrait-1.webp"
+    ]
+  },
+  "ASOS - Discover Fashion Online": {
+    "unfolded-portrait": [
+      "/store/457876088-unfolded-portrait-0.webp",
+      "/store/457876088-unfolded-portrait-1.webp",
+      "/store/457876088-unfolded-portrait-2.webp",
+      "/store/457876088-unfolded-portrait-3.webp"
+    ]
+  },
+  "AMap Global": {
+    "unfolded-landscape": [
+      "/store/461703208-unfolded-landscape-0.webp",
+      "/store/461703208-unfolded-landscape-1.webp",
+      "/store/461703208-unfolded-landscape-2.webp"
+    ]
+  },
+  "IC Photo Singapore": {
+    "unfolded-landscape": [
+      "/store/483078253-unfolded-landscape-0.webp",
+      "/store/483078253-unfolded-landscape-1.webp",
+      "/store/483078253-unfolded-landscape-2.webp",
+      "/store/483078253-unfolded-landscape-3.webp"
+    ]
+  },
+  "ALL Accor - Hotel booking": {
+    "unfolded-landscape": [
+      "/store/489472613-unfolded-landscape-0.webp",
+      "/store/489472613-unfolded-landscape-1.webp",
+      "/store/489472613-unfolded-landscape-2.webp",
+      "/store/489472613-unfolded-landscape-3.webp"
+    ]
+  },
+  "Little Things™ Forever": {
+    "unfolded-landscape": [
+      "/store/520762327-unfolded-landscape-0.webp",
+      "/store/520762327-unfolded-landscape-1.webp",
+      "/store/520762327-unfolded-landscape-2.webp",
+      "/store/520762327-unfolded-landscape-3.webp"
+    ]
+  },
+  "Paramount+": {
+    "folded-portrait": [
+      "/store/530168168-folded-portrait-0.webp",
+      "/store/530168168-folded-portrait-1.webp"
+    ]
+  },
+  "8 Ball Pool™": {
+    "unfolded-landscape": [
+      "/store/543186831-unfolded-landscape-0.webp",
+      "/store/543186831-unfolded-landscape-1.webp",
+      "/store/543186831-unfolded-landscape-2.webp",
+      "/store/543186831-unfolded-landscape-3.webp"
+    ]
+  },
+  "KakaoPage": {
+    "unfolded-portrait": [
+      "/store/616643813-unfolded-portrait-0.webp",
+      "/store/616643813-unfolded-portrait-1.webp",
+      "/store/616643813-unfolded-portrait-2.webp",
+      "/store/616643813-unfolded-portrait-3.webp"
+    ]
+  },
+  "Amemil": {
+    "unfolded-landscape": [
+      "/store/640441905-unfolded-landscape-0.webp"
+    ]
+  },
+  "7 Minute Workout": {
+    "unfolded-portrait": [
+      "/store/650762525-unfolded-portrait-0.webp",
+      "/store/650762525-unfolded-portrait-1.webp",
+      "/store/650762525-unfolded-portrait-2.webp",
+      "/store/650762525-unfolded-portrait-3.webp"
+    ]
+  },
+  "onX Hunt: GPS Hunting Maps": {
+    "header": "/store/672902340-header.webp"
+  },
+  "CANAL+": {
+    "unfolded-landscape": [
+      "/store/694580816-unfolded-landscape-0.webp"
+    ]
+  },
+  "Quest of Dungeons": {
+    "unfolded-landscape": [
+      "/store/698726956-unfolded-landscape-0.webp",
+      "/store/698726956-unfolded-landscape-1.webp",
+      "/store/698726956-unfolded-landscape-2.webp"
+    ]
+  },
+  "Fanatics: Shop NFL, NBA & MLB": {
+    "header": "/store/712661687-header.webp"
+  },
+  "Fantastical Calendar": {
+    "unfolded-landscape": [
+      "/store/718043190-unfolded-landscape-0.webp",
+      "/store/718043190-unfolded-landscape-1.webp",
+      "/store/718043190-unfolded-landscape-2.webp",
+      "/store/718043190-unfolded-landscape-3.webp"
+    ]
+  },
+  "Blek": {
+    "unfolded-landscape": [
+      "/store/742625884-unfolded-landscape-0.webp",
+      "/store/742625884-unfolded-landscape-1.webp",
+      "/store/742625884-unfolded-landscape-2.webp",
+      "/store/742625884-unfolded-landscape-3.webp"
+    ]
+  },
+  "PDF Expert: Editor & Reader": {
+    "unfolded-landscape": [
+      "/store/743974925-unfolded-landscape-0.webp"
+    ]
+  },
+  "Wego Flights & Hotels Booking": {
+    "unfolded-landscape": [
+      "/store/751096907-unfolded-landscape-0.webp",
+      "/store/751096907-unfolded-landscape-1.webp",
+      "/store/751096907-unfolded-landscape-2.webp"
+    ]
+  },
+  "NightCap Camera: Long Exposure": {
+    "unfolded-portrait": [
+      "/store/754105884-unfolded-portrait-0.webp",
+      "/store/754105884-unfolded-portrait-1.webp",
+      "/store/754105884-unfolded-portrait-2.webp"
+    ],
+    "folded-portrait": [
+      "/store/754105884-folded-portrait-0.webp",
+      "/store/754105884-folded-portrait-1.webp"
+    ]
+  },
+  "Asphalt Legends - Racing Game": {
+    "unfolded-landscape": [
+      "/store/805603214-unfolded-landscape-0.webp",
+      "/store/805603214-unfolded-landscape-1.webp",
+      "/store/805603214-unfolded-landscape-2.webp",
+      "/store/805603214-unfolded-landscape-3.webp"
+    ]
+  },
+  "Easy Budget Money Tracker Zeny": {
+    "unfolded-portrait": [
+      "/store/862914097-unfolded-portrait-0.webp",
+      "/store/862914097-unfolded-portrait-1.webp",
+      "/store/862914097-unfolded-portrait-2.webp",
+      "/store/862914097-unfolded-portrait-3.webp"
+    ]
+  },
+  "Tubi: Movies & Live TV": {
+    "unfolded-portrait": [
+      "/store/886445756-unfolded-portrait-0.webp",
+      "/store/886445756-unfolded-portrait-1.webp"
+    ]
+  },
+  "TestFlight": {
+    "unfolded-portrait": [
+      "/store/899247664-unfolded-portrait-0.webp",
+      "/store/899247664-unfolded-portrait-1.webp",
+      "/store/899247664-unfolded-portrait-2.webp"
+    ]
+  },
+  "Cheatsheet: Sticky Note Widget": {
+    "unfolded-landscape": [
+      "/store/914665829-unfolded-landscape-0.webp",
+      "/store/914665829-unfolded-landscape-1.webp",
+      "/store/914665829-unfolded-landscape-2.webp",
+      "/store/914665829-unfolded-landscape-3.webp"
+    ]
+  },
+  "Procreate Pocket": {
+    "unfolded-landscape": [
+      "/store/916366645-unfolded-landscape-0.webp",
+      "/store/916366645-unfolded-landscape-1.webp",
+      "/store/916366645-unfolded-landscape-2.webp"
+    ]
+  },
+  "SmartGym: Gym & Home Workouts": {
+    "unfolded-portrait": [
+      "/store/922744883-unfolded-portrait-0.webp",
+      "/store/922744883-unfolded-portrait-1.webp",
+      "/store/922744883-unfolded-portrait-2.webp",
+      "/store/922744883-unfolded-portrait-3.webp"
+    ]
+  },
+  "Crossy Road": {
+    "unfolded-portrait": [
+      "/store/924373886-unfolded-portrait-0.webp",
+      "/store/924373886-unfolded-portrait-1.webp",
+      "/store/924373886-unfolded-portrait-2.webp",
+      "/store/924373886-unfolded-portrait-3.webp"
+    ]
+  },
+  "Almosafer: Flights & Stays": {
+    "unfolded-landscape": [
+      "/store/928866584-unfolded-landscape-0.webp",
+      "/store/928866584-unfolded-landscape-1.webp",
+      "/store/928866584-unfolded-landscape-2.webp",
+      "/store/928866584-unfolded-landscape-3.webp"
+    ]
+  },
+  "Train Conductor World": {
+    "unfolded-landscape": [
+      "/store/932228293-unfolded-landscape-0.webp",
+      "/store/932228293-unfolded-landscape-1.webp",
+      "/store/932228293-unfolded-landscape-2.webp",
+      "/store/932228293-unfolded-landscape-3.webp"
+    ]
+  },
+  "Print to Size": {
+    "folded-portrait": [
+      "/store/949490225-folded-portrait-0.webp",
+      "/store/949490225-folded-portrait-1.webp"
+    ]
+  },
+  "VLLO - AI Video Editor": {
+    "unfolded-portrait": [
+      "/store/952050883-unfolded-portrait-0.webp",
+      "/store/952050883-unfolded-portrait-1.webp",
+      "/store/952050883-unfolded-portrait-2.webp",
+      "/store/952050883-unfolded-portrait-3.webp"
+    ]
+  },
+  "Google Photos: Backup & Edit": {
+    "unfolded-portrait": [
+      "/store/962194608-unfolded-portrait-0.webp"
+    ],
+    "folded-portrait": [
+      "/store/962194608-folded-portrait-0.webp"
+    ]
+  },
+  "Streaks": {
+    "folded-portrait": [
+      "/store/963034692-folded-portrait-0.webp",
+      "/store/963034692-folded-portrait-1.webp"
+    ]
+  },
+  "Remind Me Faster": {
+    "unfolded-landscape": [
+      "/store/985555908-unfolded-landscape-0.webp"
+    ]
+  },
+  "Spark Mail: AI Email Assistant": {
+    "unfolded-landscape": [
+      "/store/997102246-unfolded-landscape-0.webp",
+      "/store/997102246-unfolded-landscape-1.webp",
+      "/store/997102246-unfolded-landscape-2.webp",
+      "/store/997102246-unfolded-landscape-3.webp"
+    ]
+  },
+  "Heart Analyzer: HRV Tracker": {
+    "unfolded-landscape": [
+      "/store/1006420410-unfolded-landscape-0.webp",
+      "/store/1006420410-unfolded-landscape-1.webp",
+      "/store/1006420410-unfolded-landscape-2.webp",
+      "/store/1006420410-unfolded-landscape-3.webp"
+    ]
+  },
+  "Gymverse: Gym Workout Planner": {
+    "unfolded-landscape": [
+      "/store/1048454034-unfolded-landscape-0.webp",
+      "/store/1048454034-unfolded-landscape-1.webp",
+      "/store/1048454034-unfolded-landscape-2.webp",
+      "/store/1048454034-unfolded-landscape-3.webp"
+    ]
+  },
+  "Vidio: Sports, Movies, Series": {
+    "unfolded-landscape": [
+      "/store/1048858798-unfolded-landscape-0.webp",
+      "/store/1048858798-unfolded-landscape-1.webp",
+      "/store/1048858798-unfolded-landscape-2.webp",
+      "/store/1048858798-unfolded-landscape-3.webp"
+    ]
+  },
+  "LumaFusion": {
+    "unfolded-landscape": [
+      "/store/1062022008-unfolded-landscape-0.webp",
+      "/store/1062022008-unfolded-landscape-1.webp",
+      "/store/1062022008-unfolded-landscape-2.webp"
+    ]
+  },
+  "Asana Rebel: Get in Shape": {
+    "unfolded-landscape": [
+      "/store/1067860796-unfolded-landscape-0.webp",
+      "/store/1067860796-unfolded-landscape-1.webp",
+      "/store/1067860796-unfolded-landscape-2.webp",
+      "/store/1067860796-unfolded-landscape-3.webp"
+    ]
+  },
+  "GoodTask: To Do List & Planner": {
+    "unfolded-landscape": [
+      "/store/1068039220-unfolded-landscape-0.webp",
+      "/store/1068039220-unfolded-landscape-1.webp",
+      "/store/1068039220-unfolded-landscape-2.webp",
+      "/store/1068039220-unfolded-landscape-3.webp"
+    ]
+  },
+  "Classix": {
+    "unfolded-portrait": [
+      "/store/1071737169-unfolded-portrait-0.webp",
+      "/store/1071737169-unfolded-portrait-1.webp",
+      "/store/1071737169-unfolded-portrait-2.webp",
+      "/store/1071737169-unfolded-portrait-3.webp"
+    ]
+  },
+  "Bookly: Book Tracker": {
+    "folded-portrait": [
+      "/store/1085047737-folded-portrait-0.webp",
+      "/store/1085047737-folded-portrait-1.webp"
+    ]
+  },
+  "Phoenix 2": {
+    "unfolded-landscape": [
+      "/store/1134895689-unfolded-landscape-0.webp",
+      "/store/1134895689-unfolded-landscape-1.webp"
+    ],
+    "unfolded-portrait": [
+      "/store/1134895689-unfolded-portrait-0.webp"
+    ]
+  },
+  "AutoSleep: Watch Sleep Tracker": {
+    "unfolded-portrait": [
+      "/store/1164801111-unfolded-portrait-0.webp",
+      "/store/1164801111-unfolded-portrait-1.webp",
+      "/store/1164801111-unfolded-portrait-2.webp"
+    ]
+  },
+  "FaceApp: Perfect Face Editor": {
+    "unfolded-portrait": [
+      "/store/1180884341-unfolded-portrait-0.webp",
+      "/store/1180884341-unfolded-portrait-1.webp",
+      "/store/1180884341-unfolded-portrait-2.webp"
+    ]
+  },
+  "Sunrise Sunset Time SolarWatch": {
+    "unfolded-portrait": [
+      "/store/1191365122-unfolded-portrait-0.webp",
+      "/store/1191365122-unfolded-portrait-1.webp",
+      "/store/1191365122-unfolded-portrait-2.webp",
+      "/store/1191365122-unfolded-portrait-3.webp"
+    ]
+  },
+  "Dave: Credit, Cash & Money App": {
+    "header": "/store/1193801909-header.webp"
+  },
+  "Daylio Journal - Mood Tracker": {
+    "unfolded-portrait": [
+      "/store/1194023242-unfolded-portrait-0.webp",
+      "/store/1194023242-unfolded-portrait-1.webp",
+      "/store/1194023242-unfolded-portrait-2.webp",
+      "/store/1194023242-unfolded-portrait-3.webp"
+    ]
+  },
+  "# Type - Markdown Editor": {
+    "unfolded-portrait": [
+      "/store/1214613873-unfolded-portrait-0.webp",
+      "/store/1214613873-unfolded-portrait-1.webp",
+      "/store/1214613873-unfolded-portrait-2.webp"
+    ],
+    "unfolded-landscape": [
+      "/store/1214613873-unfolded-landscape-0.webp"
+    ]
+  },
+  "Rival Stars Horse Racing": {
+    "unfolded-landscape": [
+      "/store/1215477266-unfolded-landscape-0.webp",
+      "/store/1215477266-unfolded-landscape-1.webp",
+      "/store/1215477266-unfolded-landscape-2.webp",
+      "/store/1215477266-unfolded-landscape-3.webp"
+    ]
+  },
+  "Shop: Track, Pay, Discover": {
+    "unfolded-landscape": [
+      "/store/1223471316-unfolded-landscape-0.webp",
+      "/store/1223471316-unfolded-landscape-1.webp",
+      "/store/1223471316-unfolded-landscape-2.webp"
+    ]
+  },
+  "ARD Sounds": {
+    "unfolded-landscape": [
+      "/store/1224607890-unfolded-landscape-0.webp",
+      "/store/1224607890-unfolded-landscape-1.webp",
+      "/store/1224607890-unfolded-landscape-2.webp",
+      "/store/1224607890-unfolded-landscape-3.webp"
+    ]
+  },
+  "Wakeout! Workout & Dance Games": {
+    "unfolded-landscape": [
+      "/store/1242116567-unfolded-landscape-0.webp"
+    ]
+  },
+  "Sofa: Downtime Organizer": {
+    "unfolded-landscape": [
+      "/store/1276554886-unfolded-landscape-0.webp",
+      "/store/1276554886-unfolded-landscape-1.webp",
+      "/store/1276554886-unfolded-landscape-2.webp",
+      "/store/1276554886-unfolded-landscape-3.webp"
+    ]
+  },
+  "Momego: Get There Faster": {
+    "unfolded-landscape": [
+      "/store/1281251210-unfolded-landscape-0.webp",
+      "/store/1281251210-unfolded-landscape-1.webp",
+      "/store/1281251210-unfolded-landscape-2.webp",
+      "/store/1281251210-unfolded-landscape-3.webp"
+    ]
+  },
+  "Xmind: AI Mind Map, Brainstorm": {
+    "unfolded-landscape": [
+      "/store/1286983622-unfolded-landscape-0.webp",
+      "/store/1286983622-unfolded-landscape-1.webp",
+      "/store/1286983622-unfolded-landscape-2.webp",
+      "/store/1286983622-unfolded-landscape-3.webp"
+    ]
+  },
+  "Andalusi AI Design Photo Video": {
+    "unfolded-landscape": [
+      "/store/1316191735-unfolded-landscape-0.webp",
+      "/store/1316191735-unfolded-landscape-1.webp",
+      "/store/1316191735-unfolded-landscape-2.webp",
+      "/store/1316191735-unfolded-landscape-3.webp"
+    ]
+  },
+  "EF Hello AI: Learn Languages": {
+    "unfolded-portrait": [
+      "/store/1324622665-unfolded-portrait-0.webp",
+      "/store/1324622665-unfolded-portrait-1.webp",
+      "/store/1324622665-unfolded-portrait-2.webp",
+      "/store/1324622665-unfolded-portrait-3.webp"
+    ]
+  },
+  "DJ App for Hockey Parents": {
+    "folded-portrait": [
+      "/store/1327662038-folded-portrait-0.webp",
+      "/store/1327662038-folded-portrait-1.webp"
+    ]
+  },
+  "Brigit: Cash Advance & Credit": {
+    "header": "/store/1341884073-header.webp"
+  },
+  "Toast - Local Restaurants": {
+    "unfolded-landscape": [
+      "/store/1362180579-unfolded-landscape-0.webp",
+      "/store/1362180579-unfolded-landscape-1.webp",
+      "/store/1362180579-unfolded-landscape-2.webp"
+    ]
+  },
+  "VPN - Super Unlimited Proxy": {
+    "header": "/store/1370293473-header.webp"
+  },
+  "DraftKings: Sports & Casino": {
+    "folded-portrait": [
+      "/store/1375031369-folded-portrait-0.webp",
+      "/store/1375031369-folded-portrait-1.webp"
+    ]
+  },
+  "Countdown Widget with Emoji": {
+    "unfolded-landscape": [
+      "/store/1411285986-unfolded-landscape-0.webp",
+      "/store/1411285986-unfolded-landscape-1.webp",
+      "/store/1411285986-unfolded-landscape-2.webp",
+      "/store/1411285986-unfolded-landscape-3.webp"
+    ]
+  },
+  "FanDuel Sportsbook & Casino": {
+    "header": "/store/1413721906-header.webp"
+  },
+  "Fox Nation": {
+    "header": "/store/1419779267-header.webp"
+  },
+  "Angry Birds Dream Blast": {
+    "unfolded-portrait": [
+      "/store/1432579280-unfolded-portrait-0.webp",
+      "/store/1432579280-unfolded-portrait-1.webp",
+      "/store/1432579280-unfolded-portrait-2.webp",
+      "/store/1432579280-unfolded-portrait-3.webp"
+    ]
+  },
+  "Sunbeam: UV Index Tracker": {
+    "unfolded-landscape": [
+      "/store/1448601833-unfolded-landscape-0.webp"
+    ]
+  },
+  "Chevron": {
+    "header": "/store/1450978468-header.webp"
+  },
+  "MindPal - Brain Training Games": {
+    "unfolded-portrait": [
+      "/store/1457846652-unfolded-portrait-0.webp",
+      "/store/1457846652-unfolded-portrait-1.webp",
+      "/store/1457846652-unfolded-portrait-2.webp",
+      "/store/1457846652-unfolded-portrait-3.webp"
+    ]
+  },
+  "Wylde Flowers": {
+    "unfolded-landscape": [
+      "/store/1458605549-unfolded-landscape-0.webp",
+      "/store/1458605549-unfolded-landscape-1.webp",
+      "/store/1458605549-unfolded-landscape-2.webp",
+      "/store/1458605549-unfolded-landscape-3.webp"
+    ]
+  },
+  "bet365 - Sportsbook & Casino": {
+    "header": "/store/1465717844-header.webp"
+  },
+  "2Do: To Do List & Task Manager": {
+    "unfolded-landscape": [
+      "/store/1470214600-unfolded-landscape-0.webp",
+      "/store/1470214600-unfolded-landscape-1.webp",
+      "/store/1470214600-unfolded-landscape-2.webp",
+      "/store/1470214600-unfolded-landscape-3.webp"
+    ]
+  },
+  "WinkNotes - Easy Flashcards": {
+    "unfolded-landscape": [
+      "/store/1515687192-unfolded-landscape-0.webp",
+      "/store/1515687192-unfolded-landscape-1.webp",
+      "/store/1515687192-unfolded-landscape-2.webp",
+      "/store/1515687192-unfolded-landscape-3.webp"
+    ]
+  },
+  "Color Pop: AI Coloring Book": {
+    "unfolded-portrait": [
+      "/store/1517805311-unfolded-portrait-0.webp",
+      "/store/1517805311-unfolded-portrait-1.webp",
+      "/store/1517805311-unfolded-portrait-2.webp",
+      "/store/1517805311-unfolded-portrait-3.webp"
+    ]
+  },
+  "Onlit: Read Good Novels & Book": {
+    "unfolded-landscape": [
+      "/store/1522443519-unfolded-landscape-0.webp",
+      "/store/1522443519-unfolded-landscape-1.webp",
+      "/store/1522443519-unfolded-landscape-2.webp"
+    ]
+  },
+  "Retrogram": {
+    "unfolded-landscape": [
+      "/store/1537372328-unfolded-landscape-0.webp"
+    ]
+  },
+  "Essayist: Academic Writing App": {
+    "unfolded-landscape": [
+      "/store/1537845384-unfolded-landscape-0.webp",
+      "/store/1537845384-unfolded-landscape-1.webp",
+      "/store/1537845384-unfolded-landscape-2.webp",
+      "/store/1537845384-unfolded-landscape-3.webp"
+    ]
+  },
+  "Solstice": {
+    "unfolded-landscape": [
+      "/store/1547580907-unfolded-landscape-0.webp",
+      "/store/1547580907-unfolded-landscape-1.webp"
+    ]
+  },
+  "Backgammon+": {
+    "unfolded-landscape": [
+      "/store/1551850028-unfolded-landscape-0.webp",
+      "/store/1551850028-unfolded-landscape-1.webp"
+    ],
+    "unfolded-portrait": [
+      "/store/1551850028-unfolded-portrait-0.webp",
+      "/store/1551850028-unfolded-portrait-1.webp",
+      "/store/1551850028-unfolded-portrait-2.webp",
+      "/store/1551850028-unfolded-portrait-3.webp"
+    ]
+  },
+  "Grow: Health & Fitness": {
+    "unfolded-portrait": [
+      "/store/1560604814-unfolded-portrait-0.webp",
+      "/store/1560604814-unfolded-portrait-1.webp",
+      "/store/1560604814-unfolded-portrait-2.webp",
+      "/store/1560604814-unfolded-portrait-3.webp"
+    ]
+  },
+  "Stash - Rule Based Proxy": {
+    "unfolded-landscape": [
+      "/store/1596063349-unfolded-landscape-0.webp",
+      "/store/1596063349-unfolded-landscape-1.webp",
+      "/store/1596063349-unfolded-landscape-2.webp"
+    ]
+  },
+  "Shared Calendar: FamilyLog": {
+    "unfolded-landscape": [
+      "/store/1610841572-unfolded-landscape-0.webp",
+      "/store/1610841572-unfolded-landscape-1.webp",
+      "/store/1610841572-unfolded-landscape-2.webp",
+      "/store/1610841572-unfolded-landscape-3.webp"
+    ]
+  },
+  "MONOPOLY GO!": {
+    "unfolded-portrait": [
+      "/store/1621328561-unfolded-portrait-0.webp",
+      "/store/1621328561-unfolded-portrait-1.webp",
+      "/store/1621328561-unfolded-portrait-2.webp"
+    ]
+  },
+  "Sequel • Media Tracker": {
+    "unfolded-landscape": [
+      "/store/1630746993-unfolded-landscape-0.webp"
+    ]
+  },
+  "CoinSnap: Coin Identifier": {
+    "unfolded-portrait": [
+      "/store/1634551626-unfolded-portrait-0.webp",
+      "/store/1634551626-unfolded-portrait-1.webp",
+      "/store/1634551626-unfolded-portrait-2.webp"
+    ]
+  },
+  "AI Chat Assistant – ChatNow": {
+    "unfolded-landscape": [
+      "/store/1667518571-unfolded-landscape-0.webp",
+      "/store/1667518571-unfolded-landscape-1.webp"
+    ]
+  },
+  "Quit Sugar: No Treat Today": {
+    "unfolded-portrait": [
+      "/store/6443696989-unfolded-portrait-0.webp",
+      "/store/6443696989-unfolded-portrait-1.webp",
+      "/store/6443696989-unfolded-portrait-2.webp",
+      "/store/6443696989-unfolded-portrait-3.webp"
+    ]
+  },
+  "Places: Curated Travel Guide": {
+    "unfolded-portrait": [
+      "/store/6446208302-unfolded-portrait-0.webp",
+      "/store/6446208302-unfolded-portrait-1.webp",
+      "/store/6446208302-unfolded-portrait-2.webp",
+      "/store/6446208302-unfolded-portrait-3.webp"
+    ]
+  },
+  "Tanuki for GitLab": {
+    "unfolded-landscape": [
+      "/store/6446419487-unfolded-landscape-0.webp"
+    ]
+  },
+  "Grit: Daily Habit Tracker": {
+    "unfolded-landscape": [
+      "/store/6446997766-unfolded-landscape-0.webp",
+      "/store/6446997766-unfolded-landscape-1.webp",
+      "/store/6446997766-unfolded-landscape-2.webp",
+      "/store/6446997766-unfolded-landscape-3.webp"
+    ]
+  },
+  "Around Us: Audio Tour Guide": {
+    "unfolded-landscape": [
+      "/store/6448239731-unfolded-landscape-0.webp",
+      "/store/6448239731-unfolded-landscape-1.webp",
+      "/store/6448239731-unfolded-landscape-2.webp",
+      "/store/6448239731-unfolded-landscape-3.webp"
+    ]
+  },
+  "Memo: Transcribe Audio to Text": {
+    "unfolded-landscape": [
+      "/store/6450138660-unfolded-landscape-0.webp",
+      "/store/6450138660-unfolded-landscape-1.webp",
+      "/store/6450138660-unfolded-landscape-2.webp",
+      "/store/6450138660-unfolded-landscape-3.webp"
+    ]
+  },
+  "Noteshelf 3: AI Note Taking": {
+    "unfolded-landscape": [
+      "/store/6458735203-unfolded-landscape-0.webp",
+      "/store/6458735203-unfolded-landscape-1.webp",
+      "/store/6458735203-unfolded-landscape-2.webp",
+      "/store/6458735203-unfolded-landscape-3.webp"
+    ]
+  },
+  "OurCal: Shared Family Calendar": {
+    "unfolded-landscape": [
+      "/store/6461773071-unfolded-landscape-0.webp",
+      "/store/6461773071-unfolded-landscape-1.webp",
+      "/store/6461773071-unfolded-landscape-2.webp",
+      "/store/6461773071-unfolded-landscape-3.webp"
+    ]
+  },
+  "FreeBooks: 76,500 Top Reads": {
+    "header": "/store/6464310229-header.webp"
+  },
+  "Vakitler": {
+    "unfolded-landscape": [
+      "/store/6468837330-unfolded-landscape-0.webp"
+    ]
+  },
+  "Bezel • Phone Mirror": {
+    "unfolded-landscape": [
+      "/store/6476268685-unfolded-landscape-0.webp",
+      "/store/6476268685-unfolded-landscape-1.webp",
+      "/store/6476268685-unfolded-landscape-2.webp",
+      "/store/6476268685-unfolded-landscape-3.webp"
+    ]
+  },
+  "Google Gemini": {
+    "unfolded-landscape": [
+      "/store/6477489729-unfolded-landscape-0.webp"
+    ],
+    "folded-portrait": [
+      "/store/6477489729-folded-portrait-0.webp",
+      "/store/6477489729-folded-portrait-1.webp"
+    ]
+  },
+  "Learna: Speak & Learn English": {
+    "unfolded-portrait": [
+      "/store/6478287397-unfolded-portrait-0.webp",
+      "/store/6478287397-unfolded-portrait-1.webp",
+      "/store/6478287397-unfolded-portrait-2.webp"
+    ]
+  },
+  "Bible For Women.": {
+    "header": "/store/6479348235-header.webp"
+  },
+  "Balatro": {
+    "unfolded-landscape": [
+      "/store/6502453075-unfolded-landscape-0.webp",
+      "/store/6502453075-unfolded-landscape-1.webp",
+      "/store/6502453075-unfolded-landscape-2.webp"
+    ]
+  },
+  "Eline's Table: Healthy Recipes": {
+    "unfolded-landscape": [
+      "/store/6517349499-unfolded-landscape-0.webp"
+    ]
+  },
+  "ATG Tickets - Theater Tickets": {
+    "unfolded-landscape": [
+      "/store/6657981147-unfolded-landscape-0.webp",
+      "/store/6657981147-unfolded-landscape-1.webp",
+      "/store/6657981147-unfolded-landscape-2.webp",
+      "/store/6657981147-unfolded-landscape-3.webp"
+    ]
+  },
+  "POOLS™": {
+    "unfolded-landscape": [
+      "/store/6670792878-unfolded-landscape-0.webp",
+      "/store/6670792878-unfolded-landscape-1.webp",
+      "/store/6670792878-unfolded-landscape-2.webp",
+      "/store/6670792878-unfolded-landscape-3.webp"
+    ]
+  },
+  "Janitor: Interactive Stories": {
+    "header": "/store/6692609366-header.webp"
+  },
+  "Star Gazer - Astronomy Sky Map": {
+    "unfolded-portrait": [
+      "/store/6736361418-unfolded-portrait-0.webp",
+      "/store/6736361418-unfolded-portrait-1.webp",
+      "/store/6736361418-unfolded-portrait-2.webp",
+      "/store/6736361418-unfolded-portrait-3.webp"
+    ]
+  },
+  "CineTemp": {
+    "unfolded-landscape": [
+      "/store/6738967033-unfolded-landscape-0.webp",
+      "/store/6738967033-unfolded-landscape-1.webp",
+      "/store/6738967033-unfolded-landscape-2.webp"
+    ]
+  },
+  "Smart Translator: AI Translate": {
+    "header": "/store/6740012904-header.webp",
+    "folded-portrait": [
+      "/store/6740012904-folded-portrait-0.webp",
+      "/store/6740012904-folded-portrait-1.webp"
+    ]
+  },
+  "Habi": {
+    "unfolded-landscape": [
+      "/store/6741903553-unfolded-landscape-0.webp"
+    ]
+  },
+  "Y/n": {
+    "header": "/store/6744907251-header.webp"
+  },
+  "Bible Widgets: Verses & Prayer": {
+    "folded-portrait": [
+      "/store/6745089450-folded-portrait-0.webp",
+      "/store/6745089450-folded-portrait-1.webp"
+    ]
+  },
+  "DealSeek: Coupons & Discounts": {
+    "header": "/store/6745274862-header.webp"
+  },
+  "Everlife 2 - Life Simulator": {
+    "unfolded-portrait": [
+      "/store/6746760369-unfolded-portrait-0.webp",
+      "/store/6746760369-unfolded-portrait-1.webp",
+      "/store/6746760369-unfolded-portrait-2.webp",
+      "/store/6746760369-unfolded-portrait-3.webp"
+    ]
+  },
+  "Caradise": {
+    "unfolded-portrait": [
+      "/store/6751403753-unfolded-portrait-0.webp",
+      "/store/6751403753-unfolded-portrait-1.webp",
+      "/store/6751403753-unfolded-portrait-2.webp",
+      "/store/6751403753-unfolded-portrait-3.webp"
+    ]
+  },
+  "Tempus: Daily Planner & To-Do": {
+    "unfolded-portrait": [
+      "/store/6751440902-unfolded-portrait-0.webp",
+      "/store/6751440902-unfolded-portrait-1.webp"
+    ]
+  },
+  "Rips by Triumph": {
+    "header": "/store/6751921248-header.webp"
+  },
+  "TCG Card Scanner - FoilSnap": {
+    "unfolded-portrait": [
+      "/store/6752642525-unfolded-portrait-0.webp",
+      "/store/6752642525-unfolded-portrait-1.webp",
+      "/store/6752642525-unfolded-portrait-2.webp"
+    ]
+  },
+  "AntiqSnap: Antique Identifier": {
+    "unfolded-portrait": [
+      "/store/6752929120-unfolded-portrait-0.webp",
+      "/store/6752929120-unfolded-portrait-1.webp",
+      "/store/6752929120-unfolded-portrait-2.webp"
+    ]
+  },
+  "Just Fidgeting": {
+    "unfolded-landscape": [
+      "/store/6758098230-unfolded-landscape-0.webp",
+      "/store/6758098230-unfolded-landscape-1.webp",
+      "/store/6758098230-unfolded-landscape-2.webp"
+    ]
+  },
+  "Crochet & Knitting - amimo": {
+    "unfolded-portrait": [
+      "/store/6758362750-unfolded-portrait-0.webp",
+      "/store/6758362750-unfolded-portrait-1.webp",
+      "/store/6758362750-unfolded-portrait-2.webp",
+      "/store/6758362750-unfolded-portrait-3.webp"
+    ]
+  },
+  "Panora: Stress Watch, Heart": {
+    "unfolded-portrait": [
+      "/store/6758551243-unfolded-portrait-0.webp",
+      "/store/6758551243-unfolded-portrait-1.webp",
+      "/store/6758551243-unfolded-portrait-2.webp",
+      "/store/6758551243-unfolded-portrait-3.webp"
+    ]
+  },
+  "VibeShort: AI Short Dramas": {
+    "header": "/store/6758667154-header.webp"
+  },
+  "mio: Fitness & Coach": {
+    "unfolded-portrait": [
+      "/store/6759207026-unfolded-portrait-0.webp",
+      "/store/6759207026-unfolded-portrait-1.webp",
+      "/store/6759207026-unfolded-portrait-2.webp"
+    ]
+  },
+  "Bidstitch: Vintage Scanner": {
+    "header": "/store/6760296578-header.webp"
+  },
+  "Expense AI: Budget & Receipts": {
+    "unfolded-portrait": [
+      "/store/6761580375-unfolded-portrait-0.webp",
+      "/store/6761580375-unfolded-portrait-1.webp",
+      "/store/6761580375-unfolded-portrait-2.webp",
+      "/store/6761580375-unfolded-portrait-3.webp"
+    ]
+  },
+  "BlinkDrama - HD Short Dramas": {
+    "header": "/store/6768593043-header.webp"
+  },
+  "Weekr: Weekly & Daily Planner": {
+    "unfolded-landscape": [
+      "/store/6771547173-unfolded-landscape-0.webp",
+      "/store/6771547173-unfolded-landscape-1.webp",
+      "/store/6771547173-unfolded-landscape-2.webp",
+      "/store/6771547173-unfolded-landscape-3.webp"
+    ]
+  },
+  "NeonVortex": {
+    "unfolded-landscape": [
+      "/store/6774355361-unfolded-landscape-0.webp",
+      "/store/6774355361-unfolded-landscape-1.webp",
+      "/store/6774355361-unfolded-landscape-2.webp",
+      "/store/6774355361-unfolded-landscape-3.webp"
+    ]
+  },
+  "Void Flux": {
+    "unfolded-portrait": [
+      "/store/6778287432-unfolded-portrait-0.webp",
+      "/store/6778287432-unfolded-portrait-1.webp",
+      "/store/6778287432-unfolded-portrait-2.webp",
+      "/store/6778287432-unfolded-portrait-3.webp"
+    ]
+  },
+  "101cam - Film & Digital Camera": {
+    "unfolded-landscape": [
+      "/store/6781998623-unfolded-landscape-0.webp",
+      "/store/6781998623-unfolded-landscape-1.webp"
+    ]
+  },
+  "Scratchbook: National Parks": {
+    "unfolded-landscape": [
+      "/store/6790084669-unfolded-landscape-0.webp",
+      "/store/6790084669-unfolded-landscape-1.webp",
+      "/store/6790084669-unfolded-landscape-2.webp",
+      "/store/6790084669-unfolded-landscape-3.webp"
+    ]
+  },
+  "Nitelore": {
+    "unfolded-landscape": [
+      "/store/6790147739-unfolded-landscape-0.webp"
+    ],
+    "unfolded-portrait": [
+      "/store/6790147739-unfolded-portrait-0.webp"
+    ]
+  },
+  "Evershift Daily": {
+    "unfolded-landscape": [
+      "/store/6790502214-unfolded-landscape-0.webp",
+      "/store/6790502214-unfolded-landscape-1.webp",
+      "/store/6790502214-unfolded-landscape-2.webp",
+      "/store/6790502214-unfolded-landscape-3.webp"
+    ]
+  },
+  "Sky Map: Night Sky & Stars": {
+    "unfolded-portrait": [
+      "/store/6790919322-unfolded-portrait-0.webp",
+      "/store/6790919322-unfolded-portrait-1.webp",
+      "/store/6790919322-unfolded-portrait-2.webp",
+      "/store/6790919322-unfolded-portrait-3.webp"
+    ]
+  },
+  "Next Time: Don't Forget": {
+    "unfolded-landscape": [
+      "/store/6792325850-unfolded-landscape-0.webp",
+      "/store/6792325850-unfolded-landscape-1.webp",
+      "/store/6792325850-unfolded-landscape-2.webp",
+      "/store/6792325850-unfolded-landscape-3.webp"
+    ]
+  },
+  "ArcFlush: Roguelike Solitaire": {
+    "unfolded-landscape": [
+      "/store/6792484651-unfolded-landscape-0.webp",
+      "/store/6792484651-unfolded-landscape-1.webp",
+      "/store/6792484651-unfolded-landscape-2.webp",
+      "/store/6792484651-unfolded-landscape-3.webp"
+    ]
+  },
+  "Bible Shorts: Watch & Study": {
+    "header": "/store/6795921981-header.webp"
+  },
+  "FirstSeed Planner": {
+    "unfolded-portrait": [
+      "/store/6802022248-unfolded-portrait-0.webp",
+      "/store/6802022248-unfolded-portrait-1.webp",
+      "/store/6802022248-unfolded-portrait-2.webp"
+    ],
+    "unfolded-landscape": [
+      "/store/6802022248-unfolded-landscape-0.webp"
+    ]
+  },
+  "Claude Duet by Anthropic": {
+    "unfolded-landscape": [
+      "/store/6803276000-unfolded-landscape-0.webp",
+      "/store/6803276000-unfolded-landscape-1.webp",
+      "/store/6803276000-unfolded-landscape-2.webp"
+    ],
+    "folded-portrait": [
+      "/store/6803276000-folded-portrait-0.webp",
+      "/store/6803276000-folded-portrait-1.webp"
+    ]
+  },
+  "Chromagraph Camera": {
+    "folded-portrait": [
+      "/store/6803329435-folded-portrait-0.webp",
+      "/store/6803329435-folded-portrait-1.webp"
+    ]
+  },
+  "Vintage IQ": {
+    "folded-portrait": [
+      "/store/6806376314-folded-portrait-0.webp",
+      "/store/6806376314-folded-portrait-1.webp"
+    ]
+  },
+  "Isai: Hi-Res Music Player": {
+    "unfolded-landscape": [
+      "/store/6808984060-unfolded-landscape-0.webp",
+      "/store/6808984060-unfolded-landscape-1.webp",
+      "/store/6808984060-unfolded-landscape-2.webp",
+      "/store/6808984060-unfolded-landscape-3.webp"
+    ]
+  },
+  "Battlefleet Duo": {
+    "unfolded-portrait": [
+      "/store/6811120963-unfolded-portrait-0.webp",
+      "/store/6811120963-unfolded-portrait-1.webp",
+      "/store/6811120963-unfolded-portrait-2.webp",
+      "/store/6811120963-unfolded-portrait-3.webp"
+    ]
+  },
+  "Marbles Unhinged: Folding Maze": {
+    "unfolded-portrait": [
+      "/store/6811637729-unfolded-portrait-0.webp",
+      "/store/6811637729-unfolded-portrait-1.webp",
+      "/store/6811637729-unfolded-portrait-2.webp",
+      "/store/6811637729-unfolded-portrait-3.webp"
+    ]
+  },
+  "Nota: Personal Scribe": {
+    "unfolded-landscape": [
+      "/store/6812796617-unfolded-landscape-0.webp"
+    ]
+  },
+  "Toastie: grilled cheese game": {
+    "unfolded-landscape": [
+      "/store/6813841355-unfolded-landscape-0.webp",
+      "/store/6813841355-unfolded-landscape-1.webp",
+      "/store/6813841355-unfolded-landscape-2.webp",
+      "/store/6813841355-unfolded-landscape-3.webp"
+    ]
+  },
+  "Penalty Area: Face2Face": {
+    "unfolded-portrait": [
+      "/store/6814813688-unfolded-portrait-0.webp",
+      "/store/6814813688-unfolded-portrait-1.webp",
+      "/store/6814813688-unfolded-portrait-2.webp",
+      "/store/6814813688-unfolded-portrait-3.webp"
+    ]
+  },
+  "Greens: Mini-golf": {
+    "unfolded-portrait": [
+      "/store/6815742588-unfolded-portrait-0.webp",
+      "/store/6815742588-unfolded-portrait-1.webp",
+      "/store/6815742588-unfolded-portrait-2.webp",
+      "/store/6815742588-unfolded-portrait-3.webp"
+    ]
+  },
+  "Meowtine: Weekly ToDo & Habits": {
+    "unfolded-portrait": [
+      "/store/6815998469-unfolded-portrait-0.webp",
+      "/store/6815998469-unfolded-portrait-1.webp",
+      "/store/6815998469-unfolded-portrait-2.webp",
+      "/store/6815998469-unfolded-portrait-3.webp"
+    ]
+  },
+  "Hourline: World Clock Widgets": {
+    "unfolded-portrait": [
+      "/store/6816602142-unfolded-portrait-0.webp",
+      "/store/6816602142-unfolded-portrait-1.webp",
+      "/store/6816602142-unfolded-portrait-2.webp"
+    ]
+  },
+  "Orisuji": {
+    "unfolded-landscape": [
+      "/store/6817092898-unfolded-landscape-0.webp",
+      "/store/6817092898-unfolded-landscape-1.webp",
+      "/store/6817092898-unfolded-landscape-2.webp",
+      "/store/6817092898-unfolded-landscape-3.webp"
+    ]
+  },
+  "Untraced: Find the Suspect": {
+    "header": "/store/6817187484-header.webp"
+  },
+  "FleetFold": {
+    "unfolded-portrait": [
+      "/store/6817450309-unfolded-portrait-0.webp",
+      "/store/6817450309-unfolded-portrait-1.webp",
+      "/store/6817450309-unfolded-portrait-2.webp",
+      "/store/6817450309-unfolded-portrait-3.webp"
+    ]
+  },
+  "MoodSpark: Focus Timer & Mood": {
+    "unfolded-landscape": [
+      "/store/6817912073-unfolded-landscape-0.webp",
+      "/store/6817912073-unfolded-landscape-1.webp",
+      "/store/6817912073-unfolded-landscape-2.webp",
+      "/store/6817912073-unfolded-landscape-3.webp"
+    ]
+  },
+  "Zero - Finance Tracker": {
+    "folded-portrait": [
+      "/store/6818018555-folded-portrait-0.webp",
+      "/store/6818018555-folded-portrait-1.webp"
+    ]
+  },
+  "Flipcorder: VHS Camcorder": {
+    "unfolded-landscape": [
+      "/store/6818168418-unfolded-landscape-0.webp",
+      "/store/6818168418-unfolded-landscape-1.webp",
+      "/store/6818168418-unfolded-landscape-2.webp",
+      "/store/6818168418-unfolded-landscape-3.webp"
+    ]
+  },
+  "Foldgami: Origami": {
+    "unfolded-landscape": [
+      "/store/6818270388-unfolded-landscape-0.webp",
+      "/store/6818270388-unfolded-landscape-1.webp",
+      "/store/6818270388-unfolded-landscape-2.webp",
+      "/store/6818270388-unfolded-landscape-3.webp"
+    ]
+  },
+  "Chapaa Time for Palia": {
+    "folded-portrait": [
+      "/store/6819462607-folded-portrait-0.webp",
+      "/store/6819462607-folded-portrait-1.webp"
+    ]
+  },
+  "Foldling: Virtual Pet & Focus": {
+    "unfolded-landscape": [
+      "/store/6820876213-unfolded-landscape-0.webp",
+      "/store/6820876213-unfolded-landscape-1.webp",
+      "/store/6820876213-unfolded-landscape-2.webp",
+      "/store/6820876213-unfolded-landscape-3.webp"
+    ]
+  },
+  "TypeDraw: Your Notebook": {
+    "unfolded-portrait": [
+      "/store/6822194774-unfolded-portrait-0.webp",
+      "/store/6822194774-unfolded-portrait-1.webp",
+      "/store/6822194774-unfolded-portrait-2.webp",
+      "/store/6822194774-unfolded-portrait-3.webp"
+    ]
+  },
+  "PianoFold - Rhythm Game": {
+    "unfolded-portrait": [
+      "/store/6822806944-unfolded-portrait-0.webp",
+      "/store/6822806944-unfolded-portrait-1.webp",
+      "/store/6822806944-unfolded-portrait-2.webp",
+      "/store/6822806944-unfolded-portrait-3.webp"
+    ]
+  },
+  "Hushee: Novels You Rewrite": {
+    "header": "/store/6824464908-header.webp"
+  },
+  "Bagatelle Ultra": {
+    "unfolded-landscape": [
+      "/store/6824753007-unfolded-landscape-0.webp",
+      "/store/6824753007-unfolded-landscape-1.webp"
+    ],
+    "unfolded-portrait": [
+      "/store/6824753007-unfolded-portrait-0.webp"
+    ]
+  },
+  "Tidy House: Clean Room Sort": {
+    "header": "/store/6829605223-header.webp"
+  },
+  "Tidy Room!": {
+    "header": "/store/6831317859-header.webp"
+  },
+  "The Loaded Tea Shop": {
+    "header": "/store/6836548899-header.webp"
+  },
+  "ipodME: Retro Music Player": {
+    "folded-portrait": [
+      "/store/6841396712-folded-portrait-0.webp",
+      "/store/6841396712-folded-portrait-1.webp"
+    ]
+  },
+  "Pod Duo": {
+    "folded-portrait": [
+      "/store/6845293451-folded-portrait-0.webp",
+      "/store/6845293451-folded-portrait-1.webp"
+    ]
+  },
+  "ProxyPine · HTTP Inspector": {
+    "unfolded-portrait": [
+      "/store/6846605224-unfolded-portrait-0.webp"
+    ],
+    "folded-portrait": [
+      "/store/6846605224-folded-portrait-0.webp"
     ]
   }
 }
