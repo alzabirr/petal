@@ -384,7 +384,26 @@ header {
 }
 .galleryShell .workspace > aside {
   max-height: calc(100dvh - 90px);
+  scroll-padding-top: 40px;
   scroll-padding-bottom: var(--edge-fade);
+}
+.galleryShell .workspace > aside::before {
+  content: "";
+  display: block;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  height: 40px;
+  margin-bottom: -40px;
+  pointer-events: none;
+  background: linear-gradient(var(--color-base-100), transparent);
+  backdrop-filter: blur(1.5px);
+  mask-image: linear-gradient(black, transparent);
+  opacity: 0;
+  transition: opacity 150ms ease;
+}
+.galleryShell .workspace > aside[data-scrolled]::before {
+  opacity: 1;
 }
 .galleryShell::after {
   content: "";
@@ -411,6 +430,9 @@ header {
   .galleryShell > header .input {
     margin-right: auto;
   }
+}
+header:not(:has(.input)) .brand {
+  margin-right: auto;
 }
 header .input {
   background: var(--surface);
@@ -1084,6 +1106,9 @@ button:disabled {
     padding: 8px 0;
     gap: 5px 14px;
   }
+  header:not(:has(.input)) {
+    height: 64px;
+  }
   header .input {
     order: 10;
     min-width: 100%;
@@ -1263,4 +1288,115 @@ aside {
   .petalWordmark span {
     font-size: 39cqw;
   }
+}
+
+.modal-box.explorerSearch {
+  display: flex;
+  flex-direction: column;
+  width: min(748px, 94vw);
+  max-width: none;
+  height: min(648px, 86dvh);
+  max-height: none;
+  padding: 0;
+  border-radius: 18px;
+  background: var(--surface);
+  color: var(--muted);
+}
+.explorerSearch input,
+.searchColumns > div:last-child {
+  color: var(--ink);
+}
+.searchColumns {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-block: 1px solid var(--line);
+}
+.searchColumns > div {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-block: 4px;
+  scrollbar-width: thin;
+}
+.searchColumns > div + div {
+  border-left: 1px solid var(--line);
+}
+.searchColumns button {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 17px;
+  gap: 12px;
+  font-size: 15px;
+}
+.searchColumns button:is(:hover, :focus-visible, [aria-pressed="true"], [data-current="true"]) {
+  background: var(--hover);
+  color: var(--ink);
+}
+@media (max-width: 639px) {
+  .searchColumns {
+    display: flex;
+    flex-direction: column;
+  }
+  .searchColumns > div:first-child,
+  .searchColumns > div:first-child > div {
+    display: flex;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .searchColumns > div:first-child p,
+  .searchColumns small {
+    display: none;
+  }
+  .searchColumns > div:first-child:has(> p) {
+    display: none;
+  }
+  .searchColumns > div + div {
+    border-left: none;
+    border-top: 1px solid var(--line);
+  }
+}
+
+/* daisyUI uses the full-screen dialog itself as the dimming layer. */
+.modal[aria-label="Search"] {
+  background: rgb(18 14 12 / 46%);
+  backdrop-filter: blur(10px);
+  opacity: 1;
+  transition: backdrop-filter 240ms ease, background-color 240ms ease;
+}
+.modal[aria-label="Search"]::backdrop {
+  background: transparent;
+  backdrop-filter: none;
+}
+.modal[aria-label="Search"] > .explorerSearch {
+  transition: opacity 180ms ease, transform 240ms cubic-bezier(.2,.75,.25,1);
+  transform: none;
+  scale: none;
+  translate: none;
+}
+.modal[aria-label="Search"][data-closing] {
+  background: transparent;
+  backdrop-filter: blur(0);
+  transition-duration: 160ms;
+}
+.modal[aria-label="Search"][data-closing] > .explorerSearch {
+  opacity: 0;
+  transform: translateY(5px) scale(.985);
+  transition-duration: 150ms;
+}
+@starting-style {
+  .modal[aria-label="Search"][open] {
+    background: transparent;
+    backdrop-filter: blur(0);
+  }
+  .modal[aria-label="Search"][open] > .explorerSearch {
+    opacity: 0;
+    transform: translateY(10px) scale(.975);
+  }
+}
+.searchColumns button {
+  transition: background-color 120ms ease, color 120ms ease;
 }

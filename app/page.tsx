@@ -41,11 +41,13 @@ import { handleGalleryClick, playCopySound, playPop } from "./sounds";
 import { useLibrary } from "./use-library";
 import { CategoryIcon } from "./category-icon";
 import { Art } from "./artwork";
+import { ExplorerSearch } from "./explorer-search";
 import { Card, Detail } from "./gallery";
 
 const initial: Folder = { id: "saved", name: "Saved", color: 0, items: [] };
 
 type Panel =
+  | "Search"
   | "Request app"
   | "Submit yours"
   | "New collection"
@@ -188,7 +190,6 @@ export default function Home() {
   const [view, setView] = useState<View>("Screenshots");
   const [kind, setKind] = useState("All");
   const [preferredVariant, setVariant] = useState(variants[0]);
-  const [filterApps, setFilterApps] = useState("");
   const [online, setOnline] = useState(true);
   const [folders, setFolders] = useState<Folder[]>([initial]);
   const [panel, setPanel] = useState<Panel | null>(null);
@@ -199,6 +200,7 @@ export default function Home() {
   const [shareLink, setShare] = useState("");
   const dialog = useRef<HTMLDialogElement>(null);
   const search = useRef<HTMLInputElement>(null);
+  const searchButton = useRef<HTMLButtonElement>(null);
   const newsletter = useRef<HTMLDivElement>(null);
   const timer = useRef<number>(0);
   const scroll = useRef(0);
@@ -294,7 +296,20 @@ export default function Home() {
     }, 2300);
   }
   function close() {
-    dialog.current?.close();
+    const modal = dialog.current;
+    if (!modal?.open) return;
+    if (panel === "Search") {
+      if (modal.hasAttribute("data-closing")) return;
+      modal.setAttribute("data-closing", "");
+      const transitions = modal.getAnimations();
+      if (transitions.length) {
+        Promise.allSettled(transitions.map(animation => animation.finished)).then(() => {
+          if (modal.hasAttribute("data-closing")) modal.close();
+        });
+        return;
+      }
+    }
+    modal.close();
   }
   function show(p: Panel) {
     newsletter.current?.hidePopover();
@@ -364,17 +379,22 @@ export default function Home() {
       setPlatform(args.get("platform") === "mac" ? "Mac" : "iPhone");
       setCategory(args.get("cat") || "All categories");
       setKind("All");
-      setFilterApps("");
       setRoute(readRoute());
       dialog.current?.close();
     };
     const network = () => setOnline(navigator.onLine);
     const key = (e: KeyboardEvent) => {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+        if (searchButton.current && !dialog.current?.open) {
+          e.preventDefault();
+          searchButton.current.click();
+          return;
+        }
+        if (!search.current) return;
         e.preventDefault();
         dialog.current?.close();
-        search.current?.focus();
-        search.current?.select();
+        search.current.focus();
+        search.current.select();
       }
       if (e.key === "Escape")
         document.querySelector("details.tools")?.removeAttribute("open");
@@ -447,7 +467,6 @@ export default function Home() {
     } else {
       previousPage.current =
         location.pathname + location.search + location.hash;
-      setFilterApps("");
       go(url);
     }
   }
@@ -525,37 +544,25 @@ export default function Home() {
       {app ? (
         <>
           <h2>Applications</h2>
-          <input
-            type="search"
-            aria-label="Find in explorer"
-            className="field mb-3 w-full"
-            value={filterApps}
-            onChange={(e) => setFilterApps(e.target.value)}
-            placeholder="Find an app…"
-          />
-          {apps
-            .filter((a) =>
-              a.name.toLowerCase().includes(filterApps.toLowerCase()),
-            )
-            .map((a) => (
-              <button
-                key={a.name}
-                aria-pressed={a === app}
-                onClick={() => openApp(a)}
-              >
-                <Image
-                  unoptimized
-                  width={32}
-                  height={32}
-                  className="size-8 rounded-lg shrink-0"
-                  alt=""
-                  src={a.images[0]}
-                />
-                <span className="truncate" title={a.name}>
-                  {a.name}
-                </span>
-              </button>
-            ))}
+          {apps.map((a) => (
+            <button
+              key={a.name}
+              aria-pressed={a === app}
+              onClick={() => openApp(a)}
+            >
+              <Image
+                unoptimized
+                width={32}
+                height={32}
+                className="size-8 rounded-lg shrink-0"
+                alt=""
+                src={a.images[0]}
+              />
+              <span className="truncate" title={a.name}>
+                {a.name}
+              </span>
+            </button>
+          ))}
         </>
       ) : gallery ? (
         <>
@@ -759,26 +766,28 @@ export default function Home() {
           <Image src="/petal.svg" width={34} height={34} alt="" />
           Petal
         </button>
-        <div className="input rounded-full flex items-center gap-2">
-          <Search size={17} />
-          <input
-            ref={search}
-            aria-label="Search apps"
-            value={query}
-            onChange={(e) => searchChange(e.target.value)}
-            onKeyDown={(e) => {
-              if (e.key === "Escape") searchChange("");
-            }}
-            placeholder="Search apps, styles or categories…"
-          />
-          {query ? (
-            <button aria-label="Clear search" onClick={() => searchChange("")}>
-              <X size={17} />
-            </button>
-          ) : (
-            <kbd className="hidden lg:block">⌘ K</kbd>
-          )}
-        </div>
+        {gallery && (
+          <div className="input rounded-full flex items-center gap-2">
+            <Search size={17} />
+            <input
+              ref={search}
+              aria-label="Search apps"
+              value={query}
+              onChange={(e) => searchChange(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === "Escape") searchChange("");
+              }}
+              placeholder="Search apps, styles or categories…"
+            />
+            {query ? (
+              <button aria-label="Clear search" onClick={() => searchChange("")}>
+                <X size={17} />
+              </button>
+            ) : (
+              <kbd className="hidden lg:block">⌘ K</kbd>
+            )}
+          </div>
+        )}
         <span className="hidden xl:flex items-center gap-1.5 text-xs">
           <i
             className={
@@ -787,6 +796,20 @@ export default function Home() {
           />
           {online ? "Online" : "Offline"}
         </span>
+        {app && (
+          <button
+            className="flex items-center gap-2"
+            ref={searchButton}
+            aria-haspopup="dialog"
+            aria-label="Search apps"
+            aria-keyshortcuts="Meta+K Control+K"
+            onClick={() => show("Search")}
+          >
+            <Search className="sm:hidden" size={18} />
+            <span className="hidden sm:inline">/search</span>
+            <kbd className="hidden lg:block">⌘ K</kbd>
+          </button>
+        )}
         <div className="primaryTools hidden lg:flex">
           {news}
           {request}
@@ -878,7 +901,13 @@ export default function Home() {
         </section>
       )}
       <div className="workspace">
-        <aside className="hidden md:block" aria-label="Gallery navigation">
+        <aside
+          className="hidden md:block"
+          aria-label="Gallery navigation"
+          onScroll={({ currentTarget }) => {
+            currentTarget.toggleAttribute("data-scrolled", currentTarget.scrollTop > 0);
+          }}
+        >
           {sidebar}
         </aside>
         <div className="min-w-0">
@@ -1198,19 +1227,28 @@ export default function Home() {
       <dialog
         className={"modal " + (panel === "Filters" ? "modal-start" : "")}
         ref={dialog}
-        onClose={() => setPanel(null)}
+        onClose={event => {
+          event.currentTarget.removeAttribute("data-closing");
+          setPanel(null);
+        }}
         aria-label={panel ?? undefined}
         onClick={(e) => {
           if (e.target === dialog.current) close();
         }}
         onKeyDown={(e) => {
+          if (panel === "Search" && e.key === "Escape") {
+            e.preventDefault();
+            close();
+          }
           if (panel === "Post" && !(e.target instanceof HTMLVideoElement)) {
             if (e.key === "ArrowRight") step(1);
             if (e.key === "ArrowLeft") step(-1);
           }
         }}
       >
-        {panel && (
+        {panel === "Search" ? (
+          <ExplorerSearch apps={apps} select={openApp} close={close} />
+        ) : panel && (
           <div
             className={
               "modal-box " +
