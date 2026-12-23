@@ -7,12 +7,10 @@ const sources: Record<string, string> = artwork;
 const directory = join(process.cwd(), ".petal", "artwork");
 const pending = new Map<string, Promise<Buffer>>();
 
-async function load(url: string, persist: boolean) {
+async function load(url: string) {
   const file = join(directory, createHash("sha256").update(url).digest("hex"));
-  if (persist) {
-    const saved = await readFile(file).catch(() => null);
-    if (saved) return saved;
-  }
+  const saved = await readFile(file).catch(() => null);
+  if (saved) return saved;
   const response = await fetch(url, {
     redirect: "error",
     signal: AbortSignal.timeout(15000),
@@ -23,15 +21,13 @@ async function load(url: string, persist: boolean) {
   )
     throw Error("Missing Apple artwork");
   const data = Buffer.from(await response.arrayBuffer());
-  if (persist) {
-    const temp = file + randomUUID();
-    try {
-      await mkdir(directory, { recursive: true });
-      await writeFile(temp, data);
-      await rename(temp, file);
-    } catch {
-      // Read-only deployments still serve the original bytes.
-    }
+  const temp = file + randomUUID();
+  try {
+    await mkdir(directory, { recursive: true });
+    await writeFile(temp, data);
+    await rename(temp, file);
+  } catch {
+    // Read-only deployments still serve the original bytes.
   }
   return data;
 }
@@ -65,7 +61,7 @@ export async function GET(request: Request) {
     try {
       let job = pending.get(url);
       if (!job) {
-        job = load(url, !preview).finally(() => pending.delete(url));
+        job = load(url).finally(() => pending.delete(url));
         pending.set(url, job);
       }
       const bytes = await job;

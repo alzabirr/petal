@@ -385,9 +385,10 @@ export function Detail({
         onClick={back}
       >
         <ArrowLeft size={17} />
-        Back to gallery
+        <span className="md:hidden">Back home</span>
+        <span className="hidden md:inline">Back to gallery</span>
       </button>
-      <div className="flex items-center gap-4 max-w-2xl">
+      <div className="appIdentity flex items-center gap-4 max-w-2xl">
         <Image
           unoptimized
           className="size-16 md:size-20 shrink-0 rounded-2xl"
@@ -415,7 +416,7 @@ export function Detail({
           )}
         </p>
       )}
-      <div className="flex gap-3 flex-wrap my-4 text-sm">
+      <div className="appMeta flex gap-3 flex-wrap my-4 text-sm">
         {app.rating && <span>★ {app.rating}</span>}
         {app.price && <span>{app.price}</span>}
         {app.updated && <span>Updated {app.updated}</span>}
@@ -448,7 +449,7 @@ export function Detail({
           <span className="credit">Screens · Uploaded</span>
         )}
       </div>
-      <div className="flex gap-2 flex-wrap items-center mt-8 mb-4">
+      <div className="detailControls flex gap-2 flex-wrap items-center mt-8 mb-4">
         {(
           [
             "Screenshots",

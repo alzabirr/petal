@@ -387,6 +387,12 @@ header {
   scroll-padding-top: 40px;
   scroll-padding-bottom: var(--edge-fade);
 }
+aside[data-gallery] {
+  scrollbar-width: none;
+}
+aside[data-gallery]::-webkit-scrollbar {
+  display: none;
+}
 .galleryShell .workspace > aside::before {
   content: "";
   display: block;
@@ -1399,4 +1405,160 @@ aside {
 }
 .searchColumns button {
   transition: background-color 120ms ease, color 120ms ease;
+}
+
+.saveLabel {
+  display: none;
+}
+@media (max-width: 767px) {
+  .galleryShell[data-explorer] {
+    --rail-bottom: calc(12px + env(safe-area-inset-bottom));
+    --gutter: clamp(16px, 5.4vw, 26px);
+    padding-bottom: calc(78px + var(--rail-bottom));
+  }
+  .galleryShell[data-explorer] > header {
+    height: auto;
+    padding: 16px 0 4px;
+  }
+  .galleryShell[data-explorer] > header > :not(.explorerSearchButton) {
+    display: none;
+  }
+  .explorerSearchButton {
+    width: 100%;
+    border-radius: 13px;
+    padding: 0 13px;
+    height: 40px;
+    color: var(--muted);
+    background: var(--color-base-200);
+    font-size: 14px;
+  }
+  .galleryShell .workspace > .appRail {
+    position: fixed;
+    inset: auto 3.5vw var(--rail-bottom);
+    z-index: 19;
+    max-height: none;
+    overflow: auto hidden;
+    overscroll-behavior-x: contain;
+    scroll-padding: 0 8px;
+    scroll-snap-type: x proximity;
+    scrollbar-width: none;
+    background: color-mix(in srgb, var(--surface) 94%, transparent);
+    backdrop-filter: blur(16px);
+    border: 1px solid var(--line);
+    box-shadow: 0 4px 20px #170d071c;
+    border-radius: 18px;
+  }
+  .galleryShell .workspace > .appRail::before,
+  .appRail :is(h2, span),
+  .appRail::-webkit-scrollbar,
+  .detailControls::-webkit-scrollbar {
+    display: none;
+  }
+  .appRail .explorerList {
+    display: flex;
+    width: max-content;
+    gap: 9px;
+    padding: 8px;
+  }
+  .appRail .explorerList button {
+    flex: none;
+    width: clamp(44px, 10vw, 50px);
+    aspect-ratio: 1;
+    padding: 0;
+    margin: 0;
+    scroll-snap-align: center;
+    background: none;
+    opacity: .7;
+    filter: brightness(.76);
+    transition: opacity 200ms ease, filter 200ms ease, scale 200ms ease;
+  }
+  .appRail .explorerList button[aria-pressed="true"] {
+    opacity: 1;
+    filter: none;
+    scale: 1.09;
+  }
+  .appRail img {
+    width: 100%;
+    height: 100%;
+    border-radius: 24%;
+  }
+  .galleryShell[data-explorer] [role="status"].fixed {
+    bottom: calc(76px + var(--rail-bottom));
+  }
+  .detail > button:first-child {
+    margin-bottom: 19px;
+    color: var(--muted);
+  }
+  .appIdentity {
+    gap: 12px;
+  }
+  .appIdentity > img {
+    width: clamp(52px, 14vw, 68px);
+    height: auto;
+    border-radius: 24%;
+  }
+  .appIdentity .galleryTitle {
+    font-size: 25px;
+    line-height: 1.15;
+    margin-bottom: 4px;
+  }
+  .appIdentity p {
+    font-size: 14px;
+  }
+  .appIdentity .mark {
+    margin-left: auto;
+    display: flex;
+    flex: none;
+    align-items: center;
+    gap: 5px;
+    border: 1px solid var(--line);
+    border-radius: 30px;
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+  .appIdentity .mark svg {
+    width: 16px;
+  }
+  .appIdentity .saveLabel {
+    display: inline;
+  }
+  .detail > p {
+    margin-top: 14px;
+    line-height: 1.48;
+  }
+  .appMeta {
+    font-size: 12px;
+    gap: 6px 10px;
+    color: var(--muted);
+    margin: 13px 0;
+  }
+  .detailControls {
+    margin: 14px 0;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    gap: 17px;
+  }
+  .detailControls .chip {
+    flex: none;
+    white-space: nowrap;
+    background: none;
+    border: none;
+    padding: 0;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .detailControls .chip[aria-pressed="true"] {
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .detail .strip[data-phone-strip] {
+    --phone-height: min(130vw, 610px);
+    --strip-radius: 24px;
+    gap: 4.4vw;
+  }
+  .detail .strip[data-phone-strip="Screenshots"] .pick img.wideArtwork {
+    height: auto;
+    width: min(60vw, 282px);
+  }
 }

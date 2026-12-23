@@ -212,6 +212,27 @@ export default function Home() {
       : page === "app"
         ? apps.find((a) => a.name === id)
         : undefined;
+  const appRail = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const rail = appRail.current;
+    if (!app || !rail) return;
+    const mobile = window.matchMedia("(max-width: 767px)");
+    const centerApp = () => {
+      if (!mobile.matches) return;
+      const item = rail.querySelector<HTMLButtonElement>('[aria-pressed="true"]');
+      if (!item) return;
+      const left = item.offsetLeft + (item.offsetWidth - rail.clientWidth) / 2;
+      const near = Math.abs(left - rail.scrollLeft) < rail.clientWidth;
+      rail.scrollTo({
+        left,
+        behavior: near && !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+          ? "smooth" : "instant",
+      });
+    };
+    centerApp();
+    mobile.addEventListener("change", centerApp);
+    return () => mobile.removeEventListener("change", centerApp);
+  }, [app]);
   const folder =
     page === "shared"
       ? snapshot(id, apps)
@@ -547,6 +568,7 @@ export default function Home() {
           {apps.map((a) => (
             <button
               key={a.name}
+              aria-label={a.name}
               aria-pressed={a === app}
               onClick={() => openApp(a)}
             >
@@ -760,7 +782,7 @@ export default function Home() {
     </form>
   );
   return (
-    <main onClickCapture={handleGalleryClick} className="galleryShell">
+    <main onClickCapture={handleGalleryClick} className="galleryShell" data-explorer={app ? true : undefined}>
       <header className="flex items-center justify-between sticky top-0 z-20">
         <button className="brand flex items-center gap-2" onClick={reset}>
           <Image src="/petal.svg" width={34} height={34} alt="" />
@@ -798,15 +820,16 @@ export default function Home() {
         </span>
         {app && (
           <button
-            className="flex items-center gap-2"
+            className="explorerSearchButton flex items-center gap-2"
             ref={searchButton}
             aria-haspopup="dialog"
             aria-label="Search apps"
             aria-keyshortcuts="Meta+K Control+K"
             onClick={() => show("Search")}
           >
-            <Search className="sm:hidden" size={18} />
-            <span className="hidden sm:inline">/search</span>
+            <Search className="md:hidden shrink-0" size={18} />
+            <span className="hidden md:inline">/search</span>
+            <span className="md:hidden truncate">Search apps, styles, or categories…</span>
             <kbd className="hidden lg:block">⌘ K</kbd>
           </button>
         )}
@@ -902,8 +925,10 @@ export default function Home() {
       )}
       <div className="workspace">
         <aside
-          className="hidden md:block"
-          aria-label="Gallery navigation"
+          ref={appRail}
+          className={app ? "appRail" : "hidden md:block"}
+          aria-label={app ? "Applications" : "Gallery navigation"}
+          data-gallery={gallery || undefined}
           onScroll={({ currentTarget }) => {
             currentTarget.toggleAttribute("data-scrolled", currentTarget.scrollTop > 0);
           }}
@@ -911,18 +936,16 @@ export default function Home() {
           {sidebar}
         </aside>
         <div className="min-w-0">
-          <button
-            className="chip mb-4 md:hidden!"
-            onClick={() => show("Filters")}
-          >
-            <SlidersHorizontal size={15} />
-            {app
-              ? "Applications"
-              : gallery
-                ? platform + " · " + view
-                : "Collections"}
-            <ChevronDown size={15} />
-          </button>
+          {!app && (
+            <button
+              className="chip mb-4 md:hidden!"
+              onClick={() => show("Filters")}
+            >
+              <SlidersHorizontal size={15} />
+              {gallery ? platform + " · " + view : "Collections"}
+              <ChevronDown size={15} />
+            </button>
+          )}
           {app ? (
             <Detail
               key={app.name}
@@ -1149,34 +1172,39 @@ export default function Home() {
               )}
               {inspiration ? (
                 <div className="cards">
-                  {feed.map((p, i) => (
-                    <button
-                      key={p.src}
-                      onClick={() => {
-                        move(i);
-                        show("Post");
-                      }}
-                    >
-                      <div className="postArt">
-                        <Art src={p.src} alt={p.handle} />
-                      </div>
-                      <div className="flex gap-2 text-left items-center mt-3 text-sm">
-                        <Image
-                          unoptimized
-                          width={32}
-                          height={32}
-                          src={p.avatar}
-                          onError={(e) => {
-                            e.currentTarget.src = "/petal.svg";
-                          }}
-                          alt=""
-                          className="rounded-full"
-                        />
-                        {p.creator}
-                        <p className="ml-auto">{p.kind}</p>
-                      </div>
-                    </button>
-                  ))}
+                  <AppGrid
+                    list={feed}
+                    limit={gridSize}
+                    more={() => setGridSize((size) => size + 36)}
+                    render={(p, i) => (
+                      <button
+                        key={p.src}
+                        onClick={() => {
+                          move(i);
+                          show("Post");
+                        }}
+                      >
+                        <div className="postArt">
+                          <Art preview src={p.src} alt={p.handle} />
+                        </div>
+                        <div className="flex gap-2 text-left items-center mt-3 text-sm">
+                          <Image
+                            unoptimized
+                            width={32}
+                            height={32}
+                            src={p.avatar}
+                            onError={(e) => {
+                              e.currentTarget.src = "/petal.svg";
+                            }}
+                            alt=""
+                            className="rounded-full"
+                          />
+                          {p.creator}
+                          <p className="ml-auto">{p.kind}</p>
+                        </div>
+                      </button>
+                    )}
+                  />
                 </div>
               ) : (
                 <div
@@ -1269,6 +1297,7 @@ export default function Home() {
               <Inbox type={panel} close={close} />
             ) : panel === "Image" ? (
               <Art
+                full
                 src={image}
                 alt="Enlarged screenshot"
                 className="w-auto max-h-[80vh] object-contain mx-auto"
@@ -1276,7 +1305,7 @@ export default function Home() {
             ) : panel === "Post" && post ? (
               <div className="postLayout">
                 <div className="postArt" key={post.src}>
-                  <Art src={post.src} alt={post.handle} />
+                  <Art full src={post.src} alt={post.handle} />
                 </div>
                 <div className="flex flex-col gap-5 justify-center">
                   <small>
@@ -1413,18 +1442,19 @@ function BookmarkButton({
       onClick={() => save(app)}
     >
       <Bookmark size={19} fill={active ? "currentColor" : "none"} />
+      <span className="saveLabel">{active ? "Saved" : "Save"}</span>
     </button>
   );
 }
 
-function AppGrid({
+function AppGrid<T>({
   list,
   render,
   limit,
   more,
 }: {
-  list: App[];
-  render: (a: App) => React.ReactNode;
+  list: T[];
+  render: (item: T, index: number) => React.ReactNode;
   limit: number;
   more: () => void;
 }) {

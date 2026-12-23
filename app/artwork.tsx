@@ -42,11 +42,13 @@ export function Art({
   src,
   alt = "",
   preview = false,
+  full = false,
   className,
 }: {
   src: string;
   alt?: string;
   preview?: boolean;
+  full?: boolean;
   className?: string;
 }) {
   const ref = useRef<HTMLImageElement>(null);
@@ -55,32 +57,47 @@ export function Art({
     const element = ref.current;
     if (!element || originals.has(src) || !hasArtwork(src)) return;
     let active = true;
-    // Keep the local image visible until the sharper version has decoded.
-    const observer = new IntersectionObserver(
-      async ([entry]) => {
-        if (!entry.isIntersecting) return;
-        observer.disconnect();
-        try {
-          const url = artworkUrl(src, preview);
-          const image = new window.Image();
-          image.src = url;
-          await image.decode();
-          if (active) setReady({ path: src, url });
-        } catch {
-          // Keep the local preview if Apple no longer serves this asset.
+    let visible = false;
+    let requested = false;
+    // Only upgrade a visible image if the local WebP lacks display pixels.
+    const upgrade = async () => {
+      if (!visible || requested || !element.complete) return;
+      const width = element.clientWidth * window.devicePixelRatio;
+      if (!full && element.naturalWidth && element.naturalWidth >= width) return;
+      requested = true;
+      const url = artworkUrl(src, !full && (preview || width <= 828));
+      try {
+        const image = new window.Image();
+        image.fetchPriority = full ? "high" : "low";
+        image.src = url;
+        await image.decode();
+        if (active && (full || image.naturalWidth > element.naturalWidth)) {
+          setReady({ path: src, url });
         }
-      },
-      { rootMargin: "180px" },
-    );
+      } catch {
+        // Keep the local preview if Apple no longer serves this asset.
+      }
+    };
+    const observer = new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      if (visible) upgrade();
+    });
     observer.observe(element);
+    element.addEventListener("load", upgrade);
+    element.addEventListener("error", upgrade);
+    window.addEventListener("resize", upgrade);
     return () => {
       active = false;
       observer.disconnect();
+      element.removeEventListener("load", upgrade);
+      element.removeEventListener("error", upgrade);
+      window.removeEventListener("resize", upgrade);
     };
-  }, [src, preview]);
+  }, [src, preview, full]);
   return (
     <Image
       ref={ref}
+      loading={full ? "eager" : "lazy"}
       unoptimized
       src={
         originals.has(src)
