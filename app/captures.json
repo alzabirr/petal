@@ -475,5 +475,351 @@
         "/headers/6444957733-4.webp"
       ]
     }
+  },
+  "Aura": {
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/aura-meditation-sleep-cbt/id1114223104",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/1114223104-5.webp"
+      ]
+    }
+  },
+  "eMembership Card": {
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/emembership-card/id1161384548",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/1161384548-1.webp"
+      ]
+    }
+  },
+  "obé": {
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/ob%C3%A9-fitness-for-women/id1337083258",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/1337083258-2.webp"
+      ]
+    }
+  },
+  "Simple": {
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/simple-ai-weight-loss-coach/id1467720176",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/1467720176-3.webp"
+      ]
+    }
+  },
+  "Fitness Coach": {
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/fitness-coach-workout-plan/id1472638797",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/1472638797-2.webp",
+        "/store/1472638797-3.webp"
+      ]
+    }
+  },
+  "FastEasy": {
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/fasteasy-intermittent-fasting/id1553036888",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/1553036888-1.webp"
+      ]
+    }
+  },
+  "Fasting Tracker • Easy Fast": {
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/fasting-tracker-easy-fast/id6478773954",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/6478773954-2.webp"
+      ]
+    }
+  },
+  "MonoBoost Cancel Subscriptions": {
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/monoboost-cancel-subscriptions/id6740202306",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/6740202306-4.webp"
+      ]
+    }
+  },
+  "Z Meadows": {
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/z-meadows/id6747933893",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/6747933893-2.webp"
+      ]
+    }
+  },
+  "Habit Tracker (Two Hearts)": {
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/habit-tracker-two-hearts/id6773257101",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/6773257101-4.webp"
+      ]
+    }
+  },
+  "Calorie Tracker + Counter": {
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/calorie-tracker-counter/id6801723259",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/6801723259-4.webp"
+      ]
+    }
+  },
+  "Breethe": {
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/breethe-sleep-meditation/id920161006",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/920161006-4.webp"
+      ]
+    }
+  },
+  "Kidney Graph result for kidney": {
+    "Paywalls": {
+      "source": "https://apps.apple.com/us/app/kidney-graph-result-for-kidney/id6466373089",
+      "feature": "Subscription or upgrade preview",
+      "images": [
+        "/store/6466373089-4.webp"
+      ]
+    }
+  },
+  "TextNow": {
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/textnow-call-text-unlimited/id314716233?uo=4",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/catalog/app-textnow-3.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://apps.apple.com/us/app/textnow-call-text-unlimited/id314716233?uo=4",
+      "feature": "Subscription or upgrade preview",
+      "images": [
+        "/catalog/app-textnow-5.webp"
+      ]
+    }
+  },
+  "NFL": {
+    "Paywalls": {
+      "source": "https://apps.apple.com/us/app/nfl/id389781154?uo=4",
+      "feature": "Subscription or upgrade preview",
+      "images": [
+        "/headers/389781154-3.webp",
+        "/headers/389781154-5.webp"
+      ]
+    }
+  },
+  "Codecademy Go": {
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/codecademy-go/id1376029326",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/1376029326-1.webp"
+      ]
+    }
+  },
+  "Second Texting Number": {
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/second-texting-number/id1274216319",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/1274216319-2.webp"
+      ]
+    }
+  },
+  "tryCricket by Cricket Wireless": {
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/trycricket-by-cricket-wireless/id1616533573",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/1616533573-4.webp",
+        "/store/1616533573-5.webp"
+      ]
+    }
+  },
+  "Brilliant": {
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/brilliant-learn-math-coding/id913335252",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/913335252-6.webp"
+      ]
+    }
+  },
+  "Gym Workout Planner": {
+    "Paywalls": {
+      "source": "https://apps.apple.com/us/app/gym-workout-planner-gym-plan/id1041998247",
+      "feature": "Subscription or upgrade preview",
+      "images": [
+        "/store/1041998247-7.webp"
+      ]
+    }
+  },
+  "Nomad eSIM: Prepaid Data Plan": {
+    "Paywalls": {
+      "source": "https://apps.apple.com/us/app/nomad-esim-prepaid-data-plan/id1521602300",
+      "feature": "Subscription or upgrade preview",
+      "images": [
+        "/store/1521602300-8.webp"
+      ]
+    },
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/nomad-esim-prepaid-data-plan/id1521602300",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/1521602300-4.webp"
+      ]
+    }
+  },
+  "Tommy's Express": {
+    "Paywalls": {
+      "source": "https://apps.apple.com/us/app/tommys-express/id1084713029",
+      "feature": "Subscription or upgrade preview",
+      "images": [
+        "/store/1084713029-4.webp",
+        "/store/1084713029-2.webp"
+      ]
+    }
+  },
+  "World Mobile: Phone & eSIM": {
+    "Paywalls": {
+      "source": "https://apps.apple.com/us/app/world-mobile-phone-esim/id6791937877",
+      "feature": "Subscription or upgrade preview",
+      "images": [
+        "/store/6791937877-2.webp"
+      ]
+    },
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/world-mobile-phone-esim/id6791937877",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/6791937877-1.webp"
+      ]
+    }
+  },
+  "Instabridge": {
+    "Paywalls": {
+      "source": "https://apps.apple.com/us/app/instabridge-esim-internet/id971679641",
+      "feature": "Subscription or upgrade preview",
+      "images": [
+        "/store/971679641-4.webp"
+      ]
+    }
+  },
+  "Fleet Farm Unlimited Car Wash": {
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/fleet-farm-unlimited-car-wash/id6476163558",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/6476163558-1.webp"
+      ]
+    }
+  },
+  "Whistle Express Car Wash": {
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/whistle-express-car-wash/id6470313581",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/6470313581-1.webp"
+      ]
+    }
+  },
+  "Mint Mobile": {
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/mint-mobile/id1295303441",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/1295303441-3.webp"
+      ]
+    },
+    "Paywalls": {
+      "source": "https://apps.apple.com/us/app/mint-mobile/id1295303441",
+      "feature": "Subscription or upgrade preview",
+      "images": [
+        "/store/1295303441-1.webp",
+        "/store/1295303441-2.webp"
+      ]
+    }
+  },
+  "STAX – Flexible Gym Membership": {
+    "Paywalls": {
+      "source": "https://apps.apple.com/us/app/stax-flexible-gym-membership/id1628334773",
+      "feature": "Subscription or upgrade preview",
+      "images": [
+        "/store/1628334773-4.webp"
+      ]
+    }
+  },
+  "Visible mobile": {
+    "Paywalls": {
+      "source": "https://apps.apple.com/us/app/visible-mobile/id1367950045",
+      "feature": "Subscription or upgrade preview",
+      "images": [
+        "/store/1367950045-1.webp"
+      ]
+    },
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/visible-mobile/id1367950045",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/1367950045-3.webp"
+      ]
+    }
+  },
+  "Helium Mobile": {
+    "Paywalls": {
+      "source": "https://apps.apple.com/us/app/helium-mobile/id1640323514",
+      "feature": "Subscription or upgrade preview",
+      "images": [
+        "/store/1640323514-6.webp"
+      ]
+    }
+  },
+  "Runna": {
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/runna-running-plans-coach/id1594204443",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/1594204443-2.webp"
+      ]
+    }
+  },
+  "Setgraph: Gym Workout Tracker": {
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/setgraph-gym-workout-tracker/id1209781676",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/1209781676-8.webp"
+      ]
+    }
+  },
+  "US Mobile": {
+    "Paywalls": {
+      "source": "https://apps.apple.com/us/app/us-mobile/id1460013401",
+      "feature": "Subscription or upgrade preview",
+      "images": [
+        "/store/1460013401-3.webp"
+      ]
+    }
+  },
+  "Motivator": {
+    "Onboarding": {
+      "source": "https://apps.apple.com/us/app/motivator-ai-running-coach/id6792255158",
+      "feature": "Welcome & setup preview",
+      "images": [
+        "/store/6792255158-2.webp"
+      ]
+    }
   }
 }
