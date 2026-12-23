@@ -411,16 +411,20 @@ aside[data-gallery]::-webkit-scrollbar {
 .galleryShell .workspace > aside[data-scrolled]::before {
   opacity: 1;
 }
-.galleryShell::after {
-  content: "";
-  position: fixed;
-  inset: auto 0 0;
-  z-index: 10;
-  height: var(--edge-fade);
-  pointer-events: none;
-  background: linear-gradient(transparent, var(--color-base-100));
-  backdrop-filter: blur(1.5px);
-  mask-image: linear-gradient(transparent, black);
+@media (min-width: 768px) {
+  .galleryShell .workspace > aside::after {
+    content: "";
+    display: block;
+    position: sticky;
+    bottom: 0;
+    z-index: 1;
+    height: var(--edge-fade);
+    margin-top: calc(-1 * var(--edge-fade));
+    pointer-events: none;
+    background: linear-gradient(transparent, var(--color-base-100));
+    backdrop-filter: blur(1.5px);
+    mask-image: linear-gradient(transparent, black);
+  }
 }
 .galleryShell > header:before {
   content: "";
