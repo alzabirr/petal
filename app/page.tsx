@@ -753,10 +753,7 @@ export default function Home() {
     </form>
   );
   return (
-    <main
-      onClickCapture={handleGalleryClick}
-      className={showHomeFooter ? "galleryShell" : "galleryShell pb-16"}
-    >
+    <main onClickCapture={handleGalleryClick} className="galleryShell">
       <header className="flex items-center justify-between sticky top-0 z-20">
         <button className="brand flex items-center gap-2" onClick={reset}>
           <Image src="/petal.svg" width={34} height={34} alt="" />
